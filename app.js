@@ -90,7 +90,7 @@ const top_ = (back, more = '') => `<div class="bar">${back ? `<button class="ico
 const brand = '<p class="brand" lang="en" dir="ltr">Wajood Workout App</p>';
 
 const S = {
-  lang: () => `<div class="lang">${brand}<h1 lang="ar">اختاري اللغة</h1><h1 lang="en" dir="ltr">Choose your language</h1>
+  lang: () => `<div class="lang"><img class="emblem" src="${window.EMBLEM || 'emblem.jpg'}" alt="" width="640" height="640">${brand}<h1 lang="ar">اختاري اللغة</h1><h1 lang="en" dir="ltr">Choose your language</h1>
     <button class="btn" data-lang="ar" lang="ar">العربية</button><button class="btn alt" data-lang="en" lang="en">English</button></div>`,
 
   place: () => top_() + `<div class="mid"><h1 class="center">${t('where')}</h1><div class="places">${['gym', 'home'].map(p => `<button data-place="${p}" data-enter="1"><span class="stage">${pic(plan.placePics[p])}</span><b>${t('at_' + p)}</b><span class="soft small">${t('sub_' + p)}</span></button>`).join('')}</div></div>`,

@@ -1,6 +1,6 @@
-/* Keeps the whole app on the phone. 80615017aa is filled in by tools/build.mjs. */
-const CACHE = 'my-workouts-80615017aa';
-const FILES = ['./', 'style.css', 'figure.js', 'app.js', 'plan.json', 'pics.json', 'body.json', 'body.bin', 'skin.jpg', 'hair.png', 'brows.png', 'lashes.png', 'shoes.jpg', 'eyes.jpg', 'locks.png', 'voice-ar.json', 'voice-en.json', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+/* Keeps the whole app on the phone. 2e3f1e24ee is filled in by tools/build.mjs. */
+const CACHE = 'my-workouts-2e3f1e24ee';
+const FILES = ['./', 'style.css', 'figure.js', 'app.js', 'plan.json', 'pics.json', 'body.json', 'body.bin', 'skin.jpg', 'hair.png', 'brows.png', 'lashes.png', 'shoes.jpg', 'eyes.jpg', 'locks.png', 'voice-ar.json', 'voice-en.json', 'manifest.webmanifest', 'emblem.jpg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
