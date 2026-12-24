@@ -1,0 +1,1467 @@
+{
+  "version": 3,
+  "updated": "2026-12-23",
+  "activePhase": "pregnancy-t3",
+  "phases": [
+    {
+      "id": "pregnancy-t3",
+      "name": {"ar": "الثلث الأخير من الحمل", "en": "Third trimester"},
+      "note": {"ar": "الوزن خفيف دائمًا: يبقى عندكِ قدرة على ٥ عدّات إضافية في نهاية كل مجموعة.", "en": "Keep it light: at the end of each set you should feel you could do about 5 more reps."},
+      "before": [
+        {"ar": "إحماء: ٥ دقائق مشي بطيء على السير، بدون ميلان", "en": "Warm-up: 5 minutes of slow, flat treadmill walking"},
+        {
+          "ar": "مشي: ١٠ إلى ١٥ دقيقة بسرعة تسمح لكِ بالكلام، والميلان من ٠ إلى ٣٪. ثبّتي مفتاح الأمان",
+          "en": "Walk: 10 to 15 minutes at a pace where you can still talk, incline 0 to 3%. Clip on the safety key"
+        },
+        {"ar": "السير مشغول؟ دراجة ثابتة بظهر مستقيم وبسرعة مريحة", "en": "Treadmill busy? Use an upright exercise bike at an easy pace"}
+      ],
+      "after": [
+        {"ar": "قاع الحوض: ١٠ انقباضات لطيفة وأنتِ جالسة. اثبتي حتى ٥ ثوانٍ ثم أرخي تمامًا", "en": "Pelvic floor: 10 gentle squeezes, sitting. Hold up to 5 seconds, then relax fully"},
+        {"ar": "تهدئة: ٣ إلى ٥ دقائق مشي بطيء، ثم تمارين الإطالة اللطيفة", "en": "Cool-down: 3 to 5 minutes of slow walking, then the gentle stretches"}
+      ],
+      "days": [
+        {
+          "id": "p-day1",
+          "items": [
+            {"ex": "sit-to-stand", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand-db"}, {"ex": "sit-to-stand-chair"}]},
+            {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "band-row"}, {"ex": "blade-squeeze"}]},
+            {"ex": "chest-press", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-cable"}, {"ex": "band-press"}, {"ex": "wall-pushup"}]},
+            {"ex": "leg-curl", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "leg-curl-cable"}, {"ex": "leg-curl-band"}, {"ex": "leg-curl-stand"}]},
+            {"ex": "press-out", "sets": 2, "reps": 8, "rest": 75, "alts": [{"ex": "press-out-sit"}, {"ex": "press-out-band"}, {"ex": "belly-breathing"}]}
+          ],
+          "home": [
+            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "sit-to-stand-chair"}]},
+            {"ex": "db-row", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "blade-squeeze"}]},
+            {"ex": "wall-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "counter-pushup"}]},
+            {"ex": "leg-curl-stand", "sets": 2, "reps": 10, "rest": 75},
+            {"ex": "belly-breathing", "sets": 2, "reps": 8, "rest": 75}
+          ]
+        },
+        {
+          "id": "p-day2",
+          "items": [
+            {"ex": "glute-kickback", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "kickback-machine"}, {"ex": "kickback-weight"}, {"ex": "kickback-wall"}]},
+            {"ex": "lat-pulldown", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "pulldown-straight"}, {"ex": "pulldown-band"}, {"ex": "arm-slides"}]},
+            {"ex": "leg-extension", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "knee-extension-cable"}, {"ex": "knee-extension-weight"}, {"ex": "knee-extension"}]},
+            {"ex": "face-pull", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-wide"}, {"ex": "band-apart"}, {"ex": "w-squeeze"}]},
+            {"ex": "calf-raise", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "calf-machine"}, {"ex": "calf-seated-db"}, {"ex": "calf-raise-wall"}]}
+          ],
+          "home": [
+            {"ex": "loop-press-out", "sets": 2, "reps": 12, "rest": 75},
+            {"ex": "arm-slides", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "w-squeeze"}]},
+            {"ex": "knee-extension", "sets": 2, "reps": 10, "rest": 75},
+            {"ex": "db-curl", "sets": 2, "reps": 10, "rest": 75},
+            {"ex": "calf-raise-wall", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "calf-seated-db"}]}
+          ]
+        },
+        {
+          "id": "p-day3",
+          "items": [
+            {"ex": "sit-to-stand", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand-db"}, {"ex": "sit-to-stand-chair"}]},
+            {"ex": "wall-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-press"}, {"ex": "band-press"}, {"ex": "counter-pushup"}]},
+            {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "band-row"}, {"ex": "blade-squeeze"}]},
+            {"ex": "press-out", "sets": 2, "reps": 8, "rest": 75, "alts": [{"ex": "press-out-sit"}, {"ex": "press-out-band"}, {"ex": "belly-breathing"}]},
+            {"ex": "glute-kickback", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "kickback-machine"}, {"ex": "kickback-weight"}, {"ex": "kickback-wall"}]}
+          ],
+          "home": [
+            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "sit-to-stand-chair"}]},
+            {"ex": "db-row", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "blade-squeeze"}]},
+            {"ex": "wall-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "counter-pushup"}]},
+            {"ex": "kickback-wall", "sets": 2, "reps": 10, "rest": 75},
+            {"ex": "side-hold", "sets": 2, "secs": 20, "rest": 75}
+          ]
+        }
+      ],
+      "warnings": {
+        "stop": [
+          {"ar": "نزيف من المهبل", "en": "Bleeding from the vagina"},
+          {"ar": "نزول سائل من المهبل", "en": "Fluid leaking from the vagina"},
+          {"ar": "انقباضات منتظمة ومؤلمة", "en": "Regular, painful contractions"},
+          {"ar": "ألم في البطن، خصوصًا إذا كان قويًا أو مستمرًا", "en": "Belly pain, especially if strong or not going away"},
+          {"ar": "حركة الجنين أقل من المعتاد أو توقفت", "en": "The baby moving less than usual, or not moving"},
+          {"ar": "دوخة أو شعور بالإغماء لا يزول مع الراحة", "en": "Dizziness or feeling faint that does not pass with rest"},
+          {"ar": "صداع شديد أو لا يزول", "en": "A bad headache, or one that will not go away"},
+          {"ar": "تغيّر في النظر، مثل الزغللة أو رؤية ومضات", "en": "Changes in vision, such as blurring or flashing lights"},
+          {"ar": "تورّم مفاجئ أو شديد في الوجه أو اليدين", "en": "Sudden or extreme swelling of the face or hands"},
+          {"ar": "ألم أو تورّم في الساق", "en": "Pain or swelling in the calf or leg"},
+          {"ar": "ضعف في العضلات يؤثر على توازنكِ", "en": "Muscle weakness that affects your balance"},
+          {"ar": "سقوط أو ضربة على البطن", "en": "A fall, or a hit to the belly"},
+          {"ar": "حرارة ٣٨ درجة أو أكثر", "en": "Fever of 38°C or higher"}
+        ],
+        "ambulance": {"ar": "ألم في الصدر، أو إغماء، أو صعوبة في التنفس لا تهدأ مع الراحة، أو نزيف شديد.", "en": "Chest pain, fainting, trouble breathing that does not settle with rest, or heavy bleeding."}
+      },
+      "beforeHome": [
+        {"ar": "إحماء: ٥ دقائق مشي بطيء على السير، بدون ميلان", "en": "Warm-up: 5 minutes of slow, flat treadmill walking"},
+        {
+          "ar": "مشي: ١٠ إلى ١٥ دقيقة بسرعة تسمح لكِ بالكلام، والميلان من ٠ إلى ٣٪. ثبّتي مفتاح الأمان",
+          "en": "Walk: 10 to 15 minutes at a pace where you can still talk, incline 0 to 3%. Clip on the safety key"
+        }
+      ],
+      "homeNotes": [
+        {
+          "ar": "الدمبل: ابدئي بـ ٢ إلى ٣ كجم في كل يد. الحد الأعلى ٥ كجم في كل يد إلا إذا وافق طبيبكِ على أكثر.",
+          "en": "Dumbbells: start with 2 to 3 kg in each hand. The most is 5 kg in each hand unless your doctor agrees to more."
+        },
+        {"ar": "حبل المقاومة حول الركبتين: وأنتِ جالسة فقط. اتركيه إذا شعرتِ بألم في مقدمة الحوض.", "en": "Loop band around the knees: only while sitting. Skip it if the front of the pelvis hurts."},
+        {"ar": "البسي حذاءً رياضيًا، والأفضل أن يكون معكِ أحد في البيت.", "en": "Wear shoes, and it is safer if someone else is home."}
+      ],
+      "altSafety": [
+        {
+          "ar": "حبل المقاومة: تأكدي أنه غير ممزق، وثبّتيه في شيء لا يتحرك، وأبعديه عن وجهكِ وبطنكِ.",
+          "en": "Bands: check for tears, fix the band to something that cannot move, and keep it away from your face and belly."
+        },
+        {"ar": "التوازن: في أي تمرين على رجل واحدة، امسكي شيئًا ثابتًا طوال الوقت.", "en": "Balance: on any one-leg move, hold something fixed the whole time."},
+        {
+          "ar": "لا تستبدلي أي تمرين بهذه: جهاز الهيب ثرست، أو جهاز الدرج، أو الاستلقاء على الظهر، أو تمارين البطن، أو ضغط الأرجل المائل، أو الطعن (اللنجز)، أو القفز.",
+          "en": "Never swap to: the hip thrust machine, stair climber, lying flat, sit-ups, a reclined leg press, lunges or jumping."
+        },
+        {"ar": "إذا لم يناسبكِ أي خيار، فاتركي هذا التمرين.", "en": "If nothing here feels right, skip this exercise."}
+      ],
+      "maxDumbbell": 5
+    }
+  ],
+  "exercises": {
+    "sit-to-stand": {
+      "name": {"ar": "الجلوس والوقوف من المقعد", "en": "Sit-to-stand from a bench"},
+      "feel": {"ar": "الفخذ والمؤخرة", "en": "Thighs and glutes"},
+      "steps": [
+        {"ar": "اجلسي على طرف المقعد، والقدمان متباعدتان وثابتتان.", "en": "Sit near the edge of the bench, feet wide and flat."},
+        {"ar": "ميلي قليلًا للأمام وقفي وأنتِ تُخرجين الزفير.", "en": "Lean forward a little and stand up as you breathe out."},
+        {"ar": "اجلسي ببطء. لا ترمي نفسكِ على المقعد.", "en": "Sit back down slowly. Do not drop onto the bench."}
+      ],
+      "care": {"ar": "امسكي حاجزًا ثابتًا إذا احتجتِ.", "en": "Hold a steady rail if you need it."},
+      "scene": [{"t": "bench", "z": -3.5}],
+      "start": {"hip": [0, 5.25, -3.3], "tilt": -6, "lean": 3, "foot": [1.6, 0.85, 0], "rel": [0.1, -1.5, 3.9], "hang": 1, "grip": 0.12},
+      "what": {"ar": "اجلسي على مقعد، ثم قفي، ثم اجلسي ببطء.", "en": "Sit on a bench, stand up, and sit down again slowly."},
+      "needs": {"ar": "مقعد", "en": "a bench"},
+      "muscles": ["quads", "glutes"],
+      "cam": {"az": -56, "at": [0, 7.6, -1.2], "d": 44},
+      "moves": [
+        {"ms": 1150, "cue": {"ar": "ميلي للأمام", "en": "Lean forward"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 24, "lean": 38, "rel": [0, -1.7, 3.8]}},
+        {"ms": 1600, "cue": {"ar": "قفي، زفير", "en": "Stand up, breathe out"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.25, -3.2, 3.0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.25, -3.2, 3.0]}},
+        {"ms": 2300, "cue": {"ar": "اجلسي ببطء، شهيق", "en": "Sit slowly, breathe in"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 20, "lean": 32, "rel": [0, -1.7, 3.8]}},
+        {"ms": 1100, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "seated-row": {
+      "name": {"ar": "سحب الكيبل جالسة", "en": "Seated cable row"},
+      "feel": {"ar": "أعلى الظهر", "en": "Upper back"},
+      "load": true,
+      "steps": [
+        {"ar": "اجلسي وظهركِ مستقيم، والركبتان مثنيتان قليلًا.", "en": "Sit tall with your knees slightly bent."},
+        {"ar": "اسحبي المقبض نحو الأضلاع وأنتِ تُخرجين الزفير، والمرفقان للخلف.", "en": "Pull the handle toward your ribs as you breathe out, elbows back."},
+        {"ar": "أعيدي المقبض ببطء حتى تمتد الذراعان.", "en": "Let the handle go back slowly until your arms are long."}
+      ],
+      "care": {"ar": "يجب ألا يلمس المقبض بطنكِ. لا ترجعي بجسمكِ للخلف.", "en": "The handle must not touch your belly. Do not lean back."},
+      "scene": [
+        {"t": "bench", "z": -0.6, "len": 6, "along": 1},
+        {"t": "tower", "at": [0, 11], "yaw": 180, "pulley": 7.6, "to": "ring"},
+        {"t": "box", "at": [0, 2.6, 7.7], "size": [4.6, 3.2, 0.3], "c": "dark", "rot": [-38, 0, 0]},
+        {"t": "rod", "from": [0, 1.2, 8], "to": [0, 0.5, 10.6], "r": 0.25},
+        {"t": "handle"},
+        {"t": "rod", "from": "gripR", "to": "ring", "r": 0.07, "c": "cable"},
+        {"t": "rod", "from": "gripL", "to": "ring", "r": 0.07, "c": "cable"}
+      ],
+      "start": {"hip": [0, 5.25, 0], "tilt": -3, "lean": 6, "foot": [1.25, 3.0, 6.3], "heel": -38, "point": [0, 0, 1], "palm": [-1, 0, 0], "grip": 1, "hand": [0.75, 8.0, 5.6], "elbow": [0.25, -1, -0.2]},
+      "what": {"ar": "اجلسي واسحبي المقبض نحو جسمكِ، مثل التجديف في القارب.", "en": "Sit and pull a handle toward your body, like rowing a boat."},
+      "needs": {"ar": "جهاز الكيبل مع مقعد", "en": "a cable machine with a seat"},
+      "muscles": ["upback", "lats"],
+      "cam": {"az": -104, "at": [0, 7.2, 3.6], "d": 46},
+      "ring": [0, 0, 1.9],
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"lean": 0, "hand": [1.75, 7.5, 2.1], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"lean": 0, "hand": [1.75, 7.5, 2.1], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "glute-kickback": {
+      "name": {"ar": "دفع الرجل للخلف بالكيبل", "en": "Cable glute kickback"},
+      "feel": {"ar": "المؤخرة", "en": "Glutes"},
+      "load": true,
+      "sides": "leg",
+      "steps": [
+        {"ar": "ثبّتي رباط الكيبل على الكاحل، وامسكي الجهاز بكلتا اليدين.", "en": "Fix the cable strap to your ankle and hold the frame with both hands."},
+        {"ar": "ادفعي رجلكِ للخلف بحركة صغيرة وبطيئة وأنتِ تُخرجين الزفير.", "en": "Move that leg behind you, small and slow, as you breathe out."},
+        {"ar": "أعيديها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Bring it back slowly. Change legs when the count ends."}
+      ],
+      "care": {
+        "ar": "لا تقوّسي ظهركِ. إذا شعرتِ بألم في مقدمة الحوض فاتركي هذا التمرين وأخبري طبيبكِ.",
+        "en": "Do not arch your back. If you have pain at the front of the pelvis, skip this exercise and tell your doctor."
+      },
+      "scene": [
+        {"t": "tower", "at": [0, 6.6], "yaw": 180, "pulley": 1.5, "to": "ankleR"},
+        {"t": "rod", "from": [-2.4, 9.25, 3.95], "to": [2.4, 9.25, 3.95], "r": 0.19, "c": "steel"},
+        {"t": "rod", "from": [-2.3, 9.25, 3.95], "to": [-1.265, 9.25, 6.6], "r": 0.19},
+        {"t": "rod", "from": [2.3, 9.25, 3.95], "to": [1.265, 9.25, 6.6], "r": 0.19},
+        {"t": "cuff"}
+      ],
+      "start": {
+        "hip": [0, 8.3, 0],
+        "tilt": 6,
+        "lean": 11,
+        "foot": [1.05, 0.85, 0],
+        "footL": [1.0, 0.85, 0.1],
+        "legR": [6, 8, 4],
+        "hand": [1.35, 9.3, 3.9],
+        "grip": 1,
+        "palm": [0, -1, 0.1],
+        "point": [0, 0.2, 1],
+        "elbow": [0.6, -1, -0.1]
+      },
+      "what": {"ar": "امسكي الجهاز، والكيبل مربوط بكاحلكِ، وحرّكي رجلًا واحدة للخلف بلطف.", "en": "Hold the machine, with the cable on your ankle, and move one leg gently behind you."},
+      "needs": {"ar": "جهاز الكيبل ورباط للكاحل", "en": "a cable machine and an ankle strap"},
+      "muscles": ["glutes"],
+      "cam": {"az": -114, "at": [0, 7.8, 1.4], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي للخلف، زفير", "en": "Push back, breathe out"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "sit-to-stand-db": {
+      "name": {"ar": "الجلوس والوقوف مع الدمبل", "en": "Sit-to-stand with dumbbells"},
+      "what": {"ar": "امسكي دمبل خفيفًا في كل يد، والذراعان بجانبكِ. قفي من الكرسي واجلسي ببطء.", "en": "Hold a light dumbbell in each hand, arms by your sides. Stand up from the chair and sit down slowly."},
+      "needs": {"ar": "كرسي ثابت ودمبل خفيف", "en": "a firm chair and light dumbbells"},
+      "feel": {"ar": "الفخذ والمؤخرة", "en": "Thighs and glutes"},
+      "load": "dumbbell",
+      "steps": [
+        {"ar": "ضعي الكرسي على الجدار، واجلسي على طرفه والقدمان متباعدتان.", "en": "Put the chair against a wall and sit near its edge, feet wide."},
+        {"ar": "قفي وأنتِ تُخرجين الزفير، والدمبل بجانبكِ.", "en": "Stand up as you breathe out, dumbbells by your sides."},
+        {"ar": "اجلسي ببطء. لا ترمي نفسكِ على الكرسي.", "en": "Sit down slowly. Do not drop onto the chair."}
+      ],
+      "care": {"ar": "إذا شعرتِ أن توازنكِ ضعيف فاتركي الدمبل وتمرّني بدونه.", "en": "If you feel unsteady, put the dumbbells down and do it without them."},
+      "scene": [{"t": "wall", "z": -5.75}, {"t": "chair", "z": -3.2}, {"t": "db"}],
+      "start": {"hip": [0, 5.25, -3.3], "tilt": -6, "lean": 3, "foot": [1.6, 0.85, 0], "rel": [0.95, -4.5, 0.5], "hang": 1, "grip": 1, "point": [0, -1, 0.05], "palm": [-1, 0, 0]},
+      "muscles": ["quads", "glutes"],
+      "cam": {"az": -56, "at": [0, 7.6, -1.2], "d": 44},
+      "moves": [
+        {"ms": 1150, "cue": {"ar": "ميلي للأمام", "en": "Lean forward"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 24, "lean": 38}},
+        {"ms": 1600, "cue": {"ar": "قفي، زفير", "en": "Stand up, breathe out"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.6, -4.7, 0.2]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.6, -4.7, 0.2]}},
+        {"ms": 2300, "cue": {"ar": "اجلسي ببطء، شهيق", "en": "Sit slowly, breathe in"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 20, "lean": 32}},
+        {"ms": 1100, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "sit-to-stand-chair": {
+      "feel": {"ar": "الفخذ والمؤخرة", "en": "Thighs and glutes"},
+      "name": {"ar": "الجلوس والوقوف من الكرسي", "en": "Sit-to-stand from a chair"},
+      "what": {"ar": "قفي من كرسي ثابت بدون أوزان، ثم اجلسي ببطء.", "en": "Stand up from a firm chair with no weights, then sit down slowly."},
+      "needs": {"ar": "كرسي ثابت على الجدار", "en": "a firm chair against a wall"},
+      "steps": [
+        {"ar": "ضعي الكرسي على الجدار حتى لا يتحرك.", "en": "Put the chair against a wall so it cannot move."},
+        {"ar": "ميلي قليلًا للأمام وقفي وأنتِ تُخرجين الزفير.", "en": "Lean forward a little and stand up as you breathe out."},
+        {"ar": "اجلسي ببطء. لا ترمي نفسكِ على الكرسي.", "en": "Sit down slowly. Do not drop onto the chair."}
+      ],
+      "care": {"ar": "امسكي حاجزًا ثابتًا إذا احتجتِ.", "en": "Hold a steady rail if you need it."},
+      "scene": [{"t": "wall", "z": -5.75}, {"t": "chair", "z": -3.2}],
+      "start": {"hip": [0, 5.25, -3.3], "tilt": -6, "lean": 3, "foot": [1.6, 0.85, 0], "rel": [0.1, -1.5, 3.9], "hang": 1, "grip": 0.12},
+      "muscles": ["quads", "glutes"],
+      "cam": {"az": -56, "at": [0, 7.6, -1.2], "d": 44},
+      "moves": [
+        {"ms": 1150, "cue": {"ar": "ميلي للأمام", "en": "Lean forward"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 24, "lean": 38, "rel": [0, -1.7, 3.8]}},
+        {"ms": 1600, "cue": {"ar": "قفي، زفير", "en": "Stand up, breathe out"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.25, -3.2, 3.0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.25, -3.2, 3.0]}},
+        {"ms": 2300, "cue": {"ar": "اجلسي ببطء، شهيق", "en": "Sit slowly, breathe in"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 20, "lean": 32, "rel": [0, -1.7, 3.8]}},
+        {"ms": 1100, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "squat-rail": {
+      "name": {"ar": "سكوات خفيف مع مسك الحاجز", "en": "Small squat holding a rail"},
+      "what": {"ar": "امسكي حاجزًا ثابتًا وانزلي قليلًا كأنكِ ستجلسين، ثم قفي.", "en": "Hold a fixed rail, lower a little as if you will sit, then stand up."},
+      "needs": {"ar": "حاجز ثابت لا يتحرك", "en": "a fixed rail that cannot move"},
+      "feel": {"ar": "الفخذ والمؤخرة", "en": "Thighs and glutes"},
+      "steps": [
+        {"ar": "امسكي الحاجز بكلتا اليدين، والقدمان متباعدتان.", "en": "Hold the rail with both hands, feet wide."},
+        {"ar": "ارجعي بالحوض للخلف وانزلي قليلًا فقط، مع الشهيق.", "en": "Push your hips back and lower only a little as you breathe in."},
+        {"ar": "قفي وأنتِ تُخرجين الزفير.", "en": "Stand up as you breathe out."}
+      ],
+      "care": {"ar": "نزول بسيط فقط. لا تتركي الحاجز.", "en": "Go down only a little. Do not let go of the rail."},
+      "scene": [{"t": "rail", "z": 4.2, "y": 9}],
+      "start": {"hip": [0, 8.4, 0], "tilt": 0, "lean": 1, "foot": [1.5, 0.85, 0], "hand": [1.5, 9.15, 4.1], "grip": 0.95, "palm": [0, -1, 0], "point": [0, -0.25, 1]},
+      "muscles": ["quads", "glutes"],
+      "cam": {"az": -58, "at": [0, 7.8, 0.8]},
+      "moves": [
+        {"ms": 2100, "cue": {"ar": "انزلي قليلًا، شهيق", "en": "Lower a little, breathe in"}, "pose": {"hip": [0, 6.7, -2.0], "tilt": 22, "lean": 28}},
+        {"ms": 800, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 6.7, -2.0], "tilt": 22, "lean": 28}},
+        {"ms": 1600, "cue": {"ar": "قفي، زفير", "en": "Stand up, breathe out"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "row-machine": {
+      "name": {"ar": "جهاز السحب جالسة", "en": "Seated row machine"},
+      "what": {"ar": "اجلسي على الجهاز واسحبي المقبضين نحوكِ.", "en": "Sit at the machine and pull the two handles toward you."},
+      "needs": {"ar": "جهاز السحب (Row)", "en": "a seated row machine"},
+      "feel": {"ar": "أعلى الظهر", "en": "Upper back"},
+      "steps": [
+        {"ar": "اضبطي المقعد حتى تكون المقابض بمستوى أسفل الصدر.", "en": "Set the seat so the handles are level with your lower chest."},
+        {"ar": "اسحبي المقبضين وأنتِ تُخرجين الزفير، والمرفقان للخلف.", "en": "Pull the handles as you breathe out, elbows back."},
+        {"ar": "أعيديهما ببطء حتى تمتد الذراعان.", "en": "Let them go back slowly until your arms are long."}
+      ],
+      "care": {"ar": "اجلسي مستقيمة ولا ترجعي بجسمكِ للخلف.", "en": "Sit tall and do not lean back."},
+      "scene": [
+        {"t": "seat", "z": -0.1, "back": 0},
+        {"t": "box", "at": [0, 9.2, 2.15], "size": [2.6, 1.9, 0.7], "c": "pad", "r": 0.3},
+        {"t": "rod", "from": [0, 9.0, 2.5], "to": [0, 9.0, 8.4], "r": 0.22},
+        {"t": "box", "at": [0, 8.6, 9], "size": [3.6, 17, 1.6], "c": "frame", "r": 0.3},
+        {"t": "handle"},
+        {"t": "rod", "from": [-1.9, 14.5, 6.6], "to": "gripR", "r": 0.15, "c": "steel"},
+        {"t": "rod", "from": [1.9, 14.5, 6.6], "to": "gripL", "r": 0.15, "c": "steel"},
+        {"t": "rod", "from": [-2.1, 14.5, 6.6], "to": [2.1, 14.5, 6.6], "r": 0.2},
+        {"t": "rod", "from": [0, 14.5, 6.6], "to": [0, 14.5, 8.6], "r": 0.24}
+      ],
+      "start": {"hip": [0, 5.25, 0], "tilt": 0, "lean": 5, "foot": [1.7, 0.85, 3.3], "point": [0, 0, 1], "palm": [-1, 0, 0], "grip": 1, "hand": [1.55, 8.4, 5.0], "elbow": [0.3, -1, -0.2]},
+      "only": {"ar": "فقط إذا كانت وسادة الصدر لا تضغط على بطنكِ.", "en": "Only if the chest pad does not press on your belly."},
+      "load": true,
+      "muscles": ["upback", "lats"],
+      "cam": {"az": -108, "at": [0, 7.9, 3.2], "d": 46},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"lean": 1, "hand": [1.95, 7.9, 2.2], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"lean": 1, "hand": [1.95, 7.9, 2.2], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "band-row": {
+      "name": {"ar": "سحب حبل المقاومة جالسة", "en": "Seated band row"},
+      "what": {"ar": "اجلسي على كرسي واسحبي حبل المقاومة نحو الأضلاع.", "en": "Sit on a chair and pull a stretch band toward your ribs."},
+      "needs": {"ar": "كرسي وحبل مقاومة طويل", "en": "a chair and a long stretch band"},
+      "feel": {"ar": "أعلى الظهر", "en": "Upper back"},
+      "steps": [
+        {"ar": "ثبّتي الحبل أمامكِ في شيء لا يتحرك.", "en": "Fix the band in front of you to something that cannot move."},
+        {"ar": "اسحبيه نحو الأضلاع وأنتِ تُخرجين الزفير.", "en": "Pull it toward your ribs as you breathe out."},
+        {"ar": "أرجعيه ببطء. لا تتركيه يرتد.", "en": "Let it go back slowly. Do not let it snap back."}
+      ],
+      "care": {"ar": "تأكدي أن الحبل غير ممزق، وأبعديه عن وجهكِ وبطنكِ.", "en": "Check the band for tears and keep it away from your face and belly."},
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "post", "z": 9.4, "y": 7.8, "h": 12}, {"t": "band", "from": "gripR", "to": [0, 7.8, 9.05]}, {"t": "band", "from": "gripL", "to": [0, 7.8, 9.05]}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 2, "foot": [1.5, 0.85, 3.6], "point": [0, 0, 1], "palm": [-1, 0, 0], "grip": 1, "hand": [0.85, 8.0, 4.9], "elbow": [0.25, -1, -0.2]},
+      "muscles": ["upback", "lats"],
+      "cam": {"az": -106, "at": [0, 7, 3.6], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"hand": [1.8, 7.5, 2.0], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [1.8, 7.5, 2.0], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "blade-squeeze": {
+      "name": {"ar": "ضم لوحي الكتف جالسة", "en": "Shoulder blade squeeze"},
+      "what": {"ar": "اجلسي مستقيمة وقرّبي لوحي الكتف من بعضهما، واثبتي ٣ ثوانٍ.", "en": "Sit tall and squeeze your shoulder blades together, hold 3 seconds."},
+      "needs": {"ar": "كرسي فقط", "en": "only a chair"},
+      "feel": {"ar": "أعلى الظهر", "en": "Upper back"},
+      "steps": [
+        {"ar": "اجلسي مستقيمة ويداكِ على الفخذين.", "en": "Sit tall with your hands on your thighs."},
+        {"ar": "اسحبي المرفقين للخلف وقرّبي لوحي الكتف من بعضهما.", "en": "Draw your elbows back and squeeze your shoulder blades together."},
+        {"ar": "اثبتي ٣ ثوانٍ مع التنفس، ثم أرخي.", "en": "Hold 3 seconds while breathing, then relax."}
+      ],
+      "care": {"ar": "لا ترفعي كتفيكِ نحو الأذنين.", "en": "Do not lift your shoulders toward your ears."},
+      "scene": [{"t": "chair", "z": 0.1, "low": 1}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 2, "foot": [1.5, 0.85, 3.6], "rel": [0.35, -2.2, 2.5], "elbow": [0.2, -1, -0.4], "point": [0, 0.1, 1], "palm": [-1, 0, 0], "grip": 0.3, "shrug": [-6, 0]},
+      "muscles": ["upback"],
+      "cam": {"az": -146, "at": [0, 6.7, 0.6], "d": 39},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ضمّي الكتفين للخلف", "en": "Squeeze the shoulders back"}, "pose": {"rel": [1.0, -2.4, 1.0], "elbow": [0.5, -0.7, -1], "shrug": [16, -4], "lean": -1}},
+        {"ms": 3700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 3, "pose": {"rel": [1.0, -2.4, 1.0], "elbow": [0.5, -0.7, -1], "shrug": [16, -4], "lean": -1}},
+        {"ms": 1400, "cue": {"ar": "أرخي", "en": "Relax"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "kickback-machine": {
+      "name": {"ar": "جهاز دفع الرجل للخلف", "en": "Standing kickback machine"},
+      "what": {"ar": "قفي على الجهاز وادفعي الوسادة للخلف برجل واحدة.", "en": "Stand at the machine and push the pad back with one leg."},
+      "needs": {"ar": "جهاز Kickback وقوفًا", "en": "a standing kickback machine"},
+      "feel": {"ar": "المؤخرة", "en": "Glutes"},
+      "sides": "leg",
+      "steps": [
+        {"ar": "امسكي مقبض الجهاز، وضعي الوسادة خلف كاحلكِ.", "en": "Hold the machine's handle and set the pad behind your ankle."},
+        {"ar": "ادفعي رجلكِ للخلف بحركة صغيرة وبطيئة وأنتِ تُخرجين الزفير.", "en": "Move that leg behind you, small and slow, as you breathe out."},
+        {"ar": "أعيديها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Bring it back slowly. Change legs when the count ends."}
+      ],
+      "care": {
+        "ar": "لا تقوّسي ظهركِ. إذا شعرتِ بألم في مقدمة الحوض فاتركي هذا التمرين وأخبري طبيبكِ.",
+        "en": "Do not arch your back. If you have pain at the front of the pelvis, skip this exercise and tell your doctor."
+      },
+      "scene": [
+        {"t": "rail", "z": 3.95, "y": 9.25},
+        {"t": "rod", "from": [-3.3, 0, 0], "to": [-3.3, 9.4, 0], "r": 0.26},
+        {"t": "box", "at": [-3.3, 0.15, 1.6], "size": [0.9, 0.3, 6], "c": "frame"},
+        {"t": "roll", "at": ["kneeR", -0.35, 0.5, -1.0], "w": 2.0, "r": 0.42},
+        {"t": "rod", "from": [-2.7, 8.4, 0], "to": ["kneeR", -1.5, 0.5, -1.0], "r": 0.18, "c": "steel"},
+        {"t": "rod", "from": [-3.2, 8.4, 0], "to": [-2.6, 8.4, 0], "r": 0.5, "c": "dark"}
+      ],
+      "start": {
+        "hip": [0, 8.3, 0],
+        "tilt": 6,
+        "lean": 11,
+        "foot": [1.05, 0.85, 0],
+        "footL": [1.0, 0.85, 0.1],
+        "legR": [6, 8, 4],
+        "hand": [1.35, 9.3, 3.9],
+        "grip": 1,
+        "palm": [0, -1, 0.1],
+        "point": [0, 0.2, 1],
+        "elbow": [0.6, -1, -0.1]
+      },
+      "only": {"ar": "فقط إذا لم تضغط أي وسادة على بطنكِ.", "en": "Only if no pad presses on your belly."},
+      "load": true,
+      "muscles": ["glutes"],
+      "cam": {"az": -114, "at": [0, 7.8, 1.4], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي للخلف، زفير", "en": "Push back, breathe out"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "kickback-weight": {
+      "name": {"ar": "دفع الرجل للخلف مع وزن الكاحل", "en": "Kickback with a light ankle weight"},
+      "what": {"ar": "امسكي حاجزًا، ووزن خفيف على كاحلكِ، وحرّكي رجلًا واحدة للخلف.", "en": "Hold a rail, with a light weight on your ankle, and move one leg behind you."},
+      "needs": {"ar": "وزن كاحل خفيف وحاجز ثابت", "en": "a light ankle weight and a fixed rail"},
+      "feel": {"ar": "المؤخرة", "en": "Glutes"},
+      "sides": "leg",
+      "steps": [
+        {"ar": "ثبّتي الوزن على الكاحل، وامسكي الحاجز بكلتا اليدين.", "en": "Fix the weight to your ankle and hold the rail with both hands."},
+        {"ar": "ادفعي رجلكِ للخلف بحركة صغيرة وبطيئة وأنتِ تُخرجين الزفير.", "en": "Move that leg behind you, small and slow, as you breathe out."},
+        {"ar": "أعيديها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Bring it back slowly. Change legs when the count ends."}
+      ],
+      "care": {
+        "ar": "لا تقوّسي ظهركِ. إذا شعرتِ بألم في مقدمة الحوض فاتركي هذا التمرين وأخبري طبيبكِ.",
+        "en": "Do not arch your back. If you have pain at the front of the pelvis, skip this exercise and tell your doctor."
+      },
+      "scene": [{"t": "rail", "z": 3.95, "y": 9.25}, {"t": "cuff", "big": 1}],
+      "start": {
+        "hip": [0, 8.3, 0],
+        "tilt": 6,
+        "lean": 11,
+        "foot": [1.05, 0.85, 0],
+        "footL": [1.0, 0.85, 0.1],
+        "legR": [6, 8, 4],
+        "hand": [1.35, 9.3, 3.9],
+        "grip": 1,
+        "palm": [0, -1, 0.1],
+        "point": [0, 0.2, 1],
+        "elbow": [0.6, -1, -0.1]
+      },
+      "muscles": ["glutes"],
+      "cam": {"az": -114, "at": [0, 7.8, 1.4], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي للخلف، زفير", "en": "Push back, breathe out"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "kickback-wall": {
+      "name": {"ar": "دفع الرجل للخلف", "en": "Leg kickback"},
+      "what": {"ar": "امسكي الحائط وحرّكي رجلًا واحدة للخلف بلطف، بدون وزن.", "en": "Hold the wall and move one leg gently behind you, with no weight."},
+      "needs": {"ar": "حائط فقط", "en": "only a wall"},
+      "feel": {"ar": "المؤخرة", "en": "Glutes"},
+      "sides": "leg",
+      "steps": [
+        {"ar": "قفي أمام الحائط وضعي يديكِ عليه.", "en": "Face the wall and put both hands on it."},
+        {"ar": "ادفعي رجلكِ للخلف بحركة صغيرة وبطيئة وأنتِ تُخرجين الزفير.", "en": "Move that leg behind you, small and slow, as you breathe out."},
+        {"ar": "أعيديها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Bring it back slowly. Change legs when the count ends."}
+      ],
+      "care": {
+        "ar": "لا تقوّسي ظهركِ. إذا شعرتِ بألم في مقدمة الحوض فاتركي هذا التمرين وأخبري طبيبكِ.",
+        "en": "Do not arch your back. If you have pain at the front of the pelvis, skip this exercise and tell your doctor."
+      },
+      "scene": [{"t": "wall", "z": 4.75}],
+      "start": {
+        "hip": [0, 8.3, 0],
+        "tilt": 6,
+        "lean": 11,
+        "foot": [1.05, 0.85, 0],
+        "footL": [1.0, 0.85, 0.1],
+        "legR": [6, 8, 4],
+        "hand": [1.5, 10.6, 4.6],
+        "grip": 0.02,
+        "palm": [0, 0, 1],
+        "point": [0, 1, 0.05],
+        "elbow": [0.7, -1, 0]
+      },
+      "muscles": ["glutes"],
+      "cam": {"az": -114, "at": [0, 7.8, 1.4], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي للخلف، زفير", "en": "Push back, breathe out"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "db-row": {
+      "name": {"ar": "سحب الدمبل بذراع واحدة", "en": "One-arm dumbbell row"},
+      "what": {"ar": "أسندي يدًا على طاولة ثابتة، وميلي قليلًا للأمام، واسحبي الدمبل نحو الخصر.", "en": "Rest one hand on a steady table, lean forward a little, and pull the dumbbell up toward your waist."},
+      "needs": {"ar": "طاولة ثابتة ودمبل خفيف", "en": "a steady table and a light dumbbell"},
+      "feel": {"ar": "أعلى الظهر", "en": "Upper back"},
+      "load": "dumbbell",
+      "sides": "arm",
+      "steps": [
+        {"ar": "أسندي يدًا على الطاولة، والركبتان لينتان.", "en": "Rest one hand on the table, knees soft."},
+        {"ar": "اسحبي الدمبل نحو الخصر وأنتِ تُخرجين الزفير، والمرفق للخلف.", "en": "Pull the dumbbell toward your waist as you breathe out, elbow back."},
+        {"ar": "أنزليه ببطء. بدّلي الذراع بعد انتهاء العدّ.", "en": "Lower it slowly. Change arms when the count ends."}
+      ],
+      "care": {"ar": "أبعدي الدمبل عن بطنكِ، وحافظي على ظهركِ مستقيمًا.", "en": "Keep the dumbbell away from your belly and your back straight."},
+      "scene": [{"t": "table", "y": 7.2, "z": 4.7, "x": 2.2, "w": 6}, {"t": "db", "hand": "R"}],
+      "start": {
+        "hip": [0, 7.9, -1.4],
+        "tilt": 30,
+        "lean": 38,
+        "head": 16,
+        "footR": [1.1, 0.85, -2.4],
+        "footL": [1.0, 0.85, 0.9],
+        "handL": [1.2, 7.45, 3.6],
+        "palmL": [0, -1, 0],
+        "pointL": [0, 0, 1],
+        "gripL": 0.05,
+        "elbowL": [0.5, -0.3, -1],
+        "relR": [0.2, -4.6, 0.5],
+        "hangR": 1,
+        "gripR": 1,
+        "palmR": [-1, 0, 0],
+        "pointR": [0, -1, 0.1],
+        "elbowR": [0.2, 0.3, -1]
+      },
+      "muscles": ["upback", "lats"],
+      "cam": {"az": -62, "at": [0, 7, 0.6], "d": 43},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"relR": [0.45, -2.35, -1.3]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"relR": [0.45, -2.35, -1.3]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "db-curl": {
+      "name": {"ar": "ثني الذراعين بالدمبل جالسة", "en": "Seated dumbbell curl"},
+      "what": {"ar": "اجلسي واثني المرفقين لترفعي دمبل خفيفًا نحو الكتفين.", "en": "Sit and bend your elbows to lift light dumbbells toward your shoulders."},
+      "needs": {"ar": "كرسي ثابت ودمبل خفيف", "en": "a firm chair and light dumbbells"},
+      "feel": {"ar": "أعلى الذراعين", "en": "Upper arms"},
+      "load": "dumbbell",
+      "steps": [
+        {"ar": "اجلسي مستقيمة، والذراعان بجانبكِ.", "en": "Sit tall with your arms by your sides."},
+        {"ar": "ارفعي الدمبل نحو الكتفين وأنتِ تُخرجين الزفير، والمرفقان ثابتان.", "en": "Lift the dumbbells toward your shoulders as you breathe out, elbows still."},
+        {"ar": "أنزليه ببطء.", "en": "Lower them slowly."}
+      ],
+      "care": {"ar": "أبعدي الدمبل عن بطنكِ. لا تؤرجحي جسمكِ.", "en": "Keep the dumbbells away from your belly. Do not swing your body."},
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "db"}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 2, "foot": [1.5, 0.85, 3.6], "rel": [0.55, -4.6, 0.5], "hang": 1, "grip": 1, "turn": 60, "elbow": [0.2, -0.4, -1]},
+      "muscles": ["biceps"],
+      "cam": {"az": -48, "at": [0, 6.7, 1.4], "d": 41},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ارفعي، زفير", "en": "Lift, breathe out"}, "pose": {"rel": [0.5, -0.9, 2.5], "turn": 78, "elbow": [0.15, -1, -0.35]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"rel": [0.5, -0.9, 2.5], "turn": 78, "elbow": [0.15, -1, -0.35]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "chest-press": {
+      "name": {"ar": "جهاز دفع الصدر جالسة", "en": "Seated chest press machine"},
+      "what": {"ar": "اجلسي وظهركِ مسنود، وادفعي المقبضين للأمام.", "en": "Sit with your back supported and push two handles forward."},
+      "needs": {"ar": "جهاز دفع الصدر (Chest Press)", "en": "a chest press machine"},
+      "feel": {"ar": "الصدر والذراعان", "en": "Chest and arms"},
+      "steps": [
+        {"ar": "اضبطي المقعد حتى يكون المقبضان بمستوى الصدر.", "en": "Set the seat so the handles are level with your chest."},
+        {"ar": "ادفعي المقبضين للأمام وأنتِ تُخرجين الزفير.", "en": "Push the handles forward as you breathe out."},
+        {"ar": "أرجعيهما ببطء حتى تشعري بشدّ خفيف في الصدر.", "en": "Let them come back slowly until you feel a light stretch in the chest."}
+      ],
+      "care": {"ar": "أبقي ظهركِ على المسند، ولا تحبسي نفَسكِ.", "en": "Keep your back on the pad and do not hold your breath."},
+      "load": true,
+      "muscles": ["chest", "shoulders", "triceps"],
+      "scene": [
+        {"t": "seat", "z": 0.15},
+        {"t": "handle"},
+        {"t": "box", "at": [0, 8.6, -3.4], "size": [4.4, 17, 1.6], "c": "frame", "r": 0.3},
+        {"t": "rod", "from": [-3.4, 15.6, -0.6], "to": [3.4, 15.6, -0.6], "r": 0.22},
+        {"t": "rod", "from": [0, 15.6, -0.6], "to": [0, 15.6, -3], "r": 0.26},
+        {"t": "rod", "from": [-3.3, 15.6, -0.6], "to": ["gripR", -0.65, 0.05, 0.1], "r": 0.17, "c": "steel"},
+        {"t": "rod", "from": [3.3, 15.6, -0.6], "to": ["gripL", 0.65, 0.05, 0.1], "r": 0.17, "c": "steel"}
+      ],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": -3, "head": 1, "foot": [1.6, 0.85, 3.5], "palm": [0, -1, 0], "point": [0, 0, 1], "grip": 1, "hand": [2.35, 9.1, 2.0], "elbow": [1, -0.7, -0.6]},
+      "cam": {"az": -46, "at": [0, 8.2, 0.4], "d": 47},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": {"hand": [1.35, 9.2, 4.6], "elbow": [1, -0.6, 0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [1.35, 9.2, 4.6], "elbow": [1, -0.6, 0]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "chest-cable": {
+      "name": {"ar": "دفع الكيبل للأمام وقوفًا", "en": "Standing cable chest press"},
+      "what": {"ar": "قفي بين كيبلين، وادفعي المقبضين للأمام.", "en": "Stand between two cables and push the handles forward."},
+      "needs": {"ar": "جهاز كيبل بمقبضين", "en": "a cable machine with two handles"},
+      "feel": {"ar": "الصدر والذراعان", "en": "Chest and arms"},
+      "steps": [
+        {"ar": "قفي وظهركِ للجهاز، وقدم أمام الأخرى حتى تتوازني.", "en": "Stand with your back to the machine, one foot in front for balance."},
+        {"ar": "ادفعي المقبضين للأمام وأنتِ تُخرجين الزفير.", "en": "Push the handles forward as you breathe out."},
+        {"ar": "أرجعيهما ببطء بمستوى الصدر.", "en": "Bring them back slowly, level with your chest."}
+      ],
+      "care": {"ar": "استخدمي وزنًا خفيفًا جدًا. لا تدعي الوزن يسحبكِ للخلف.", "en": "Use a very light weight. Do not let it pull you backward."},
+      "load": true,
+      "muscles": ["chest", "shoulders", "triceps"],
+      "scene": [{"t": "tower", "at": [-6.2, -5.5], "yaw": 40, "pulley": 11.6, "to": "gripR"}, {"t": "tower", "at": [6.2, -5.5], "yaw": -40, "pulley": 11.6, "to": "gripL"}, {"t": "handle"}],
+      "start": {
+        "hip": [0, 8.25, 0],
+        "tilt": 0,
+        "lean": 5,
+        "foot": [1.05, 0.85, 0],
+        "palm": [0, -1, 0],
+        "point": [0, 0, 1],
+        "grip": 1,
+        "footR": [1.1, 0.85, 1.4],
+        "footL": [1.1, 0.85, -1.3],
+        "heelL": 0,
+        "hand": [2.6, 11.4, 1.8],
+        "elbow": [1, -0.5, -0.5]
+      },
+      "cam": {"az": -34, "at": [0, 8.3, -0.8], "d": 52, "el": 9},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": {"hand": [0.75, 11.6, 4.9], "elbow": [1, -0.5, 0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [0.75, 11.6, 4.9], "elbow": [1, -0.5, 0]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "band-press": {
+      "name": {"ar": "دفع حبل المقاومة للأمام جالسة", "en": "Seated band chest press"},
+      "what": {"ar": "اجلسي والحبل خلف مسند الظهر، وادفعي طرفيه للأمام.", "en": "Sit with the band behind the backrest and push its ends forward."},
+      "needs": {"ar": "مقعد بمسند ظهر وحبل مقاومة طويل", "en": "a seat with a backrest and a long stretch band"},
+      "feel": {"ar": "الصدر والذراعان", "en": "Chest and arms"},
+      "steps": [
+        {"ar": "مرّري الحبل خلف مسند الظهر وامسكي طرفيه.", "en": "Pass the band behind the backrest and hold both ends."},
+        {"ar": "ادفعي يديكِ للأمام وأنتِ تُخرجين الزفير.", "en": "Push your hands forward as you breathe out."},
+        {"ar": "أرجعيهما ببطء بمستوى الصدر.", "en": "Bring them back slowly, level with your chest."}
+      ],
+      "care": {"ar": "تأكدي أن الحبل غير ممزق، وأبعديه عن وجهكِ وبطنكِ.", "en": "Check the band for tears and keep it away from your face and belly."},
+      "muscles": ["chest", "shoulders", "triceps"],
+      "scene": [
+        {"t": "seat", "z": 0.15},
+        {"t": "band", "from": "gripR", "to": [-1.35, 8.7, -1.7]},
+        {"t": "band", "from": "gripL", "to": [1.35, 8.7, -1.7]},
+        {"t": "band", "from": [-1.35, 8.7, -1.75], "to": [1.35, 8.7, -1.75]}
+      ],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": -3, "head": 1, "foot": [1.6, 0.85, 3.5], "palm": [0, -1, 0], "point": [0, 0, 1], "grip": 1, "hand": [2.3, 9.0, 2.0], "elbow": [1, -0.7, -0.6]},
+      "cam": {"az": -46, "at": [0, 6.9, 1.2], "d": 42},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": {"hand": [1.1, 9.2, 4.7], "elbow": [1, -0.6, 0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [1.1, 9.2, 4.7], "elbow": [1, -0.6, 0]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "wall-pushup": {
+      "name": {"ar": "تمرين الضغط على الحائط", "en": "Wall push-up"},
+      "what": {"ar": "قفي أمام الحائط، وقرّبي صدركِ منه ثم ادفعي نفسكِ بعيدًا.", "en": "Stand facing a wall, bring your chest closer, then push away."},
+      "needs": {"ar": "حائط فقط", "en": "only a wall"},
+      "feel": {"ar": "الصدر والذراعان", "en": "Chest and arms"},
+      "steps": [
+        {"ar": "قفي على بُعد ذراع من الحائط، والكفّان عليه بمستوى الصدر.", "en": "Stand an arm's length from the wall, palms on it at chest height."},
+        {"ar": "اثني مرفقيكِ وقرّبي صدركِ من الحائط ببطء مع الشهيق.", "en": "Bend your elbows and bring your chest closer slowly as you breathe in."},
+        {"ar": "ادفعي الحائط وأرجعي جسمكِ وأنتِ تُخرجين الزفير.", "en": "Push the wall and move back as you breathe out."}
+      ],
+      "care": {"ar": "أبقي جسمكِ مستقيمًا، وقدميكِ ثابتتين على أرض لا تنزلق.", "en": "Keep your body straight and your feet on a floor that is not slippery."},
+      "muscles": ["chest", "triceps", "shoulders"],
+      "scene": [{"t": "wall", "z": 6.3}],
+      "start": {"hip": [0, 8.35, 1.1], "tilt": 9, "lean": 9, "head": 4, "foot": [1.1, 0.85, 0], "hand": [2.1, 11.7, 6.2], "elbow": [0.8, -1, 0], "palm": [0, 0, 1], "point": [0, 1, 0.05], "grip": 0.02},
+      "cam": {"az": -102, "at": [0, 7.9, 2.6], "d": 44},
+      "moves": [
+        {"ms": 2300, "cue": {"ar": "اقتربي ببطء، شهيق", "en": "Come closer slowly, breathe in"}, "pose": {"hip": [0, 8.05, 2.55], "tilt": 20, "lean": 20, "head": 12, "elbow": [1, -0.7, -0.2]}},
+        {"ms": 700, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 8.05, 2.55], "tilt": 20, "lean": 20, "head": 12, "elbow": [1, -0.7, -0.2]}},
+        {"ms": 1600, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "counter-pushup": {
+      "name": {"ar": "تمرين الضغط على طاولة عالية", "en": "Push-up on a high counter"},
+      "what": {"ar": "ضعي يديكِ على طاولة عالية ثابتة، وانزلي قليلًا ثم ادفعي.", "en": "Put your hands on a high fixed counter, lower a little, then push up."},
+      "needs": {"ar": "طاولة عالية مثبّتة لا تتحرك", "en": "a high counter that cannot move"},
+      "feel": {"ar": "الصدر والذراعان", "en": "Chest and arms"},
+      "steps": [
+        {"ar": "ضعي يديكِ على حافة الطاولة وارجعي بقدميكِ خطوة.", "en": "Put your hands on the edge and step your feet back."},
+        {"ar": "اثني مرفقيكِ وانزلي قليلًا مع الشهيق.", "en": "Bend your elbows and lower a little as you breathe in."},
+        {"ar": "ادفعي للأعلى وأنتِ تُخرجين الزفير.", "en": "Push back up as you breathe out."}
+      ],
+      "care": {"ar": "لا يلمس بطنكِ الطاولة. إذا كان صعبًا فارجعي إلى الحائط.", "en": "Your belly must not touch the counter. If it is hard, go back to the wall."},
+      "muscles": ["chest", "triceps", "shoulders"],
+      "scene": [{"t": "counter", "y": 9, "z": 7.0}],
+      "start": {"hip": [0, 8.15, 1.9], "tilt": 16, "lean": 16, "head": 8, "foot": [1.1, 0.85, 0], "hand": [2.3, 9.2, 7.35], "palm": [0, -1, 0], "point": [0, 0, 1], "grip": 0.05, "elbow": [0.7, -0.8, -0.6]},
+      "cam": {"az": -64, "at": [0, 7.6, 3.4], "d": 45},
+      "moves": [
+        {"ms": 2300, "cue": {"ar": "انزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": {"hip": [0, 7.95, 2.8], "tilt": 22, "lean": 23, "head": 14}},
+        {"ms": 700, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 7.95, 2.8], "tilt": 22, "lean": 23, "head": 14}},
+        {"ms": 1600, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "leg-curl": {
+      "name": {"ar": "جهاز ثني الرجلين جالسة", "en": "Seated leg curl machine"},
+      "what": {"ar": "اجلسي وادفعي الوسادة بساقيكِ للأسفل والخلف.", "en": "Sit and push a pad down and back with your lower legs."},
+      "needs": {"ar": "جهاز ثني الرجلين جالسة (Leg Curl)", "en": "a seated leg curl machine"},
+      "feel": {"ar": "خلفية الفخذ", "en": "Back of the thighs"},
+      "steps": [
+        {"ar": "اجلسي وظهركِ على المسند، والوسادة خلف الكاحلين.", "en": "Sit with your back on the pad and the roller behind your ankles."},
+        {"ar": "اثني ركبتيكِ وادفعي الوسادة للأسفل وأنتِ تُخرجين الزفير.", "en": "Bend your knees and push the roller down as you breathe out."},
+        {"ar": "أرجعيها ببطء حتى تمتد الرجلان.", "en": "Let it come back slowly until your legs are long."}
+      ],
+      "care": {"ar": "لا تحبسي نفَسكِ، ولا ترفعي ظهركِ عن المسند.", "en": "Do not hold your breath or lift your back off the pad."},
+      "load": true,
+      "only": {"ar": "فقط إذا كانت وسادة الفخذ لا تضغط على بطنكِ.", "en": "Only if the thigh pad does not press on your belly."},
+      "muscles": ["hams"],
+      "scene": [
+        {"t": "seat", "z": 0.15, "y": 5.4},
+        {"t": "roll", "at": [0, 7.35, 3.0], "w": 4.6, "r": 0.42},
+        {"t": "rod", "from": [2.4, 7.35, 3.0], "to": [2.95, 6.0, 3.6], "r": 0.15},
+        {"t": "rod", "from": [-2.05, 5.2, 0.7], "to": [-2.05, 5.2, 2.3], "r": 0.18, "c": "dark"},
+        {"t": "rod", "from": [2.05, 5.2, 0.7], "to": [2.05, 5.2, 2.3], "r": 0.18, "c": "dark"},
+        {"t": "rod", "from": [-2.05, 5.0, 1.0], "to": [2.05, 5.0, 1.0], "r": 0.16},
+        {"t": "roll", "at": ["ankleR", 1.2, 0.2, -1.0], "w": 4.4, "r": 0.5},
+        {"t": "rod", "from": [2.9, 6.0, 3.7], "to": ["ankleL", 1.35, 0.2, -1.0], "r": 0.2, "c": "steel"},
+        {"t": "rod", "from": [2.2, 6.0, 3.7], "to": [3.3, 6.0, 3.7], "r": 0.55, "c": "dark"},
+        {"t": "rod", "from": [3.0, 6.0, 3.7], "to": [3.0, 0.3, 2.4], "r": 0.22},
+        {"t": "rod", "from": [3.0, 0.3, 2.4], "to": [0, 0.3, 2.4], "r": 0.22}
+      ],
+      "start": {"hip": [0, 6.35, 0], "tilt": -6, "lean": -5, "head": 0, "hand": [2.05, 5.3, 1.6], "grip": 1, "palm": [-1, 0, 0], "point": [0, -0.4, 1], "elbow": [0.6, -0.5, -1], "leg": [84, 12, 5]},
+      "cam": {"az": -62, "at": [0, 7, 2.0], "d": 44},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اثني الركبة، زفير", "en": "Bend the knee, breathe out"}, "pose": {"leg": [84, 88, 5]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"leg": [84, 88, 5]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "leg-curl-cable": {
+      "name": {"ar": "ثني الركبة بالكيبل وقوفًا", "en": "Standing cable leg curl"},
+      "what": {"ar": "امسكي الجهاز والكيبل على كاحلكِ، واثني ركبتكِ.", "en": "Hold the machine, with the cable on your ankle, and bend that knee."},
+      "needs": {"ar": "جهاز الكيبل ورباط للكاحل", "en": "a cable machine and an ankle strap"},
+      "feel": {"ar": "خلفية الفخذ", "en": "Back of the thighs"},
+      "steps": [
+        {"ar": "ثبّتي رباط الكيبل على الكاحل، وامسكي الجهاز بكلتا اليدين.", "en": "Fix the strap to your ankle and hold the frame with both hands."},
+        {"ar": "اثني ركبتكِ وارفعي الكعب للخلف وأنتِ تُخرجين الزفير.", "en": "Bend your knee and lift the heel behind you as you breathe out."},
+        {"ar": "أنزليه ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Lower it slowly. Change legs when the count ends."}
+      ],
+      "care": {"ar": "لا تقوّسي ظهركِ، ولا تتركي ما تمسكينه.", "en": "Do not arch your back, and keep holding on."},
+      "load": true,
+      "sides": "leg",
+      "muscles": ["hams"],
+      "scene": [
+        {"t": "tower", "at": [0, 6.6], "yaw": 180, "pulley": 1.5, "to": "ankleR"},
+        {"t": "rod", "from": [-2.4, 9.25, 3.95], "to": [2.4, 9.25, 3.95], "r": 0.19, "c": "steel"},
+        {"t": "rod", "from": [-2.3, 9.25, 3.95], "to": [-1.265, 9.25, 6.6], "r": 0.19},
+        {"t": "rod", "from": [2.3, 9.25, 3.95], "to": [1.265, 9.25, 6.6], "r": 0.19},
+        {"t": "cuff"}
+      ],
+      "start": {
+        "hip": [0, 8.3, 0],
+        "tilt": 4,
+        "lean": 7,
+        "foot": [1.05, 0.85, 0],
+        "footL": [1.0, 0.85, 0.1],
+        "legR": [4, 8, 4],
+        "hand": [1.35, 9.3, 3.9],
+        "grip": 1,
+        "palm": [0, -1, 0.1],
+        "point": [0, 0.2, 1],
+        "elbow": [0.6, -1, -0.1]
+      },
+      "cam": {"az": -106, "at": [0, 7.8, 1.4], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اثني الركبة، زفير", "en": "Bend the knee, breathe out"}, "pose": {"legR": [2, 84, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"legR": [2, 84, 4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "leg-curl-band": {
+      "name": {"ar": "ثني الركبة بحبل المقاومة جالسة", "en": "Seated band leg curl"},
+      "what": {"ar": "اجلسي والحبل حول كاحلكِ، واسحبي الكعب للخلف.", "en": "Sit with a band around your ankle and pull the heel back."},
+      "needs": {"ar": "كرسي وحبل مقاومة مثبّت أمامكِ", "en": "a chair and a band fixed in front of you"},
+      "feel": {"ar": "خلفية الفخذ", "en": "Back of the thighs"},
+      "steps": [
+        {"ar": "ثبّتي الحبل أمامكِ في شيء لا يتحرك، والطرف الآخر حول الكاحل.", "en": "Fix the band in front to something that cannot move, the other end around your ankle."},
+        {"ar": "اسحبي كعبكِ نحو الكرسي وأنتِ تُخرجين الزفير.", "en": "Pull your heel toward the chair as you breathe out."},
+        {"ar": "أرجعيه ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Let it go back slowly. Change legs when the count ends."}
+      ],
+      "care": {"ar": "تأكدي أن الحبل غير ممزق، وأبعديه عن وجهكِ وبطنكِ.", "en": "Check the band for tears and keep it away from your face and belly."},
+      "sides": "leg",
+      "muscles": ["hams"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "post", "z": 9.6, "y": 2.0, "h": 5}, {"t": "band", "from": "ankleR", "to": [-1.0, 2.0, 9.4]}, {"t": "cuff"}],
+      "start": {
+        "hip": [0, 5.25, 0],
+        "tilt": -4,
+        "lean": 2,
+        "foot": [1.5, 0.85, 3.6],
+        "hand": [2.25, 4.75, 0.9],
+        "palm": [0, -1, 0],
+        "point": [0.1, -0.3, 1],
+        "grip": 0.25,
+        "elbow": [0.7, 0, -1],
+        "footL": [1.4, 0.85, 3.6],
+        "legR": [80, 30, 5]
+      },
+      "cam": {"az": -62, "at": [0, 6, 2.6], "d": 42},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اثني الركبة، زفير", "en": "Bend the knee, breathe out"}, "pose": {"legR": [80, 96, 5]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"legR": [80, 96, 5]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "leg-curl-stand": {
+      "name": {"ar": "ثني الركبة للخلف وقوفًا", "en": "Standing knee bend"},
+      "what": {"ar": "امسكي الحائط، واثني ركبة واحدة وارفعي الكعب خلفكِ.", "en": "Hold the wall, bend one knee and bring the heel up behind you."},
+      "needs": {"ar": "حائط فقط", "en": "only a wall"},
+      "feel": {"ar": "خلفية الفخذ", "en": "Back of the thighs"},
+      "steps": [
+        {"ar": "قفي أمام الحائط وضعي يديكِ عليه.", "en": "Stand facing the wall with your hands on it."},
+        {"ar": "اثني ركبتكِ وارفعي الكعب خلفكِ وأنتِ تُخرجين الزفير.", "en": "Bend your knee and lift the heel behind you as you breathe out."},
+        {"ar": "أنزليه ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Lower it slowly. Change legs when the count ends."}
+      ],
+      "care": {"ar": "لا تقوّسي ظهركِ، ولا تتركي ما تمسكينه.", "en": "Do not arch your back, and keep holding on."},
+      "sides": "leg",
+      "muscles": ["hams"],
+      "scene": [{"t": "wall", "z": 4.75}],
+      "start": {
+        "hip": [0, 8.3, 0],
+        "tilt": 4,
+        "lean": 7,
+        "foot": [1.05, 0.85, 0],
+        "footL": [1.0, 0.85, 0.1],
+        "legR": [4, 8, 4],
+        "hand": [1.5, 10.6, 4.6],
+        "grip": 0.02,
+        "palm": [0, 0, 1],
+        "point": [0, 1, 0.05],
+        "elbow": [0.7, -1, 0]
+      },
+      "cam": {"az": -106, "at": [0, 7.8, 1.4], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اثني الركبة، زفير", "en": "Bend the knee, breathe out"}, "pose": {"legR": [2, 84, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"legR": [2, 84, 4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "leg-extension": {
+      "name": {"ar": "جهاز مد الرجلين", "en": "Leg extension machine"},
+      "what": {"ar": "اجلسي وافردي ركبتيكِ لرفع الوسادة.", "en": "Sit and straighten your knees to lift the pad."},
+      "needs": {"ar": "جهاز مد الرجلين (Leg Extension)", "en": "a leg extension machine"},
+      "feel": {"ar": "مقدمة الفخذ", "en": "Front of the thighs"},
+      "steps": [
+        {"ar": "اجلسي وظهركِ على المسند، والوسادة فوق القدمين مباشرة.", "en": "Sit with your back on the pad and the roller just above your feet."},
+        {"ar": "افردي ركبتيكِ وارفعي الوسادة وأنتِ تُخرجين الزفير.", "en": "Straighten your knees and lift the roller as you breathe out."},
+        {"ar": "أنزليها ببطء.", "en": "Lower it slowly."}
+      ],
+      "care": {"ar": "لا تقفلي ركبتيكِ بقوة في الأعلى، ولا تحبسي نفَسكِ.", "en": "Do not snap your knees straight, and do not hold your breath."},
+      "load": true,
+      "muscles": ["quads"],
+      "scene": [
+        {"t": "seat", "z": 0.15, "y": 5.4},
+        {"t": "rod", "from": [-2.05, 5.2, 0.7], "to": [-2.05, 5.2, 2.3], "r": 0.18, "c": "dark"},
+        {"t": "rod", "from": [2.05, 5.2, 0.7], "to": [2.05, 5.2, 2.3], "r": 0.18, "c": "dark"},
+        {"t": "rod", "from": [-2.05, 5.0, 1.0], "to": [2.05, 5.0, 1.0], "r": 0.16},
+        {"t": "roll", "at": ["ankleR", 1.2, 0.2, 1.05], "w": 4.4, "r": 0.5},
+        {"t": "rod", "from": [2.9, 6.0, 3.7], "to": ["ankleL", 1.35, 0.2, 1.05], "r": 0.2, "c": "steel"},
+        {"t": "rod", "from": [2.2, 6.0, 3.7], "to": [3.3, 6.0, 3.7], "r": 0.55, "c": "dark"},
+        {"t": "rod", "from": [3.0, 6.0, 3.7], "to": [3.0, 0.3, 2.4], "r": 0.22},
+        {"t": "rod", "from": [3.0, 0.3, 2.4], "to": [0, 0.3, 2.4], "r": 0.22}
+      ],
+      "start": {"hip": [0, 6.35, 0], "tilt": -6, "lean": -5, "head": 0, "hand": [2.05, 5.3, 1.6], "grip": 1, "palm": [-1, 0, 0], "point": [0, -0.4, 1], "elbow": [0.6, -0.5, -1], "leg": [84, 92, 5]},
+      "cam": {"az": -62, "at": [0, 7, 2.0], "d": 44},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افردي الركبة، زفير", "en": "Straighten the knee, breathe out"}, "pose": {"leg": [84, 14, 5]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"leg": [84, 14, 5]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "knee-extension-cable": {
+      "name": {"ar": "فرد الركبة بالكيبل جالسة", "en": "Seated cable knee extension"},
+      "what": {"ar": "اجلسي على مقعد والكيبل على كاحلكِ، وافردي ركبتكِ.", "en": "Sit on a bench with the cable on your ankle and straighten that knee."},
+      "needs": {"ar": "جهاز الكيبل ومقعد ورباط للكاحل", "en": "a cable machine, a bench and an ankle strap"},
+      "feel": {"ar": "مقدمة الفخذ", "en": "Front of the thighs"},
+      "steps": [
+        {"ar": "اجلسي وظهركِ للجهاز، والرباط على الكاحل.", "en": "Sit with your back to the machine, the strap on your ankle."},
+        {"ar": "افردي ركبتكِ وأنتِ تُخرجين الزفير.", "en": "Straighten your knee as you breathe out."},
+        {"ar": "أنزليها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Lower it slowly. Change legs when the count ends."}
+      ],
+      "care": {"ar": "امسكي طرف المقعد، ولا ترجعي بجسمكِ للخلف.", "en": "Hold the bench and do not lean back."},
+      "load": true,
+      "sides": "leg",
+      "muscles": ["quads"],
+      "scene": [{"t": "bench", "z": 0, "len": 7}, {"t": "tower", "at": [-1.2, -5.6], "yaw": 0, "pulley": 1.6, "to": "ankleR"}, {"t": "cuff"}],
+      "start": {
+        "hip": [0, 5.25, 0],
+        "tilt": -4,
+        "lean": 2,
+        "foot": [1.5, 0.85, 3.6],
+        "hand": [2.25, 4.75, 0.9],
+        "palm": [0, -1, 0],
+        "point": [0.1, -0.3, 1],
+        "grip": 0.25,
+        "elbow": [0.7, 0, -1],
+        "footL": [1.4, 0.85, 3.5],
+        "legR": [82, 88, 4]
+      },
+      "cam": {"az": -58, "at": [0, 6.8, 0.6], "d": 47},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افردي الركبة، زفير", "en": "Straighten the knee, breathe out"}, "pose": {"legR": [84, 10, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"legR": [84, 10, 4]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "knee-extension-weight": {
+      "name": {"ar": "فرد الركبة مع وزن الكاحل", "en": "Knee extension with an ankle weight"},
+      "what": {"ar": "اجلسي على كرسي ومعكِ وزن خفيف على الكاحل، وافردي ركبتكِ.", "en": "Sit on a chair with a light ankle weight and straighten that knee."},
+      "needs": {"ar": "كرسي ووزن كاحل خفيف", "en": "a chair and a light ankle weight"},
+      "feel": {"ar": "مقدمة الفخذ", "en": "Front of the thighs"},
+      "steps": [
+        {"ar": "اجلسي مستقيمة، والقدمان ثابتتان على الأرض.", "en": "Sit tall with your feet flat on the floor."},
+        {"ar": "افردي ركبة واحدة وأنتِ تُخرجين الزفير.", "en": "Straighten one knee as you breathe out."},
+        {"ar": "أنزليها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Lower it slowly. Change legs when the count ends."}
+      ],
+      "care": {"ar": "استخدمي وزنًا خفيفًا، ولا ترجعي بجسمكِ للخلف.", "en": "Use a light weight and do not lean back."},
+      "sides": "leg",
+      "muscles": ["quads"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "cuff", "big": 1}],
+      "start": {
+        "hip": [0, 5.25, 0],
+        "tilt": -4,
+        "lean": 2,
+        "foot": [1.5, 0.85, 3.6],
+        "hand": [2.25, 4.75, 0.9],
+        "palm": [0, -1, 0],
+        "point": [0.1, -0.3, 1],
+        "grip": 0.25,
+        "elbow": [0.7, 0, -1],
+        "footL": [1.4, 0.85, 3.5],
+        "legR": [82, 88, 4]
+      },
+      "cam": {"az": -58, "at": [0, 6.1, 1.8], "d": 41},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افردي الركبة، زفير", "en": "Straighten the knee, breathe out"}, "pose": {"legR": [84, 10, 4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"legR": [84, 10, 4]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "knee-extension": {
+      "name": {"ar": "فرد الركبة جالسة", "en": "Seated knee straightening"},
+      "what": {"ar": "اجلسي على كرسي وافردي ركبة واحدة، واثبتي ٣ ثوانٍ.", "en": "Sit on a chair, straighten one knee and hold for 3 seconds."},
+      "needs": {"ar": "كرسي فقط", "en": "only a chair"},
+      "feel": {"ar": "مقدمة الفخذ", "en": "Front of the thighs"},
+      "steps": [
+        {"ar": "اجلسي مستقيمة، والقدمان ثابتتان على الأرض.", "en": "Sit tall with your feet flat on the floor."},
+        {"ar": "افردي ركبة واحدة واثبتي ٣ ثوانٍ وأنتِ تتنفسين.", "en": "Straighten one knee and hold for 3 seconds while you breathe."},
+        {"ar": "أنزليها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Lower it slowly. Change legs when the count ends."}
+      ],
+      "care": {"ar": "لا ترجعي بجسمكِ للخلف.", "en": "Do not lean back."},
+      "sides": "leg",
+      "muscles": ["quads"],
+      "scene": [{"t": "chair", "z": 0.1}],
+      "start": {
+        "hip": [0, 5.25, 0],
+        "tilt": -4,
+        "lean": 2,
+        "foot": [1.5, 0.85, 3.6],
+        "hand": [2.25, 4.75, 0.9],
+        "palm": [0, -1, 0],
+        "point": [0.1, -0.3, 1],
+        "grip": 0.25,
+        "elbow": [0.7, 0, -1],
+        "footL": [1.4, 0.85, 3.5],
+        "legR": [82, 88, 4]
+      },
+      "cam": {"az": -58, "at": [0, 6.1, 1.8], "d": 41},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افردي الركبة، زفير", "en": "Straighten the knee, breathe out"}, "pose": {"legR": [84, 10, 4]}},
+        {"ms": 3700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 3, "pose": {"legR": [84, 10, 4]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "press-out": {
+      "name": {"ar": "دفع الكيبل للأمام من الجانب", "en": "Standing cable press-out"},
+      "what": {"ar": "قفي وجانبكِ للكيبل، وادفعي المقبض من صدركِ للأمام دون أن يلتف جسمكِ.", "en": "Stand sideways to the cable and push the handle straight out without turning."},
+      "needs": {"ar": "جهاز الكيبل بمستوى الصدر", "en": "a cable machine set at chest height"},
+      "feel": {"ar": "البطن العميقة", "en": "Deep stomach muscles"},
+      "steps": [
+        {"ar": "قفي وجانبكِ للجهاز، والمقبض بكلتا اليدين عند الصدر.", "en": "Stand sideways to the machine, holding the handle at your chest with both hands."},
+        {"ar": "ادفعي المقبض للأمام وأنتِ تُخرجين الزفير، والجسم ثابت.", "en": "Push the handle forward as you breathe out, body still."},
+        {"ar": "أرجعيه ببطء إلى الصدر، ثم بدّلي الجهة بعد انتهاء العدّ.", "en": "Bring it back slowly. Change sides when the count ends."}
+      ],
+      "care": {"ar": "لا تدعي جسمكِ يلتف نحو الجهاز. إذا برز بطنكِ على شكل قمة فتوقفي وخففي الوزن.", "en": "Do not let your body turn. If your belly bulges into a ridge, stop and use less weight."},
+      "load": true,
+      "sides": "side",
+      "muscles": ["core"],
+      "scene": [{"t": "tower", "at": [-7.6, 2.6], "yaw": 90, "pulley": 10.9, "to": "grips"}, {"t": "rod", "from": ["grips", 0, 0.6, 0], "to": ["grips", 0, -0.6, 0], "r": 0.2, "c": "dark"}],
+      "start": {"hip": [0, 8.25, 0], "tilt": 0, "lean": 1, "foot": [1.5, 0.85, 0], "point": [0, 0.1, 1], "palm": [-1, 0, 0], "grip": 0.8, "hand": [0.28, 10.9, 2.5], "elbow": [1, -0.7, -0.3]},
+      "cam": {"az": -28, "at": [-1.6, 8, 0.4], "d": 47},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": {"hand": [0.28, 11.0, 5.0], "elbow": [1, -0.6, 0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [0.28, 11.0, 5.0], "elbow": [1, -0.6, 0]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "press-out-sit": {
+      "name": {"ar": "دفع الكيبل من الجانب جالسة", "en": "Seated cable press-out"},
+      "what": {"ar": "اجلسي وجانبكِ للكيبل، وادفعي المقبض للأمام دون أن يلتف جسمكِ.", "en": "Sit sideways to the cable and push the handle straight out without turning."},
+      "needs": {"ar": "جهاز الكيبل وكرسي", "en": "a cable machine and a chair"},
+      "feel": {"ar": "البطن العميقة", "en": "Deep stomach muscles"},
+      "steps": [
+        {"ar": "اجلسي وجانبكِ للجهاز، والمقبض بكلتا اليدين عند الصدر.", "en": "Sit sideways to the machine, holding the handle at your chest with both hands."},
+        {"ar": "ادفعي المقبض للأمام وأنتِ تُخرجين الزفير، والجسم ثابت.", "en": "Push the handle forward as you breathe out, body still."},
+        {"ar": "أرجعيه ببطء إلى الصدر، ثم بدّلي الجهة بعد انتهاء العدّ.", "en": "Bring it back slowly. Change sides when the count ends."}
+      ],
+      "care": {"ar": "لا تدعي جسمكِ يلتف نحو الجهاز. إذا برز بطنكِ على شكل قمة فتوقفي وخففي الوزن.", "en": "Do not let your body turn. If your belly bulges into a ridge, stop and use less weight."},
+      "load": true,
+      "sides": "side",
+      "muscles": ["core"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "tower", "at": [-7.6, 2.6], "yaw": 90, "pulley": 8.4, "to": "grips"}, {"t": "rod", "from": ["grips", 0, 0.6, 0], "to": ["grips", 0, -0.6, 0], "r": 0.2, "c": "dark"}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 2, "foot": [1.5, 0.85, 3.6], "point": [0, 0.1, 1], "palm": [-1, 0, 0], "grip": 0.8, "hand": [0.28, 8.6, 2.5], "elbow": [1, -0.7, -0.3]},
+      "cam": {"az": -28, "at": [-1.6, 7.6, 1], "d": 47},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": {"hand": [0.28, 8.7, 5.0], "elbow": [1, -0.6, 0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [0.28, 8.7, 5.0], "elbow": [1, -0.6, 0]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "press-out-band": {
+      "name": {"ar": "دفع حبل المقاومة من الجانب جالسة", "en": "Seated band press-out"},
+      "what": {"ar": "اجلسي وجانبكِ للحبل المثبّت، وادفعيه للأمام دون أن يلتف جسمكِ.", "en": "Sit sideways to a fixed band and push it straight out without turning."},
+      "needs": {"ar": "كرسي وحبل مقاومة مثبّت بجانبكِ", "en": "a chair and a band fixed beside you"},
+      "feel": {"ar": "البطن العميقة", "en": "Deep stomach muscles"},
+      "steps": [
+        {"ar": "ثبّتي الحبل بجانبكِ بمستوى الصدر في شيء لا يتحرك.", "en": "Fix the band beside you at chest height to something that cannot move."},
+        {"ar": "ادفعي يديكِ للأمام وأنتِ تُخرجين الزفير، والجسم ثابت.", "en": "Push your hands forward as you breathe out, body still."},
+        {"ar": "أرجعيهما ببطء، ثم بدّلي الجهة بعد انتهاء العدّ.", "en": "Bring them back slowly. Change sides when the count ends."}
+      ],
+      "care": {"ar": "تأكدي أن الحبل غير ممزق، وأبعديه عن وجهكِ وبطنكِ.", "en": "Check the band for tears and keep it away from your face and belly."},
+      "sides": "side",
+      "muscles": ["core"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "post", "x": -7.4, "z": 2.6, "y": 8.5, "h": 12}, {"t": "band", "from": "grips", "to": [-7.1, 8.5, 2.6]}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 2, "foot": [1.5, 0.85, 3.6], "point": [0, 0.1, 1], "palm": [-1, 0, 0], "grip": 0.8, "hand": [0.28, 8.6, 2.5], "elbow": [1, -0.7, -0.3]},
+      "cam": {"az": -28, "at": [-2, 6.4, 1.2], "d": 43},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": {"hand": [0.28, 8.7, 5.0], "elbow": [1, -0.6, 0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [0.28, 8.7, 5.0], "elbow": [1, -0.6, 0]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "belly-breathing": {
+      "name": {"ar": "تنفس البطن مع الاستناد للحائط", "en": "Belly breathing on the wall"},
+      "what": {"ar": "قفي وظهركِ على الحائط، وتنفسي ببطء مع سحب البطن بلطف.", "en": "Stand with your back on the wall, breathe slowly and gently draw the belly in."},
+      "needs": {"ar": "حائط فقط", "en": "only a wall"},
+      "feel": {"ar": "البطن العميقة", "en": "Deep stomach muscles"},
+      "steps": [
+        {"ar": "أسندي ظهركِ على الحائط، والقدمان أمامه قليلًا، ويداكِ على بطنكِ.", "en": "Rest your back on the wall, feet a little in front, hands on your belly."},
+        {"ar": "خذي شهيقًا هادئًا من الأنف.", "en": "Breathe in gently through your nose."},
+        {"ar": "أخرجي الزفير ببطء من الفم واسحبي بطنكِ بلطف نحو الداخل.", "en": "Breathe out slowly through your mouth and gently draw your belly in."}
+      ],
+      "care": {"ar": "سحب خفيف فقط. لا تضغطي ولا تحبسي نفَسكِ.", "en": "Only a gentle pull. Do not push or hold your breath."},
+      "unit": "breath",
+      "muscles": ["core"],
+      "scene": [{"t": "wall", "z": -1.75}],
+      "start": {
+        "hip": [0, 8.3, -0.15],
+        "tilt": -3,
+        "lean": -1,
+        "head": 1,
+        "foot": [1.2, 0.85, 1.0],
+        "hand": [1.05, 9.1, 2.45],
+        "palm": [-0.15, -0.1, -1],
+        "point": [-1, -0.15, 0.15],
+        "grip": 0.12,
+        "elbow": [1, -0.5, -0.3],
+        "breath": 1
+      },
+      "cam": {"az": -42, "at": [0, 8.1, 0], "d": 43},
+      "moves": [
+        {"ms": 4200, "cue": {"ar": "زفير طويل، واسحبي البطن", "en": "Long breath out, draw the belly in"}, "pose": {"breath": -1, "hand": [1.02, 9.1, 2.2]}},
+        {"ms": 600, "cue": {"ar": "", "en": ""}, "pose": {"breath": -1, "hand": [1.02, 9.1, 2.2]}},
+        {"ms": 3400, "cue": {"ar": "شهيق هادئ", "en": "Gentle breath in"}, "pose": "start"}
+      ]
+    },
+    "lat-pulldown": {
+      "name": {"ar": "سحب البار من الأعلى", "en": "Lat pulldown, seated"},
+      "what": {"ar": "اجلسي واسحبي البار من الأعلى إلى أعلى الصدر.", "en": "Sit and pull a bar from above down to your upper chest."},
+      "needs": {"ar": "جهاز السحب العالي (Lat Pulldown)", "en": "a lat pulldown machine"},
+      "feel": {"ar": "الظهر والذراعان", "en": "Back and arms"},
+      "steps": [
+        {"ar": "أبعدي وسادة الفخذ عن بطنكِ، وامسكي البار بيدين متباعدتين.", "en": "Move the thigh pad away from your belly and hold the bar with wide hands."},
+        {"ar": "اسحبي البار أمام وجهكِ إلى أعلى الصدر وأنتِ تُخرجين الزفير.", "en": "Pull the bar in front of your face to your upper chest as you breathe out."},
+        {"ar": "أرجعيه ببطء حتى تمتد الذراعان.", "en": "Let it go up slowly until your arms are long."}
+      ],
+      "care": {"ar": "لا تسحبي البار خلف الرأس، ولا يلمس بطنكِ شيء.", "en": "Never pull the bar behind your head, and nothing should touch your belly."},
+      "load": true,
+      "muscles": ["lats", "upback", "biceps"],
+      "scene": [
+        {"t": "seat", "z": 0.1, "back": 0},
+        {"t": "tower", "at": [0, 6.4], "yaw": 180, "pulley": 17.6, "h": 18.6, "to": "ring"},
+        {"t": "rod", "from": [0, 18.6, 6], "to": [0, 18.6, 2.3], "r": 0.3},
+        {"t": "bar", "over": 1.3},
+        {"t": "rod", "from": "ring", "to": "grips", "r": 0.07, "c": "cable"}
+      ],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": -2, "foot": [1.5, 0.85, 3.6], "palm": [0, -0.2, 1], "point": [0, 1, 0.15], "grip": 1, "hand": [2.7, 13.4, 2.1], "head": -6, "elbow": [1, -0.6, 0.2]},
+      "cam": {"az": -50, "at": [0, 9.3, 1.6], "d": 54},
+      "ring": [0, 2.2, 0],
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"hand": [2.9, 9.9, 2.4], "lean": -7, "elbow": [1, -1, -0.4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [2.9, 9.9, 2.4], "lean": -7, "elbow": [1, -1, -0.4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "pulldown-straight": {
+      "name": {"ar": "سحب البار بذراعين ممدودتين", "en": "Straight-arm cable pulldown"},
+      "what": {"ar": "قفي وادفعي البار العالي للأسفل نحو الفخذين بذراعين ممدودتين.", "en": "Stand and push a high bar down toward your thighs with long arms."},
+      "needs": {"ar": "جهاز الكيبل من الأعلى مع بار", "en": "a high cable with a bar"},
+      "feel": {"ar": "الظهر", "en": "Back"},
+      "steps": [
+        {"ar": "قفي أمام الكيبل وامسكي البار بمستوى الكتفين.", "en": "Stand facing the cable and hold the bar at shoulder height."},
+        {"ar": "ادفعي البار للأسفل نحو الفخذين وأنتِ تُخرجين الزفير.", "en": "Push the bar down toward your thighs as you breathe out."},
+        {"ar": "أرجعيه ببطء، والذراعان ممدودتان.", "en": "Let it go up slowly, arms long."}
+      ],
+      "care": {"ar": "توقفي قبل أن يلمس البار بطنكِ.", "en": "Stop before the bar touches your belly."},
+      "load": true,
+      "muscles": ["lats"],
+      "scene": [{"t": "tower", "at": [0, 9.0], "yaw": 180, "pulley": 16.4, "to": "grips"}, {"t": "bar", "over": 0.7}],
+      "start": {"hip": [0, 8.3, -0.3], "tilt": 7, "lean": 11, "foot": [1.2, 0.85, 0], "hand": [1.35, 12.2, 5.4], "palm": [0, -1, 0], "point": [0, 0.1, 1], "grip": 1, "elbow": [0.8, -0.6, 0]},
+      "cam": {"az": -62, "at": [0, 8.6, 3.2], "d": 49},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي، زفير", "en": "Push, breathe out"}, "pose": {"hand": [1.55, 8.0, 4.0], "point": [0, -0.8, 0.6], "palm": [0, -0.6, -0.8]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [1.55, 8.0, 4.0], "point": [0, -0.8, 0.6], "palm": [0, -0.6, -0.8]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "pulldown-band": {
+      "name": {"ar": "سحب حبل المقاومة من الأعلى", "en": "Seated band pulldown"},
+      "what": {"ar": "اجلسي واسحبي حبلًا مثبّتًا فوقكِ للأسفل نحو الكتفين.", "en": "Sit and pull a band fixed above you down toward your shoulders."},
+      "needs": {"ar": "كرسي وحبل مقاومة مثبّت في الأعلى", "en": "a chair and a band fixed above you"},
+      "feel": {"ar": "الظهر", "en": "Back"},
+      "steps": [
+        {"ar": "ثبّتي الحبل فوقكِ في شيء قوي لا يتحرك، وامسكي طرفيه.", "en": "Fix the band above you to something strong that cannot move and hold both ends."},
+        {"ar": "اسحبي مرفقيكِ للأسفل وأنتِ تُخرجين الزفير.", "en": "Pull your elbows down as you breathe out."},
+        {"ar": "أرجعي يديكِ للأعلى ببطء.", "en": "Let your hands go up slowly."}
+      ],
+      "care": {"ar": "تأكدي أن الحبل غير ممزق، وأبعديه عن وجهكِ وبطنكِ.", "en": "Check the band for tears and keep it away from your face and belly."},
+      "muscles": ["lats", "upback"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "hook", "at": [0, 17.2, 2.4]}, {"t": "band", "from": "gripR", "to": [0, 16.85, 2.4]}, {"t": "band", "from": "gripL", "to": [0, 16.85, 2.4]}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": -2, "foot": [1.5, 0.85, 3.6], "palm": [0, -0.2, 1], "point": [0, 1, 0.15], "grip": 1, "hand": [1.5, 13.4, 2.3], "head": -6, "elbow": [1, -0.6, 0.2]},
+      "cam": {"az": -46, "at": [0, 9.0, 1.2], "d": 50},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"hand": [2.6, 9.9, 2.0], "lean": -4, "elbow": [1, -1, -0.4]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [2.6, 9.9, 2.0], "lean": -4, "elbow": [1, -1, -0.4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "arm-slides": {
+      "name": {"ar": "تحريك الذراعين على الحائط", "en": "Wall arm slides"},
+      "what": {"ar": "قفي وظهركِ على الحائط، وحرّكي ذراعيكِ للأعلى والأسفل.", "en": "Stand with your back on the wall and slide your arms up and down."},
+      "needs": {"ar": "حائط فقط", "en": "only a wall"},
+      "feel": {"ar": "الكتفان وأعلى الظهر", "en": "Shoulders and upper back"},
+      "steps": [
+        {"ar": "أسندي ظهركِ على الحائط، والمرفقان مثنيان والكفّان للأمام.", "en": "Rest your back on the wall, elbows bent and palms forward."},
+        {"ar": "مرّري ذراعيكِ للأعلى على الحائط وأنتِ تُخرجين الزفير.", "en": "Slide your arms up the wall as you breathe out."},
+        {"ar": "أنزليهما ببطء.", "en": "Slide them down slowly."}
+      ],
+      "care": {"ar": "ارفعي بالقدر المريح فقط، ولا تقوّسي ظهركِ.", "en": "Go only as high as is comfortable and do not arch your back."},
+      "muscles": ["upback", "shoulders"],
+      "scene": [{"t": "wall", "z": -1.75}],
+      "start": {"hip": [0, 8.3, -0.15], "tilt": -3, "lean": -1, "head": 1, "foot": [1.2, 0.85, 1.0], "hand": [3.4, 13.0, -0.95], "palm": [0, 0, 1], "point": [0, 1, 0], "grip": 0.05, "elbow": [1, -1, -0.4]},
+      "cam": {"az": -32, "at": [0, 8.9, 0], "d": 47},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ارفعي الذراعين، زفير", "en": "Arms up, breathe out"}, "pose": {"hand": [2.5, 16.6, -0.9], "elbow": [1, -0.2, -0.3], "shrug": [0, 14]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [2.5, 16.6, -0.9], "elbow": [1, -0.2, -0.3], "shrug": [0, 14]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "face-pull": {
+      "name": {"ar": "سحب الحبل نحو الوجه", "en": "Cable face pull"},
+      "what": {"ar": "قفي واسحبي حبل الكيبل نحو وجهكِ والمرفقان للخارج.", "en": "Stand and pull a rope toward your face, elbows out."},
+      "needs": {"ar": "جهاز الكيبل مع حبل", "en": "a cable machine with a rope"},
+      "feel": {"ar": "الكتفان وأعلى الظهر", "en": "Shoulders and upper back"},
+      "steps": [
+        {"ar": "اضبطي الكيبل بمستوى الوجه، وامسكي طرفي الحبل.", "en": "Set the cable at face height and hold both ends of the rope."},
+        {"ar": "اسحبي الحبل نحو وجهكِ والمرفقان للخارج وأنتِ تُخرجين الزفير.", "en": "Pull the rope toward your face, elbows out, as you breathe out."},
+        {"ar": "أرجعيه ببطء حتى تمتد الذراعان.", "en": "Let it go back slowly until your arms are long."}
+      ],
+      "care": {"ar": "استخدمي وزنًا خفيفًا، ولا ترجعي بجسمكِ للخلف.", "en": "Use a light weight and do not lean back."},
+      "load": true,
+      "muscles": ["shoulders", "upback"],
+      "scene": [
+        {"t": "tower", "at": [0, 10], "yaw": 180, "pulley": 13.6, "to": "ring"},
+        {"t": "rod", "from": "ring", "to": "gripR", "r": 0.11, "c": "dark"},
+        {"t": "rod", "from": "ring", "to": "gripL", "r": 0.11, "c": "dark"}
+      ],
+      "start": {"hip": [0, 8.4, 0], "tilt": 0, "lean": 2, "foot": [1.3, 0.85, 0], "hand": [0.5, 13.1, 5.0], "palm": [-1, 0, 0], "point": [0, 0, 1], "grip": 1, "elbow": [1, -0.3, 0]},
+      "cam": {"az": -50, "at": [0, 8.6, 3], "d": 48},
+      "ring": [0, 0, 1.6],
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"lean": -1, "hand": [2.0, 13.8, 2.0], "point": [-0.5, 0.6, 0.6], "palm": [-0.7, -0.6, 0], "elbow": [1, 0.05, -0.6]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"lean": -1, "hand": [2.0, 13.8, 2.0], "point": [-0.5, 0.6, 0.6], "palm": [-0.7, -0.6, 0], "elbow": [1, 0.05, -0.6]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "row-wide": {
+      "name": {"ar": "سحب الكيبل بمرفقين مفتوحين", "en": "Cable row with wide elbows"},
+      "what": {"ar": "اجلسي واسحبي المقبضين نحو أعلى الصدر والمرفقان للخارج.", "en": "Sit and pull the handles toward your upper chest, elbows out wide."},
+      "needs": {"ar": "جهاز الكيبل مع مقعد", "en": "a cable machine with a seat"},
+      "feel": {"ar": "الكتفان وأعلى الظهر", "en": "Shoulders and upper back"},
+      "steps": [
+        {"ar": "اجلسي وظهركِ مستقيم، والركبتان مثنيتان قليلًا.", "en": "Sit tall with your knees slightly bent."},
+        {"ar": "اسحبي والمرفقان للخارج بمستوى الكتفين تقريبًا، مع الزفير.", "en": "Pull with your elbows out, near shoulder height, as you breathe out."},
+        {"ar": "أرجعي ببطء حتى تمتد الذراعان.", "en": "Go back slowly until your arms are long."}
+      ],
+      "care": {"ar": "استخدمي وزنًا خفيفًا، ولا ترجعي بجسمكِ للخلف.", "en": "Use a light weight and do not lean back."},
+      "load": true,
+      "muscles": ["upback", "shoulders"],
+      "scene": [
+        {"t": "bench", "z": -0.6, "len": 6, "along": 1},
+        {"t": "tower", "at": [0, 11], "yaw": 180, "pulley": 9.0, "to": "ring"},
+        {"t": "box", "at": [0, 2.6, 7.7], "size": [4.6, 3.2, 0.3], "c": "dark", "rot": [-38, 0, 0]},
+        {"t": "rod", "from": [0, 1.2, 8], "to": [0, 0.5, 10.6], "r": 0.25},
+        {"t": "handle"},
+        {"t": "rod", "from": "gripR", "to": "ring", "r": 0.07, "c": "cable"},
+        {"t": "rod", "from": "gripL", "to": "ring", "r": 0.07, "c": "cable"}
+      ],
+      "start": {"hip": [0, 5.25, 0], "tilt": -3, "lean": 6, "foot": [1.25, 3.0, 6.3], "heel": -38, "point": [0, 0, 1], "palm": [0, -1, 0], "grip": 1, "hand": [0.9, 9.0, 5.5], "elbow": [1, -0.2, -0.1]},
+      "cam": {"az": -48, "at": [0, 7.4, 3.2], "d": 46},
+      "ring": [0, 0, 1.9],
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"lean": 0, "hand": [2.5, 8.9, 2.3], "elbow": [1, -0.05, -0.5]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"lean": 0, "hand": [2.5, 8.9, 2.3], "elbow": [1, -0.05, -0.5]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "band-apart": {
+      "name": {"ar": "فتح حبل المقاومة أمام الصدر", "en": "Band pull-apart"},
+      "what": {"ar": "امسكي الحبل أمام صدركِ وافتحي ذراعيكِ للجانبين.", "en": "Hold a band in front of your chest and open your arms to the sides."},
+      "needs": {"ar": "حبل مقاومة خفيف", "en": "a light stretch band"},
+      "feel": {"ar": "الكتفان وأعلى الظهر", "en": "Shoulders and upper back"},
+      "steps": [
+        {"ar": "امسكي الحبل بيدين ممدودتين أمامكِ بمستوى الصدر.", "en": "Hold the band with long arms in front of you at chest height."},
+        {"ar": "افتحي ذراعيكِ للجانبين وأنتِ تُخرجين الزفير.", "en": "Open your arms to the sides as you breathe out."},
+        {"ar": "أرجعيهما ببطء.", "en": "Bring them back slowly."}
+      ],
+      "care": {"ar": "تأكدي أن الحبل غير ممزق، وأبعديه عن وجهكِ وبطنكِ.", "en": "Check the band for tears and keep it away from your face and belly."},
+      "muscles": ["upback", "shoulders"],
+      "scene": [{"t": "band", "from": "gripR", "to": "gripL"}],
+      "start": {"hip": [0, 8.4, 0], "tilt": 0, "lean": 1, "foot": [1.3, 0.85, 0], "hand": [0.8, 12.0, 4.7], "palm": [0, -1, 0], "point": [0, 0, 1], "grip": 1, "elbow": [1, -0.6, 0]},
+      "cam": {"az": -30, "at": [0, 8.3, 0.6], "d": 43},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افتحي، زفير", "en": "Open, breathe out"}, "pose": {"hand": [4.3, 12.0, 2.9], "point": [0.75, 0, 0.65], "elbow": [0.6, -0.6, -0.6], "shrug": [10, 0]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [4.3, 12.0, 2.9], "point": [0.75, 0, 0.65], "elbow": [0.6, -0.6, -0.6], "shrug": [10, 0]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "w-squeeze": {
+      "name": {"ar": "ضم لوحي الكتف بشكل حرف W", "en": "\"W\" shoulder squeeze"},
+      "what": {"ar": "ارفعي ذراعيكِ بشكل حرف W، وضمّي لوحي الكتف ٣ ثوانٍ.", "en": "Lift your arms into a \"W\" and squeeze your shoulder blades for 3 seconds."},
+      "needs": {"ar": "لا شيء", "en": "nothing"},
+      "feel": {"ar": "الكتفان وأعلى الظهر", "en": "Shoulders and upper back"},
+      "steps": [
+        {"ar": "قفي مستقيمة، والمرفقان مثنيان والكفّان للأمام.", "en": "Stand tall, elbows bent and palms forward."},
+        {"ar": "اسحبي المرفقين للخلف وضمّي لوحي الكتف، واثبتي ٣ ثوانٍ.", "en": "Pull your elbows back, squeeze your shoulder blades and hold for 3 seconds."},
+        {"ar": "أرخي ببطء.", "en": "Relax slowly."}
+      ],
+      "care": {"ar": "لا ترفعي كتفيكِ نحو الأذنين.", "en": "Do not lift your shoulders toward your ears."},
+      "muscles": ["upback", "shoulders"],
+      "scene": [],
+      "start": {"hip": [0, 8.4, 0], "tilt": 0, "lean": 1, "foot": [1.3, 0.85, 0], "hand": [2.9, 13.4, 1.6], "palm": [0, 0, 1], "point": [0.15, 1, 0], "grip": 0.08, "elbow": [1, -1, 0.2]},
+      "cam": {"az": -150, "at": [0, 8.4, 0], "d": 43},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ضمّي الكتفين للخلف", "en": "Squeeze the shoulders back"}, "pose": {"hand": [3.5, 13.2, -0.1], "elbow": [0.8, -1, -0.8], "shrug": [14, -5], "lean": -1}},
+        {"ms": 3700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 3, "pose": {"hand": [3.5, 13.2, -0.1], "elbow": [0.8, -1, -0.8], "shrug": [14, -5], "lean": -1}},
+        {"ms": 1400, "cue": {"ar": "أرخي", "en": "Relax"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "calf-raise": {
+      "name": {"ar": "رفع الكعبين مع مسك الحاجز", "en": "Calf raise holding a rail"},
+      "what": {"ar": "امسكي الحاجز وارتفعي على أصابع قدميكِ.", "en": "Hold a rail and rise onto your toes."},
+      "needs": {"ar": "حاجز ثابت لا يتحرك", "en": "a fixed rail that cannot move"},
+      "feel": {"ar": "الساق من الخلف", "en": "Back of the lower legs"},
+      "steps": [
+        {"ar": "امسكي الحاجز بكلتا اليدين، والقدمان متباعدتان قليلًا.", "en": "Hold the rail with both hands, feet slightly apart."},
+        {"ar": "ارتفعي على أصابع قدميكِ ببطء وأنتِ تُخرجين الزفير.", "en": "Rise onto your toes slowly as you breathe out."},
+        {"ar": "أنزلي كعبيكِ ببطء.", "en": "Lower your heels slowly."}
+      ],
+      "care": {"ar": "إذا شعرتِ بشدّ عضلي أو ألم في الساق فتوقفي.", "en": "If you get a cramp or pain in the lower leg, stop."},
+      "muscles": ["calves"],
+      "scene": [{"t": "rail", "z": 3.95, "y": 9.25}],
+      "start": {"hip": [0, 8.4, 0], "tilt": 2, "lean": 4, "foot": [1.05, 0.85, 0], "hand": [1.35, 9.4, 3.85], "grip": 1, "palm": [0, -1, 0.1], "point": [0, 0.2, 1], "elbow": [0.6, -1, -0.1]},
+      "cam": {"az": -112, "at": [0, 7.8, 1.4], "d": 44},
+      "moves": [
+        {"ms": 2000, "cue": {"ar": "ارفعي الكعبين، زفير", "en": "Lift the heels, breathe out"}, "pose": {"hip": [0, 9.0, 0.35], "foot": [1.05, 1.5, 0.3], "heel": 34}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 9.0, 0.35], "foot": [1.05, 1.5, 0.3], "heel": 34}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "calf-raise-wall": {
+      "name": {"ar": "رفع الكعبين عند الحائط", "en": "Calf raise at the wall"},
+      "what": {"ar": "ضعي يديكِ على الحائط وارتفعي على أصابع قدميكِ.", "en": "Put your hands on the wall and rise onto your toes."},
+      "needs": {"ar": "حائط فقط", "en": "only a wall"},
+      "feel": {"ar": "الساق من الخلف", "en": "Back of the lower legs"},
+      "steps": [
+        {"ar": "قفي أمام الحائط وضعي يديكِ عليه.", "en": "Stand facing the wall with your hands on it."},
+        {"ar": "ارتفعي على أصابع قدميكِ ببطء وأنتِ تُخرجين الزفير.", "en": "Rise onto your toes slowly as you breathe out."},
+        {"ar": "أنزلي كعبيكِ ببطء.", "en": "Lower your heels slowly."}
+      ],
+      "care": {"ar": "إذا شعرتِ بشدّ عضلي أو ألم في الساق فتوقفي.", "en": "If you get a cramp or pain in the lower leg, stop."},
+      "muscles": ["calves"],
+      "scene": [{"t": "wall", "z": 4.75}],
+      "start": {"hip": [0, 8.4, 0], "tilt": 2, "lean": 4, "foot": [1.05, 0.85, 0], "hand": [1.5, 10.8, 4.6], "palm": [0, 0, 1], "point": [0, 1, 0.05], "grip": 0.02, "elbow": [0.7, -1, 0]},
+      "cam": {"az": -112, "at": [0, 7.8, 1.4], "d": 44},
+      "moves": [
+        {"ms": 2000, "cue": {"ar": "ارفعي الكعبين، زفير", "en": "Lift the heels, breathe out"}, "pose": {"hip": [0, 9.0, 0.35], "foot": [1.05, 1.5, 0.3], "heel": 34}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 9.0, 0.35], "foot": [1.05, 1.5, 0.3], "heel": 34}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "calf-machine": {
+      "name": {"ar": "جهاز رفع الكعبين جالسة", "en": "Seated calf machine"},
+      "what": {"ar": "اجلسي والوسادة على فخذيكِ، وارفعي كعبيكِ.", "en": "Sit with the pad on your thighs and lift your heels."},
+      "needs": {"ar": "جهاز رفع الكعبين جالسة (Seated Calf)", "en": "a seated calf machine"},
+      "feel": {"ar": "الساق من الخلف", "en": "Back of the lower legs"},
+      "steps": [
+        {"ar": "ضعي الوسادة على الفخذين قرب الركبتين، بعيدًا عن البطن.", "en": "Set the pad on your thighs near the knees, away from your belly."},
+        {"ar": "ارفعي كعبيكِ ببطء وأنتِ تُخرجين الزفير.", "en": "Lift your heels slowly as you breathe out."},
+        {"ar": "أنزلي كعبيكِ ببطء.", "en": "Lower your heels slowly."}
+      ],
+      "care": {"ar": "إذا شعرتِ بشدّ عضلي أو ألم في الساق فتوقفي.", "en": "If you get a cramp or pain in the lower leg, stop."},
+      "load": true,
+      "only": {"ar": "فقط إذا بقيت الوسادة على الفخذين بعيدًا عن بطنكِ.", "en": "Only if the pad stays on your thighs, away from your belly."},
+      "muscles": ["calves"],
+      "scene": [
+        {"t": "seat", "z": -0.1, "back": 0},
+        {"t": "roll", "at": ["kneeR", 1.0, 1.35, -0.75], "w": 3.8, "r": 0.5},
+        {"t": "rod", "from": ["kneeR", 1.0, 1.4, -0.7], "to": [0, 5.6, 9.2], "r": 0.22, "c": "steel"},
+        {"t": "rod", "from": [0, 5.6, 9.2], "to": [0, 0.2, 9.2], "r": 0.28},
+        {"t": "box", "at": [0, 0.2, 6], "size": [1, 0.4, 7.5], "c": "frame"},
+        {"t": "rod", "from": ["kneeR", 1.0, 2.6, 0.6], "to": ["kneeR", 1.0, 1.4, -0.1], "r": 0.16, "c": "steel"},
+        {"t": "rod", "from": ["kneeR", -0.3, 2.6, 0.6], "to": ["kneeR", 2.3, 2.6, 0.6], "r": 0.2, "c": "dark"}
+      ],
+      "start": {"hip": [0, 5.25, 0], "tilt": -2, "lean": 6, "foot": [1.0, 0.85, 3.5], "hand": [0.95, 7.5, 4.1], "grip": 1, "palm": [0, -1, 0], "point": [0, 0, 1], "elbow": [0.6, -1, -0.3]},
+      "cam": {"az": -64, "at": [0, 5.8, 3.2], "d": 41},
+      "moves": [
+        {"ms": 2000, "cue": {"ar": "ارفعي الكعبين، زفير", "en": "Lift the heels, breathe out"}, "pose": {"foot": [1.0, 1.42, 3.75], "heel": 30, "hand": [0.95, 8.05, 4.2]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"foot": [1.0, 1.42, 3.75], "heel": 30, "hand": [0.95, 8.05, 4.2]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "calf-seated-db": {
+      "name": {"ar": "رفع الكعبين جالسة مع الدمبل", "en": "Seated heel raise with dumbbells"},
+      "what": {"ar": "اجلسي ومعكِ دمبل خفيف على كل فخذ، وارفعي كعبيكِ.", "en": "Sit with a light dumbbell on each thigh and lift your heels."},
+      "needs": {"ar": "كرسي ثابت ودمبل خفيف", "en": "a firm chair and light dumbbells"},
+      "feel": {"ar": "الساق من الخلف", "en": "Back of the lower legs"},
+      "steps": [
+        {"ar": "اجلسي مستقيمة، وضعي دمبل خفيفًا على كل فخذ وثبّتيه بيدكِ.", "en": "Sit tall, rest a light dumbbell on each thigh and hold it there."},
+        {"ar": "ارفعي كعبيكِ ببطء وأنتِ تُخرجين الزفير.", "en": "Lift your heels slowly as you breathe out."},
+        {"ar": "أنزلي كعبيكِ ببطء.", "en": "Lower your heels slowly."}
+      ],
+      "care": {"ar": "أبعدي الدمبل عن بطنكِ. إذا شعرتِ بشدّ عضلي فتوقفي.", "en": "Keep the dumbbells away from your belly. If you get a cramp, stop."},
+      "load": "dumbbell",
+      "muscles": ["calves"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "db"}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -2, "lean": 6, "foot": [1.35, 0.85, 3.5], "hand": [1.35, 6.75, 2.5], "grip": 1, "palm": [0, -1, 0.15], "point": [0, -0.1, 1], "elbow": [0.7, -0.5, -1]},
+      "cam": {"az": -64, "at": [0, 5.9, 1.8], "d": 40},
+      "moves": [
+        {"ms": 2000, "cue": {"ar": "ارفعي الكعبين، زفير", "en": "Lift the heels, breathe out"}, "pose": {"foot": [1.35, 1.42, 3.75], "heel": 30, "hand": [1.35, 7.2, 2.55]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"foot": [1.35, 1.42, 3.75], "heel": 30, "hand": [1.35, 7.2, 2.55]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "loop-press-out": {
+      "name": {"ar": "فتح الركبتين بحبل المقاومة جالسة", "en": "Seated knee press-out with the loop band"},
+      "what": {"ar": "اجلسي والحبل فوق الركبتين مباشرة، وافتحي ركبتيكِ بلطف.", "en": "Sit with the loop band just above your knees and gently push the knees apart."},
+      "needs": {"ar": "كرسي وحبل مقاومة دائري", "en": "a chair and a loop band"},
+      "feel": {"ar": "جانب الورك والمؤخرة", "en": "Side of the hips and glutes"},
+      "steps": [
+        {"ar": "اجلسي مستقيمة، والحبل فوق الركبتين مباشرة، والقدمان ثابتتان.", "en": "Sit tall, the band just above your knees, feet flat."},
+        {"ar": "افتحي ركبتيكِ بلطف وأنتِ تُخرجين الزفير.", "en": "Gently open your knees as you breathe out."},
+        {"ar": "أرجعيهما ببطء.", "en": "Bring them back slowly."}
+      ],
+      "care": {"ar": "إذا شعرتِ بألم في مقدمة الحوض فاتركي هذا التمرين وأخبري طبيبكِ.", "en": "If the front of the pelvis hurts, skip this exercise and tell your doctor."},
+      "only": {"ar": "وأنتِ جالسة فقط.", "en": "Only while sitting."},
+      "muscles": ["sidehip", "glutes"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "loop"}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 2, "foot": [1.15, 0.85, 3.6], "knee": [-0.05, 0, 1], "hand": [2.3, 4.7, 0.3], "palm": [0, -1, 0], "point": [0.1, -0.2, 1], "grip": 0.3, "elbow": [0.7, 0, -1]},
+      "cam": {"az": -55, "at": [0, 6, 1.4], "d": 41, "el": 14},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افتحي الركبتين، زفير", "en": "Open the knees, breathe out"}, "pose": {"knee": [0.75, 0, 1], "foot": [1.3, 0.85, 3.6]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"knee": [0.75, 0, 1], "foot": [1.3, 0.85, 3.6]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "side-hold": {
+      "name": {"ar": "حمل الدمبل بجانب واحد", "en": "One-side dumbbell hold"},
+      "what": {"ar": "قفي مستقيمة قرب الحائط ومعكِ دمبل في يد واحدة، بدون ميلان.", "en": "Stand tall near the wall with one dumbbell at your side, without leaning."},
+      "needs": {"ar": "دمبل خفيف وحائط", "en": "a light dumbbell and a wall"},
+      "feel": {"ar": "البطن وجانب الجسم", "en": "Stomach and side of the body"},
+      "steps": [
+        {"ar": "امسكي الدمبل بيد، وضعي اليد الأخرى على الحائط بلطف.", "en": "Hold the dumbbell in one hand and rest the other hand on the wall."},
+        {"ar": "قفي مستقيمة كأنكِ تطولين، ولا تميلي نحو الوزن.", "en": "Stand tall and do not lean toward the weight."},
+        {"ar": "تنفسي بهدوء حتى ينتهي العدّ، ثم بدّلي الجهة.", "en": "Breathe calmly until the count ends, then change sides."}
+      ],
+      "care": {"ar": "إذا شعرتِ بأن توازنكِ ضعيف فأنزلي الدمبل.", "en": "If you feel unsteady, put the dumbbell down."},
+      "load": "dumbbell",
+      "sides": "side",
+      "timed": true,
+      "muscles": ["core", "sidehip"],
+      "scene": [{"t": "wall", "side": 4.4, "w": 16}, {"t": "db", "hand": "R"}],
+      "start": {
+        "hip": [0, 8.4, 0],
+        "tilt": 0,
+        "lean": 1,
+        "foot": [1.05, 0.85, 0],
+        "relR": [0.6, -4.7, 0.2],
+        "hangR": 1,
+        "gripR": 1,
+        "palmR": [-1, 0, 0],
+        "pointR": [0, -1, 0.05],
+        "handL": [4.05, 10.4, 1.6],
+        "palmL": [1, 0, 0],
+        "pointL": [0, 0.8, 0.6],
+        "gripL": 0.03,
+        "elbowL": [0.3, -1, -0.4],
+        "breath": 0
+      },
+      "cam": {"az": -34, "at": [0.4, 8, 0], "d": 43},
+      "moves": [
+        {"ms": 2000, "cue": {"ar": "قفي مستقيمة وتنفسي", "en": "Stand tall and breathe"}, "pose": {"breath": 0.7}},
+        {"ms": 2000, "cue": {"ar": "قفي مستقيمة وتنفسي", "en": "Stand tall and breathe"}, "pose": "start"}
+      ]
+    }
+  },
+  "placePics": {"gym": "seated-row", "home": "sit-to-stand-db"},
+  "muscles": {
+    "quads": {"ar": "مقدمة الفخذ", "en": "Front of the thighs"},
+    "hams": {"ar": "خلفية الفخذ", "en": "Back of the thighs"},
+    "glutes": {"ar": "المؤخرة", "en": "Glutes"},
+    "sidehip": {"ar": "جانب الورك", "en": "Side of the hips"},
+    "calves": {"ar": "الساق من الخلف", "en": "Back of the lower legs"},
+    "core": {"ar": "البطن العميقة", "en": "Deep stomach"},
+    "chest": {"ar": "الصدر", "en": "Chest"},
+    "upback": {"ar": "أعلى الظهر", "en": "Upper back"},
+    "lats": {"ar": "جانبا الظهر", "en": "Sides of the back"},
+    "shoulders": {"ar": "الكتفان", "en": "Shoulders"},
+    "biceps": {"ar": "مقدمة الذراع", "en": "Front of the arms"},
+    "triceps": {"ar": "خلفية الذراع", "en": "Back of the arms"}
+  }
+}
