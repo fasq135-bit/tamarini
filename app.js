@@ -52,6 +52,7 @@ const phase = () => plan.phases.find(p => p.id === plan.activePhase) || plan.pha
 const dayOf = id => phase().days.find(d => d.id === id);
 const dayNo = id => phase().days.findIndex(d => d.id === id) + 1;
 const done = () => db.sessions.filter(s => s.phase === phase().id);
+const planned = () => itemsOf(dayOf(view.id)).find(i => i.ex === view.ex); // the list entry, which holds all the ways
 const isSoon = i => !i.ex || !plan.exercises[i.ex]; // no figure for it yet
 // An exercise in a day can have other ways to do it (alts). Progress is counted under the
 // planned exercise (slot), so switching in the middle of a workout loses nothing.
@@ -131,19 +132,19 @@ const S = {
 
   ex() {
     const i = item(), e = plan.exercises[i.ex], n = setsDone(view.id, i.slot), w = weightOf(i.ex), step = e.load === 'dumbbell' ? .5 : 2.5;
-    return top_('day') + `<div><h1>${esc(L(e.name))}</h1><p class="soft">${esc(L(e.what))}</p></div>${e.only ? `<p class="only">${esc(L(e.only))}</p>` : ''}
+    return top_(view.from || 'day') + `<div><h1>${esc(L(e.name))}</h1><p class="soft">${esc(L(e.what))}</p></div>${e.only ? `<p class="only">${esc(L(e.only))}</p>` : ''}
       <div><div class="stage fig" id="fig" role="img" aria-label="${esc(L(e.name))}">${pic(i.ex)}</div><p class="soft small center" id="turn" hidden>${t('turn')}</p></div>
       <p class="feel">${t('feel', { x: esc(L(e.feel)) })}</p>
       <div class="card nums"><div><b>${num(i.sets)}</b>${t('sets')}</div><div><b>${num(size(i))}</b>${unit(i)}${e.sides ? ' ' + t('reps_' + e.sides) : ''}</div><div><b>${num(i.rest)}</b>${t('rest')}</div></div>
       <button class="btn" data-act="play">${n >= i.sets ? t('again') : t('start')}</button>
-      ${ways(i).length > 1 ? `<button class="btn alt" data-go="alts">${t(place() === 'gym' ? 'other_gym' : 'other')}</button>` : ''}
+      ${ways(planned()).length > 1 ? `<button class="btn alt" data-go="alts">${t(place() === 'gym' ? 'other_gym' : 'other')}</button>` : ''}
       ${e.load ? `<div class="card stepper"><b>${t(e.load === 'dumbbell' ? 'each_hand' : 'weight')}</b><div class="ctl"><button data-w="${-step}" aria-label="−">−</button><output>${num(w)} ${t('kg')}</output><button data-w="${step}" aria-label="+">+</button></div></div>` : ''}
       <section class="card stack"><h2>${t('how')}</h2><ol class="steps">${e.steps.map((s, k) => `<li data-n="${num(k + 1)}"><span>${esc(L(s))}</span></li>`).join('')}</ol></section>
       <p class="note">${esc(L(e.care))}</p>${muscles(e)}`;
   },
 
   alts() {
-    const now = item(), all = ways(itemsOf(dayOf(view.id)).find(i => i.ex === view.ex));
+    const now = item(), all = ways(planned());
     return top_('ex') + `<div><h1>${t('other_h')}</h1><p class="soft">${t('other_p')}</p></div>
       <ul class="list">${all.map(w => { const e = plan.exercises[w.ex], on = w.ex === now.ex; return `<li><button class="item ${on ? 'sel' : ''}" data-pick="${w.ex}" aria-pressed="${on}"><span class="pic">${pic(w.ex)}</span><span class="t"><b>${esc(L(e.name))}</b><span class="soft small">${esc(L(e.what))}<br>${e.only ? `<b class="only">${esc(L(e.only))}</b>` : ''}${e.needs ? `<b class="needs">${t('needs', { x: esc(L(e.needs)) })}</b>` : ''}${amount(w)}</span></span>${on ? '<span class="tag ok">✓</span>' : ''}</button></li>`; }).join('')}</ul>
       ${phase().altSafety ? `<section class="note"><h2>${t('saf')}</h2><ul class="plain">${phase().altSafety.map(x => `<li>${esc(L(x))}</li>`).join('')}</ul></section>` : ''}`;
@@ -207,7 +208,7 @@ function go(name, extra = {}) {
   if (name === 'warn') { if (play) play.paused = true; hush(); view = { name, back: view }; return render(); }
   if (name === '_back') { view = view.back || { name: 'home' }; if (view.name === 'play' && play) resync(); return render(); }
   if (view.name === 'play') { play = null; lock(false); hush(); }
-  view = { ...view, ...extra, name }; render();
+  view = { ...view, from: null, ...extra, name }; render();
 }
 function toast(s) { const o = $('.toast'); if (o) o.remove(); const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = s; document.body.append(d); setTimeout(() => d.remove(), 3500); }
 
@@ -333,7 +334,7 @@ document.addEventListener('click', ev => {
     if (!has && [(n + 1) % 7, (n + 6) % 7].some(x => db.gymDays.includes(x))) return toast(t('adj'));
     if (has && db.gymDays.length === 1) return;
     db.gymDays = has ? db.gymDays.filter(x => x !== n) : [...db.gymDays, n].sort(); save(); render(true); }
-  else if (d.pick) { db.choices[choiceKey(view.ex)] = d.pick; save(); go('ex'); }
+  else if (d.pick) { db.choices[choiceKey(view.ex)] = d.pick; save(); go('ex', { from: 'alts' }); } // back returns to the list of ways
   else if (d.w) { const x = item().ex; db.weights[x] = Math.max(0, Math.min(plan.exercises[x].load === 'dumbbell' ? phase().maxDumbbell || 5 : 200, weightOf(x) + +d.w)); save(); $('.stepper output').textContent = `${num(db.weights[x])} ${t('kg')}`; }
   else if (d.go) go(d.go, { ...(d.id && { id: d.id }), ...(d.ex && { ex: d.ex }) });
   else if (d.act) ACT[d.act]();
