@@ -4,6 +4,7 @@ const T = {
   ar: { app: 'Wajood Workout App', back: 'رجوع', day: 'اليوم {n}', today: 'تمرين اليوم', next: 'التمرين القادم', rest_day: 'اليوم راحة', rest_day2: 'لا تتمرني يومين متتاليين. المشي الخفيف مناسب إذا كنتِ بخير.',
     done_today: 'أنهيتِ تمرين اليوم', open: 'ابدئي التمرين', cont: 'أكملي التمرين', view: 'شاهدي التمرين', all_days: 'أيام البرنامج', last: 'آخر مرة: {d}', never: 'لم تبدئيه بعد',
     doc: 'لا تبدئي هذا البرنامج قبل موافقة طبيبكِ. تجربة التطبيق نفسه لا مشكلة فيها.', doc_ok: 'طبيبي وافق على البرنامج', soon: 'قريبًا', before: 'قبل التمارين', after: 'بعد التمارين', ex: 'التمارين',
+    easy: 'أسهل', inside: 'ماذا يحدث في الداخل', floor: 'عضلات قاع الحوض ترتفع عند الشدّ وتنزل عند الإرخاء', baby: 'الطفل', bladder: 'المثانة', frontbone: 'عظمة أمامية', tailbone: 'العصعص',
     sets: 'مجموعات', reps: 'عدّات', reps_leg: 'لكل رجل', reps_arm: 'لكل ذراع', reps_side: 'لكل جهة', secs: 'ثانية', breaths: 'أنفاس', of: 'من {n}', works: 'العضلة التي تعمل', front: 'من الأمام', backv: 'من الخلف', turn: 'حرّكي الصورة بإصبعكِ لتريها من جهة أخرى', right_side: 'الجهة اليمنى', left_side: 'الجهة اليسرى', swap_side: 'بدّلي الجهة', voice: 'صوت يرشدكِ ويعدّ معكِ', voice_p: 'يعمل بدون إنترنت، وبنفس لغة التطبيق.', voice_try: 'جرّبي الصوت', rest: 'راحة (ثانية)', how: 'طريقة التمرين', feel: 'تشعرين به في: {x}', start: 'ابدئي', again: 'أعيدي التمرين', weight: 'الوزن', kg: 'كجم',
     set_of: 'المجموعة {a} من {b}', ready: 'استعدّي', left: 'باقي', pause: 'إيقاف مؤقت', resume: 'متابعة', set_done: 'أنهيتُ المجموعة', right_leg: 'الرجل اليمنى', left_leg: 'الرجل اليسرى', right_arm: 'الذراع اليمنى', left_arm: 'الذراع اليسرى', swap_leg: 'بدّلي الرجل', swap_arm: 'بدّلي الذراع', each_hand: 'الوزن في كل يد', im_ready: 'أنا جاهزة',
     resting: 'راحة', more: '+١٥ ثانية', skip: 'تخطّي الراحة', rest_hint: 'تنفّسي واشربي ماء. خذي وقتًا أطول إذا أردتِ.', finish: 'إنهاء وحفظ', finished: 'أحسنتِ', saved: 'حُفظ تمرينكِ في هذا الهاتف.', home: 'الرئيسية', nextex: 'التمرين التالي', back_day: 'رجوع إلى اليوم',
@@ -13,6 +14,7 @@ const T = {
   en: { app: 'Wajood Workout App', back: 'Back', day: 'Day {n}', today: "Today's workout", next: 'Next workout', rest_day: 'Rest day', rest_day2: 'Do not train two days in a row. An easy walk is fine if you feel well.',
     done_today: "Today's workout is done", open: 'Start workout', cont: 'Continue workout', view: 'See the workout', all_days: 'Program days', last: 'Last time: {d}', never: 'Not started yet',
     doc: 'Do not start this program until your doctor approves it. Trying out the app itself is fine.', doc_ok: 'My doctor approved the program', soon: 'Soon', before: 'Before the exercises', after: 'After the exercises', ex: 'Exercises',
+    easy: 'Easier', inside: 'What happens inside', floor: 'The pelvic floor muscles lift when you squeeze and drop when you let go', baby: 'Baby', bladder: 'Bladder', frontbone: 'Front bone', tailbone: 'Tailbone',
     sets: 'sets', reps: 'reps', reps_leg: 'each leg', reps_arm: 'each arm', reps_side: 'each side', secs: 'seconds', breaths: 'breaths', of: 'of {n}', works: 'The muscle that works', front: 'Front', backv: 'Back', turn: 'Drag the picture to see it from another side', right_side: 'Right side', left_side: 'Left side', swap_side: 'Change sides', voice: 'A voice that guides you and counts', voice_p: 'Works without internet, in the same language as the app.', voice_try: 'Try the voice', rest: 'rest (sec)', how: 'How to do it', feel: 'You feel it in: {x}', start: 'Start', again: 'Do it again', weight: 'Weight', kg: 'kg',
     set_of: 'Set {a} of {b}', ready: 'Get ready', left: 'left', pause: 'Pause', resume: 'Resume', set_done: 'I finished the set', right_leg: 'Right leg', left_leg: 'Left leg', right_arm: 'Right arm', left_arm: 'Left arm', swap_leg: 'Change legs', swap_arm: 'Change arms', each_hand: 'Weight in each hand', im_ready: "I'm ready",
     resting: 'Rest', more: '+15 seconds', skip: 'Skip rest', rest_hint: 'Breathe and drink some water. Take longer if you want.', finish: 'Finish and save', finished: 'Well done', saved: 'Your workout is saved on this phone.', home: 'Home', nextex: 'Next exercise', back_day: 'Back to the day',
@@ -134,19 +136,20 @@ const S = {
     const i = item(), e = plan.exercises[i.ex], n = setsDone(view.id, i.slot), w = weightOf(i.ex), step = e.load === 'dumbbell' ? .5 : 2.5;
     return top_(view.from || 'day') + `<div><h1>${esc(L(e.name))}</h1><p class="soft">${esc(L(e.what))}</p></div>${e.only ? `<p class="only">${esc(L(e.only))}</p>` : ''}
       <div><div class="stage fig" id="fig" role="img" aria-label="${esc(L(e.name))}">${pic(i.ex)}</div><p class="soft small center" id="turn" hidden>${t('turn')}</p></div>
+      ${e.diagram ? `<section class="card stack"><h2>${t('inside')}</h2><div class="dia" id="dia">${diagram()}</div><p class="cue center" id="diacue"></p></section>` : ''}
       <p class="feel">${t('feel', { x: esc(L(e.feel)) })}</p>
-      <div class="card nums"><div><b>${num(i.sets)}</b>${t('sets')}</div><div><b>${num(size(i))}</b>${unit(i)}${e.sides ? ' ' + t('reps_' + e.sides) : ''}</div><div><b>${num(i.rest)}</b>${t('rest')}</div></div>
+      <div class="card nums"><div><b>${num(i.sets)}</b>${t('sets')}</div><div><b>${num(size(i))}</b>${unit(i)}${e.sides ? ' ' + t('reps_' + e.sides) : ''}</div>${i.sets > 1 ? `<div><b>${num(i.rest)}</b>${t('rest')}</div>` : ''}</div>
       <button class="btn" data-act="play">${n >= i.sets ? t('again') : t('start')}</button>
       ${ways(planned()).length > 1 ? `<button class="btn alt" data-go="alts">${t(place() === 'gym' ? 'other_gym' : 'other')}</button>` : ''}
       ${e.load ? `<div class="card stepper"><b>${t(e.load === 'dumbbell' ? 'each_hand' : 'weight')}</b><div class="ctl"><button data-w="${-step}" aria-label="−">−</button><output>${num(w)} ${t('kg')}</output><button data-w="${step}" aria-label="+">+</button></div></div>` : ''}
       <section class="card stack"><h2>${t('how')}</h2><ol class="steps">${e.steps.map((s, k) => `<li data-n="${num(k + 1)}"><span>${esc(L(s))}</span></li>`).join('')}</ol></section>
-      <p class="note">${esc(L(e.care))}</p>${muscles(e)}`;
+      <p class="note">${esc(L(e.care))}</p>${e.diagram ? '' : muscles(e)}`;
   },
 
   alts() {
     const now = item(), all = ways(planned());
     return top_('ex') + `<div><h1>${t('other_h')}</h1><p class="soft">${t('other_p')}</p></div>
-      <ul class="list">${all.map(w => { const e = plan.exercises[w.ex], on = w.ex === now.ex; return `<li><button class="item ${on ? 'sel' : ''}" data-pick="${w.ex}" aria-pressed="${on}"><span class="pic">${pic(w.ex)}</span><span class="t"><b>${esc(L(e.name))}</b><span class="soft small">${esc(L(e.what))}<br>${e.only ? `<b class="only">${esc(L(e.only))}</b>` : ''}${e.needs ? `<b class="needs">${t('needs', { x: esc(L(e.needs)) })}</b>` : ''}${amount(w)}</span></span>${on ? '<span class="tag ok">✓</span>' : ''}</button></li>`; }).join('')}</ul>
+      <ul class="list">${all.map(w => { const e = plan.exercises[w.ex], on = w.ex === now.ex; return `<li><button class="item ${on ? 'sel' : ''}" data-pick="${w.ex}" aria-pressed="${on}"><span class="pic">${pic(w.ex)}</span><span class="t"><b>${esc(L(e.name))}</b><span class="soft small">${esc(L(e.what))}<br>${e.only ? `<b class="only">${esc(L(e.only))}</b>` : ''}${e.needs ? `<b class="needs">${t('needs', { x: esc(L(e.needs)) })}</b>` : ''}${amount(w)}${w.easy ? ` <b class="easy">${t('easy')}</b>` : ''}</span></span>${on ? '<span class="tag ok">✓</span>' : ''}</button></li>`; }).join('')}</ul>
       ${phase().altSafety ? `<section class="note"><h2>${t('saf')}</h2><ul class="plain">${phase().altSafety.map(x => `<li>${esc(L(x))}</li>`).join('')}</ul></section>` : ''}`;
   },
 
@@ -156,7 +159,7 @@ const S = {
     const head = top_('ex', `<button class="icon" data-act="voice" aria-pressed="${db.voice}" aria-label="${t('voice')}">${db.voice ? ICON.voice : ICON.mute}</button>`) + `<h2>${esc(L(e.name))}</h2>${dots}<p class="soft">${t('set_of', { a: p.set + 1, b: i.sets })}${side && p.mode !== 'rest' ? ' · <b>' + side + '</b>' : ''}</p>`;
     if (p.mode === 'rest' || p.mode === 'swap') return head + `<div class="mid"><h1>${p.mode === 'rest' ? t('resting') : t('swap_' + e.sides)}</h1>${p.mode === 'rest' ? `<div class="big" id="big"></div><div class="track"><i id="track"></i></div><p class="soft">${t('rest_hint')}</p>` : `<h1>${side}</h1>`}</div>
       ${p.mode === 'rest' ? `<div class="row"><button class="btn alt" data-act="more">${t('more')}</button><button class="btn" data-act="skip">${t('skip')}</button></div>` : `<button class="btn" data-act="skip">${t('im_ready')}</button>`}`;
-    return head + `<div class="stage fig" id="fig" aria-hidden="true">${pic(i.ex)}</div><div class="mid"><div class="big" id="big"></div><p class="soft of" id="of"></p><p class="cue" id="cue"></p></div>
+    return head + `<div class="stage fig" id="fig" aria-hidden="true">${e.diagram ? diagram() : pic(i.ex)}</div><div class="mid"><div class="big" id="big"></div><p class="soft of" id="of"></p><p class="cue" id="cue"></p></div>
       <div class="row"><button class="btn alt" data-act="pause">${p.paused ? t('resume') : t('pause')}</button><button class="btn" data-act="setdone">${t('set_done')}</button></div>`;
   },
 
@@ -220,6 +223,19 @@ async function asset(f, kind) {
   if (ASSETS) return kind === 'json' ? JSON.parse(new TextDecoder().decode(bytes(ASSETS[f]))) : bytes(ASSETS[f]);
   const r = await fetch(f); return kind === 'json' ? r.json() : r.arrayBuffer();
 }
+// The pelvic floor squeeze cannot be seen from outside, so this drawing shows it: a side view of the
+// pelvis, where the muscle hangs between two bones like a hammock and lifts when she squeezes.
+const diagram = () => `<svg viewBox="0 0 360 300" role="img" aria-label="${t('floor')}"><rect x="40" y="262" width="230" height="13" rx="6" fill="#33425C"/>
+  <path d="M96 0C78 60 88 100 76 150C62 196 58 262 104 262L352 262L352 196L292 192C318 150 316 60 262 26C246 14 238 8 236 0Z" fill="#F3D9C6"/>
+  <path d="M112 0C100 60 112 110 106 158C104 180 112 196 124 206" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/><ellipse cx="262" cy="196" rx="13" ry="19" transform="rotate(-24 262 196)" fill="#fff"/>
+  <g id="organs"><ellipse cx="206" cy="92" rx="74" ry="80" fill="#F6B9B4"/><circle cx="200" cy="130" r="27" fill="#FBE3D9"/><path d="M226 118C258 96 250 42 212 36C178 32 166 62 178 90C184 104 190 108 196 110Z" fill="#FBE3D9"/><ellipse cx="232" cy="184" rx="21" ry="13" transform="rotate(18 232 184)" fill="#F4CF5B"/></g>
+  <path id="floor" fill="none" stroke-width="13" stroke-linecap="round"/><g id="lift" fill="none" stroke="#C62F21" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M172 256V238M164 245L172 237L180 245M204 256V238M196 245L204 237L212 245"/></g>
+  <g font-size="14" font-weight="700" fill="#1B2740" text-anchor="middle"><text x="155" y="295" fill="#C62F21">${L(plan.muscles.pelvicfloor)}</text><text x="206" y="66">${t('baby')}</text><text x="306" y="236">${t('frontbone')}</text><path d="M290 224L271 208" stroke="#1B2740" stroke-width="1.5"/><text x="42" y="196">${t('tailbone')}</text><path d="M68 197L114 203" stroke="#1B2740" stroke-width="1.5"/><text x="318" y="160">${t('bladder')}</text><path d="M290 160L250 180" stroke="#1B2740" stroke-width="1.5"/></g></svg>`;
+function drawDiagram(e, ms) {
+  const f = $('#floor'); if (!f) return; const s = Figure.step(e, ms), ease = x => { x = Math.max(0, Math.min(1, x)); return x * x * (3 - 2 * x); }, up = s.i === 0 ? ease(s.ms / 1300) : s.i === 1 ? 1 : s.i === 2 ? 1 - ease(s.ms / 1600) : 0;
+  f.setAttribute('d', `M124 208Q190 ${258 - 52 * up} 256 210`); f.setAttribute('stroke', up > .5 ? '#D8402F' : '#E79086'); f.setAttribute('stroke-width', 12 + 5 * up);
+  $('#organs').setAttribute('transform', `translate(0 ${-7 * up})`); $('#lift').setAttribute('opacity', up);
+}
 let no3d = false;
 // Puts her on the page. Until she is ready, or on a phone that can't show 3D, the still picture stays.
 async function animate(e) {
@@ -230,13 +246,15 @@ async function animate(e) {
   return true;
 }
 function demo() {
-  const e = plan.exercises[item().ex], el = $('#fig'), one = Figure.total(e); let t0 = 0, last = 0;
+  const e = plan.exercises[item().ex], el = $('#fig'), one = Figure.total(e); let t0 = 0, last = 0, ok3d = false;
   const f = n => {
     if ($('#fig') !== el) return; t0 = t0 || n;
-    if (n - last > 28 && el.getBoundingClientRect().bottom > 0) { last = n; const x = n - t0; Figure.draw(x % one, e.sides && Math.floor(x / one) % 4 > 1); }
+    if (n - last > 28 && (e.diagram || el.getBoundingClientRect().bottom > 0)) { last = n; const x = n - t0; if (ok3d) Figure.draw(x % one, e.sides && Math.floor(x / one) % 4 > 1);
+      if (e.diagram) { const m = x % one, s = Figure.step(e, m); drawDiagram(e, m); const c = $('#diacue'), w = L(s.m.cue) || '\u00a0'; if (c && c.textContent !== w) c.textContent = w; } }
     loop = requestAnimationFrame(f);
   };
-  animate(e).then(ok => { if (ok) loop = requestAnimationFrame(f); });
+  if (e.diagram) loop = requestAnimationFrame(f);
+  animate(e).then(ok => { ok3d = ok; if (ok && !e.diagram) loop = requestAnimationFrame(f); });
 }
 /* ---------- guided set: ready, reps, change legs, rest ---------- */
 const READY = -3500; // time to get into position
@@ -252,7 +270,7 @@ function tick() {
   const big = $('#big'), cue = $('#cue'), of = $('#of'), track = $('#track'), here = `${p.set}/${p.side}/`; let shown = false, last = 0;
   const set = (el, s) => { if (el && el.textContent !== s) el.textContent = s; };
   const once = (key, line) => { if (p.said !== here + key) { p.said = here + key; say(line); } }; // a redraw never repeats a line
-  if (p.mode === 'reps') animate(e).then(ok => { shown = ok; });
+  if (p.mode === 'reps' && !e.diagram) animate(e).then(ok => { shown = ok; });
   const f = now => {
     if (play !== p || view.name !== 'play') return;
     if (p.mode === 'rest') {
@@ -270,6 +288,7 @@ function tick() {
         set(big, num(e.timed ? sec : k + 1)); set(of, t('of', { n }) + (e.timed || e.unit ? ' ' + unit(i) : '')); set(cue, words + (held ? ' ' + num(held) : ''));
         if (!p.paused) { if (e.timed) once(sec, String(sec)); else if (held) once(`${k}/${s.i}/${held}`, String(held)); else once(`${k}/${s.i}`, words ? 'c:' + words : String(k + 1)); }
       }
+      if (e.diagram) drawDiagram(e, p.ms < 0 ? 0 : p.ms % one);
       if (shown && now - last > 28) { last = now; Figure.draw(p.ms < 0 ? 0 : p.ms % one, !!p.side); }
     }
     loop = requestAnimationFrame(f);

@@ -1,40 +1,47 @@
 {
-  "version": 3,
+  "version": 4,
   "updated": "2026-12-23",
   "activePhase": "pregnancy-t3",
   "phases": [
     {
       "id": "pregnancy-t3",
       "name": {"ar": "الثلث الأخير من الحمل", "en": "Third trimester"},
-      "note": {"ar": "الوزن خفيف دائمًا: يبقى عندكِ قدرة على ٥ عدّات إضافية في نهاية كل مجموعة.", "en": "Keep it light: at the end of each set you should feel you could do about 5 more reps."},
+      "note": {
+        "ar": "الوزن خفيف: يبقى عندكِ قدرة على ٣ إلى ٥ عدّات إضافية في نهاية كل مجموعة، وتستطيعين الكلام بجمل كاملة.",
+        "en": "Keep it light: at the end of each set you should feel you could do 3 to 5 more reps, and you can still talk in full sentences."
+      },
       "before": [
         {"ar": "إحماء: ٥ دقائق مشي بطيء على السير، بدون ميلان", "en": "Warm-up: 5 minutes of slow, flat treadmill walking"},
         {
           "ar": "مشي: ١٠ إلى ١٥ دقيقة بسرعة تسمح لكِ بالكلام، والميلان من ٠ إلى ٣٪. ثبّتي مفتاح الأمان",
           "en": "Walk: 10 to 15 minutes at a pace where you can still talk, incline 0 to 3%. Clip on the safety key"
         },
-        {"ar": "السير مشغول؟ دراجة ثابتة بظهر مستقيم وبسرعة مريحة", "en": "Treadmill busy? Use an upright exercise bike at an easy pace"}
+        {"ar": "السير مشغول؟ دراجة ثابتة بظهر مستقيم وبسرعة مريحة", "en": "Treadmill busy? Use an upright exercise bike at an easy pace"},
+        {
+          "ar": "متعبة، أو تشعرين بألم أو ضغط في الحوض أو عدم توازن، أو يبرز بطنكِ على شكل قمة؟ اختاري طريقة «أسهل» من الطرق الأخرى، أو اكتفي بالمشي",
+          "en": "Tired, unsteady, pain or pressure in the pelvis, or a ridge down your belly? Choose an \"Easier\" way under other ways, or only walk"
+        },
+        {"ar": "زيدي الوزن بأصغر زيادة، وفقط بعد تمرينين سهلين متتاليين", "en": "Add weight by the smallest step, and only after two easy workouts in a row"}
       ],
-      "after": [
-        {"ar": "قاع الحوض: ١٠ انقباضات لطيفة وأنتِ جالسة. اثبتي حتى ٥ ثوانٍ ثم أرخي تمامًا", "en": "Pelvic floor: 10 gentle squeezes, sitting. Hold up to 5 seconds, then relax fully"},
-        {"ar": "تهدئة: ٣ إلى ٥ دقائق مشي بطيء، ثم تمارين الإطالة اللطيفة", "en": "Cool-down: 3 to 5 minutes of slow walking, then the gentle stretches"}
-      ],
+      "after": [{"ar": "تهدئة: ٣ إلى ٥ دقائق مشي بطيء، ثم تمارين الإطالة اللطيفة", "en": "Cool-down: 3 to 5 minutes of slow walking, then the gentle stretches"}],
       "days": [
         {
           "id": "p-day1",
           "items": [
-            {"ex": "sit-to-stand", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand-db"}, {"ex": "sit-to-stand-chair"}]},
+            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand", "easy": true}, {"ex": "sit-to-stand-chair", "easy": true}]},
             {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "band-row"}, {"ex": "blade-squeeze"}]},
-            {"ex": "chest-press", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-cable"}, {"ex": "band-press"}, {"ex": "wall-pushup"}]},
+            {"ex": "chest-press", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-cable"}, {"ex": "band-press"}, {"ex": "counter-pushup"}, {"ex": "wall-pushup", "easy": true}]},
             {"ex": "leg-curl", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "leg-curl-cable"}, {"ex": "leg-curl-band"}, {"ex": "leg-curl-stand"}]},
-            {"ex": "press-out", "sets": 2, "reps": 8, "rest": 75, "alts": [{"ex": "press-out-sit"}, {"ex": "press-out-band"}, {"ex": "belly-breathing"}]}
+            {"ex": "press-out", "sets": 2, "reps": 8, "rest": 75, "alts": [{"ex": "press-out-sit"}, {"ex": "press-out-band"}, {"ex": "belly-breathing"}]},
+            {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
           ],
           "home": [
-            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "sit-to-stand-chair"}]},
+            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "sit-to-stand-chair", "easy": true}]},
             {"ex": "db-row", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "blade-squeeze"}]},
-            {"ex": "wall-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "counter-pushup"}]},
-            {"ex": "leg-curl-stand", "sets": 2, "reps": 10, "rest": 75},
-            {"ex": "belly-breathing", "sets": 2, "reps": 8, "rest": 75}
+            {"ex": "counter-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "wall-pushup", "easy": true}]},
+            {"ex": "loop-press-out", "sets": 2, "reps": 15, "rest": 75, "alts": [{"ex": "leg-curl-stand", "easy": true, "reps": 10}]},
+            {"ex": "side-hold", "sets": 2, "secs": 30, "rest": 75, "alts": [{"ex": "belly-breathing", "easy": true, "reps": 8}]},
+            {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
           ]
         },
         {
@@ -44,31 +51,41 @@
             {"ex": "lat-pulldown", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "pulldown-straight"}, {"ex": "pulldown-band"}, {"ex": "arm-slides"}]},
             {"ex": "leg-extension", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "knee-extension-cable"}, {"ex": "knee-extension-weight"}, {"ex": "knee-extension"}]},
             {"ex": "face-pull", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-wide"}, {"ex": "band-apart"}, {"ex": "w-squeeze"}]},
-            {"ex": "calf-raise", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "calf-machine"}, {"ex": "calf-seated-db"}, {"ex": "calf-raise-wall"}]}
+            {
+              "ex": "calf-raise-db",
+              "sets": 2,
+              "reps": 15,
+              "rest": 75,
+              "alts": [{"ex": "calf-machine"}, {"ex": "calf-seated-db"}, {"ex": "calf-raise", "easy": true, "reps": 12}, {"ex": "calf-raise-wall", "easy": true, "reps": 12}]
+            },
+            {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
           ],
           "home": [
-            {"ex": "loop-press-out", "sets": 2, "reps": 12, "rest": 75},
-            {"ex": "arm-slides", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "w-squeeze"}]},
-            {"ex": "knee-extension", "sets": 2, "reps": 10, "rest": 75},
+            {"ex": "squat-chair-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "knee-extension", "easy": true}]},
+            {"ex": "shoulder-press", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "arm-slides", "easy": true}, {"ex": "w-squeeze", "easy": true}]},
+            {"ex": "loop-press-out", "sets": 2, "reps": 15, "rest": 75},
             {"ex": "db-curl", "sets": 2, "reps": 10, "rest": 75},
-            {"ex": "calf-raise-wall", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "calf-seated-db"}]}
+            {"ex": "calf-raise-db", "sets": 2, "reps": 15, "rest": 75, "alts": [{"ex": "calf-seated-db"}, {"ex": "calf-raise-wall", "easy": true, "reps": 12}]},
+            {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
           ]
         },
         {
           "id": "p-day3",
           "items": [
-            {"ex": "sit-to-stand", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand-db"}, {"ex": "sit-to-stand-chair"}]},
-            {"ex": "wall-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-press"}, {"ex": "band-press"}, {"ex": "counter-pushup"}]},
+            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand", "easy": true}, {"ex": "sit-to-stand-chair", "easy": true}]},
+            {"ex": "chest-press", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-cable"}, {"ex": "band-press"}, {"ex": "counter-pushup"}, {"ex": "wall-pushup", "easy": true}]},
             {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "band-row"}, {"ex": "blade-squeeze"}]},
             {"ex": "press-out", "sets": 2, "reps": 8, "rest": 75, "alts": [{"ex": "press-out-sit"}, {"ex": "press-out-band"}, {"ex": "belly-breathing"}]},
-            {"ex": "glute-kickback", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "kickback-machine"}, {"ex": "kickback-weight"}, {"ex": "kickback-wall"}]}
+            {"ex": "glute-kickback", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "kickback-machine"}, {"ex": "kickback-weight"}, {"ex": "kickback-wall"}]},
+            {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
           ],
           "home": [
-            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "sit-to-stand-chair"}]},
+            {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "sit-to-stand-chair", "easy": true}]},
             {"ex": "db-row", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "blade-squeeze"}]},
-            {"ex": "wall-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "counter-pushup"}]},
-            {"ex": "kickback-wall", "sets": 2, "reps": 10, "rest": 75},
-            {"ex": "side-hold", "sets": 2, "secs": 20, "rest": 75}
+            {"ex": "counter-pushup", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "wall-pushup", "easy": true}]},
+            {"ex": "kickback-hold", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "kickback-wall", "easy": true, "reps": 10}]},
+            {"ex": "side-hold", "sets": 2, "secs": 30, "rest": 75, "alts": [{"ex": "belly-breathing", "easy": true, "reps": 8}]},
+            {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
           ]
         }
       ],
@@ -95,7 +112,12 @@
         {
           "ar": "مشي: ١٠ إلى ١٥ دقيقة بسرعة تسمح لكِ بالكلام، والميلان من ٠ إلى ٣٪. ثبّتي مفتاح الأمان",
           "en": "Walk: 10 to 15 minutes at a pace where you can still talk, incline 0 to 3%. Clip on the safety key"
-        }
+        },
+        {
+          "ar": "متعبة، أو تشعرين بألم أو ضغط في الحوض أو عدم توازن، أو يبرز بطنكِ على شكل قمة؟ اختاري طريقة «أسهل» من الطرق الأخرى، أو اكتفي بالمشي",
+          "en": "Tired, unsteady, pain or pressure in the pelvis, or a ridge down your belly? Choose an \"Easier\" way under other ways, or only walk"
+        },
+        {"ar": "زيدي الوزن بأصغر زيادة، وفقط بعد تمرينين سهلين متتاليين", "en": "Add weight by the smallest step, and only after two easy workouts in a row"}
       ],
       "homeNotes": [
         {
@@ -224,7 +246,7 @@
     "sit-to-stand-db": {
       "name": {"ar": "الجلوس والوقوف مع الدمبل", "en": "Sit-to-stand with dumbbells"},
       "what": {"ar": "امسكي دمبل خفيفًا في كل يد، والذراعان بجانبكِ. قفي من الكرسي واجلسي ببطء.", "en": "Hold a light dumbbell in each hand, arms by your sides. Stand up from the chair and sit down slowly."},
-      "needs": {"ar": "كرسي ثابت ودمبل خفيف", "en": "a firm chair and light dumbbells"},
+      "needs": {"ar": "مقعد أو كرسي ثابت، ودمبل خفيف", "en": "a firm bench or chair and light dumbbells"},
       "feel": {"ar": "الفخذ والمؤخرة", "en": "Thighs and glutes"},
       "load": "dumbbell",
       "steps": [
@@ -232,7 +254,7 @@
         {"ar": "قفي وأنتِ تُخرجين الزفير، والدمبل بجانبكِ.", "en": "Stand up as you breathe out, dumbbells by your sides."},
         {"ar": "اجلسي ببطء. لا ترمي نفسكِ على الكرسي.", "en": "Sit down slowly. Do not drop onto the chair."}
       ],
-      "care": {"ar": "إذا شعرتِ أن توازنكِ ضعيف فاتركي الدمبل وتمرّني بدونه.", "en": "If you feel unsteady, put the dumbbells down and do it without them."},
+      "care": {"ar": "انزلي في ٣ ثوانٍ. إذا شعرتِ أن توازنكِ ضعيف فاتركي الدمبل وتمرّني بدونه.", "en": "Take 3 seconds to sit down. If you feel unsteady, put the dumbbells down and do it without them."},
       "scene": [{"t": "wall", "z": -5.75}, {"t": "chair", "z": -3.2}, {"t": "db"}],
       "start": {"hip": [0, 5.25, -3.3], "tilt": -6, "lean": 3, "foot": [1.6, 0.85, 0], "rel": [0.95, -4.5, 0.5], "hang": 1, "grip": 1, "point": [0, -1, 0.05], "palm": [-1, 0, 0]},
       "muscles": ["quads", "glutes"],
@@ -241,7 +263,7 @@
         {"ms": 1150, "cue": {"ar": "ميلي للأمام", "en": "Lean forward"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 24, "lean": 38}},
         {"ms": 1600, "cue": {"ar": "قفي، زفير", "en": "Stand up, breathe out"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.6, -4.7, 0.2]}},
         {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "rel": [0.6, -4.7, 0.2]}},
-        {"ms": 2300, "cue": {"ar": "اجلسي ببطء، شهيق", "en": "Sit slowly, breathe in"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 20, "lean": 32}},
+        {"ms": 3000, "cue": {"ar": "اجلسي ببطء، شهيق", "en": "Sit slowly, breathe in"}, "pose": {"hip": [0, 5.35, -2.9], "tilt": 20, "lean": 32}},
         {"ms": 1100, "cue": {"ar": "", "en": ""}, "pose": "start"}
       ]
     },
@@ -1447,10 +1469,159 @@
         {"ms": 2000, "cue": {"ar": "قفي مستقيمة وتنفسي", "en": "Stand tall and breathe"}, "pose": {"breath": 0.7}},
         {"ms": 2000, "cue": {"ar": "قفي مستقيمة وتنفسي", "en": "Stand tall and breathe"}, "pose": "start"}
       ]
+    },
+    "calf-raise-db": {
+      "name": {"ar": "رفع الكعبين مع دمبل واحد", "en": "Calf raise with one dumbbell"},
+      "what": {"ar": "امسكي الحائط أو الحاجز بيد والدمبل بالأخرى، وارتفعي على أصابع قدميكِ.", "en": "Hold a wall or rail with one hand and a dumbbell in the other, and rise onto your toes."},
+      "needs": {"ar": "دمبل خفيف، وحائط أو حاجز ثابت", "en": "a light dumbbell and a wall or fixed rail"},
+      "feel": {"ar": "الساق من الخلف", "en": "Back of the lower legs"},
+      "steps": [
+        {"ar": "ضعي يدًا على الحائط أو الحاجز، والدمبل في اليد الأخرى بجانبكِ.", "en": "Put one hand on the wall or rail and hold the dumbbell at your side."},
+        {"ar": "ارتفعي على أصابع قدميكِ ببطء، واثبتي ثانيتين في الأعلى.", "en": "Rise onto your toes slowly and hold for 2 seconds at the top."},
+        {"ar": "أنزلي كعبيكِ ببطء. بدّلي يد الدمبل في المجموعة الثانية.", "en": "Lower your heels slowly. Change the dumbbell to the other hand for the second set."}
+      ],
+      "care": {"ar": "لا تتركي الحائط. إذا شعرتِ بشدّ عضلي أو ألم في الساق فتوقفي.", "en": "Keep your hand on the wall. If you get a cramp or pain in the lower leg, stop."},
+      "load": "dumbbell",
+      "muscles": ["calves"],
+      "scene": [{"t": "wall", "z": 4.75}, {"t": "db", "hand": "R"}],
+      "start": {
+        "hip": [0, 8.4, 0],
+        "tilt": 1,
+        "lean": 3,
+        "foot": [1.05, 0.85, 0],
+        "relR": [0.6, -4.7, 0.2],
+        "hangR": 1,
+        "gripR": 1,
+        "palmR": [-1, 0, 0],
+        "pointR": [0, -1, 0.05],
+        "handL": [1.5, 10.8, 4.6],
+        "palmL": [0, 0, 1],
+        "pointL": [0, 1, 0.05],
+        "gripL": 0.02,
+        "elbowL": [0.7, -1, 0]
+      },
+      "cam": {"az": -112, "at": [0, 7.8, 1.4], "d": 44},
+      "moves": [
+        {"ms": 2000, "cue": {"ar": "ارفعي الكعبين، زفير", "en": "Lift the heels, breathe out"}, "pose": {"hip": [0, 9.0, 0.35], "foot": [1.05, 1.5, 0.3], "heel": 34}},
+        {"ms": 2700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 2, "pose": {"hip": [0, 9.0, 0.35], "foot": [1.05, 1.5, 0.3], "heel": 34}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "kickback-hold": {
+      "name": {"ar": "دفع الرجل للخلف مع الثبات", "en": "Leg kickback with a hold"},
+      "what": {"ar": "امسكي الحائط، وحرّكي رجلًا للخلف بلطف واثبتي ٣ ثوانٍ.", "en": "Hold the wall, move one leg gently behind you and hold for 3 seconds."},
+      "needs": {"ar": "حائط فقط", "en": "only a wall"},
+      "feel": {"ar": "المؤخرة", "en": "Glutes"},
+      "steps": [
+        {"ar": "قفي أمام الحائط وضعي يديكِ عليه.", "en": "Stand facing the wall with your hands on it."},
+        {"ar": "حرّكي رجلًا واحدة للخلف وأنتِ تُخرجين الزفير، واثبتي ٣ ثوانٍ.", "en": "Move one leg behind you as you breathe out and hold for 3 seconds."},
+        {"ar": "أرجعيها ببطء، ثم بدّلي الرجل بعد انتهاء العدّ.", "en": "Bring it back slowly. Change legs when the count ends."}
+      ],
+      "care": {
+        "ar": "حركة صغيرة، ولا تقوّسي ظهركِ. إذا شعرتِ بألم في مقدمة الحوض فاتركي هذا التمرين وأخبري طبيبكِ.",
+        "en": "Keep it small and do not arch your back. If the front of the pelvis hurts, skip this and tell your doctor."
+      },
+      "sides": "leg",
+      "muscles": ["glutes"],
+      "scene": [{"t": "wall", "z": 4.75}],
+      "start": {
+        "hip": [0, 8.3, 0],
+        "tilt": 6,
+        "lean": 11,
+        "foot": [1.05, 0.85, 0],
+        "footL": [1.0, 0.85, 0.1],
+        "legR": [6, 8, 4],
+        "hand": [1.5, 10.6, 4.6],
+        "grip": 0.02,
+        "palm": [0, 0, 1],
+        "point": [0, 1, 0.05],
+        "elbow": [0.7, -1, 0]
+      },
+      "cam": {"az": -114, "at": [0, 7.8, 1.4], "d": 45},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي للخلف، زفير", "en": "Push back, breathe out"}, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 3700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 3, "pose": {"tilt": 9, "lean": 15, "legR": [-20, 6, 4]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "squat-chair-db": {
+      "name": {"ar": "سكوات بطيء إلى الكرسي مع الدمبل", "en": "Slow squat to the chair with dumbbells"},
+      "what": {"ar": "انزلي ببطء حتى تلمسي الكرسي، ثم قفي.", "en": "Lower slowly until you just touch the chair, then stand up."},
+      "needs": {"ar": "كرسي ثابت على الحائط ودمبل خفيف", "en": "a firm chair against a wall and light dumbbells"},
+      "feel": {"ar": "الفخذان والمؤخرة", "en": "Thighs and glutes"},
+      "steps": [
+        {"ar": "قفي أمام الكرسي، ودمبل خفيف في كل يد بجانب جسمكِ.", "en": "Stand in front of the chair with a light dumbbell in each hand at your sides."},
+        {"ar": "انزلي في ٣ ثوانٍ مع الشهيق حتى تلمسي الكرسي لمسًا خفيفًا.", "en": "Lower for 3 seconds as you breathe in, until you lightly touch the chair."},
+        {"ar": "قفي وأنتِ تُخرجين الزفير.", "en": "Stand up as you breathe out."}
+      ],
+      "care": {"ar": "الكرسي على الحائط دائمًا. إذا تعبتِ فاجلسي عليه.", "en": "Always keep the chair against a wall. If you get tired, sit down on it."},
+      "load": "dumbbell",
+      "muscles": ["quads", "glutes"],
+      "scene": [{"t": "wall", "z": -5.75}, {"t": "chair", "z": -3.2}, {"t": "db"}],
+      "start": {"hip": [0, 8.3, 0], "tilt": 0, "lean": 2, "foot": [1.6, 0.85, 0], "rel": [0.75, -4.7, 0.2], "hang": 1, "grip": 1, "point": [0, -1, 0.05], "palm": [-1, 0, 0]},
+      "cam": {"az": -56, "at": [0, 7.6, -1.2], "d": 44},
+      "moves": [
+        {"ms": 3000, "cue": {"ar": "انزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": {"hip": [0, 5.5, -2.75], "tilt": 24, "lean": 34, "rel": [0.95, -4.5, 0.5]}},
+        {"ms": 1700, "cue": {"ar": "قفي، زفير", "en": "Stand up, breathe out"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "shoulder-press": {
+      "name": {"ar": "دفع الدمبل للأعلى جالسة", "en": "Seated dumbbell press"},
+      "what": {"ar": "اجلسي وظهركِ مسنود، وادفعي الدمبل من الكتفين إلى الأعلى.", "en": "Sit with your back supported and push the dumbbells up from your shoulders."},
+      "needs": {"ar": "كرسي بمسند ظهر ودمبل خفيف", "en": "a chair with a backrest and light dumbbells"},
+      "feel": {"ar": "الكتفان والذراعان", "en": "Shoulders and arms"},
+      "steps": [
+        {"ar": "اجلسي وظهركِ على المسند، والدمبل بجانب الكتفين.", "en": "Sit with your back on the backrest, dumbbells beside your shoulders."},
+        {"ar": "ادفعي الدمبل للأعلى وأنتِ تُخرجين الزفير.", "en": "Push the dumbbells up as you breathe out."},
+        {"ar": "أنزليه ببطء إلى الكتفين.", "en": "Lower them slowly to your shoulders."}
+      ],
+      "care": {"ar": "لا تقوّسي ظهركِ. إذا تقوّس فخففي الوزن.", "en": "Do not arch your back. If it arches, use less weight."},
+      "load": "dumbbell",
+      "muscles": ["shoulders", "triceps"],
+      "scene": [{"t": "chair", "z": 0.1}, {"t": "db"}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -3, "lean": -1, "foot": [1.5, 0.85, 3.6], "hand": [2.75, 10.9, 1.0], "palm": [0, 0, 1], "point": [0, 1, 0], "grip": 1, "elbow": [1, -1, 0.1]},
+      "cam": {"az": -38, "at": [0, 8.3, 0.8], "d": 48},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "ادفعي للأعلى، زفير", "en": "Push up, breathe out"}, "pose": {"hand": [1.7, 14.6, 0.7], "shrug": [0, 10]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"hand": [1.7, 14.6, 0.7], "shrug": [0, 10]}},
+        {"ms": 2300, "cue": {"ar": "أنزلي ببطء، شهيق", "en": "Lower slowly, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "pelvic-floor": {
+      "name": {"ar": "شدّ قاع الحوض (كيجل)", "en": "Pelvic floor squeeze"},
+      "what": {"ar": "شدّي العضلات التي تمسكين بها البول، ثم أرخيها. لا يظهر شيء من الخارج.", "en": "Squeeze the muscles you use to hold in urine, then let go. Nothing shows on the outside."},
+      "needs": {"ar": "كرسي ثابت", "en": "a firm chair"},
+      "feel": {"ar": "داخل الحوض، بين العظمة الأمامية والعصعص", "en": "Inside the pelvis, between the front bone and the tailbone"},
+      "steps": [
+        {"ar": "اجلسي مرتاحة على كرسي ثابت، والقدمان على الأرض.", "en": "Sit comfortably on a firm chair with your feet on the floor."},
+        {"ar": "شدّي كأنكِ تمنعين خروج الريح والبول معًا، وارفعي للداخل والأعلى.", "en": "Squeeze as if you are holding in wind and urine at the same time, and lift inside and up."},
+        {"ar": "اثبتي حتى ٥ ثوانٍ وأنتِ تتنفسين بشكل عادي. إذا كان صعبًا فأقل.", "en": "Hold for up to 5 seconds while you breathe normally. Less is fine if that is hard."},
+        {"ar": "أرخي تمامًا قبل المرة التالية. الإرخاء مهم مثل الشدّ.", "en": "Let go fully before the next one. Relaxing matters as much as squeezing."}
+      ],
+      "care": {
+        "ar": "لا تحبسي نفَسكِ، ولا تشدّي البطن أو الفخذين أو المؤخرة. لا تتدربي عليه وأنتِ تتبولين. إذا شعرتِ بألم فتوقفي وأخبري طبيبكِ.",
+        "en": "Do not hold your breath or tighten your belly, thighs or buttocks. Do not practise while you are passing urine. If it hurts, stop and tell your doctor."
+      },
+      "diagram": "pelvic",
+      "muscles": ["pelvicfloor"],
+      "scene": [{"t": "chair", "z": 0.1}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 3, "foot": [1.5, 0.85, 3.6], "hand": [2.25, 4.75, 0.9], "palm": [0, -1, 0], "point": [0.1, -0.3, 1], "grip": 0.25, "elbow": [0.7, 0, -1]},
+      "cam": {"az": -52, "at": [0, 6.6, 1.2], "d": 42},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "شدّي وارفعي", "en": "Squeeze and lift"}, "pose": {"lean": 2}},
+        {"ms": 5700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 5, "pose": {"lean": 2}},
+        {"ms": 4000, "cue": {"ar": "أرخي تمامًا", "en": "Let go fully"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
     }
   },
   "placePics": {"gym": "seated-row", "home": "sit-to-stand-db"},
   "muscles": {
+    "pelvicfloor": {"ar": "قاع الحوض", "en": "Pelvic floor"},
     "quads": {"ar": "مقدمة الفخذ", "en": "Front of the thighs"},
     "hams": {"ar": "خلفية الفخذ", "en": "Back of the thighs"},
     "glutes": {"ar": "المؤخرة", "en": "Glutes"},
