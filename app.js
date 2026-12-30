@@ -3,20 +3,20 @@
 const T = {
   ar: { app: 'Wajood Workout App', back: 'رجوع', day: 'اليوم {n}', today: 'تمرين اليوم', next: 'التمرين القادم', rest_day: 'اليوم راحة', rest_day2: 'لا تتمرني يومين متتاليين. المشي الخفيف مناسب إذا كنتِ بخير.',
     done_today: 'أنهيتِ تمرين اليوم', open: 'ابدئي التمرين', cont: 'أكملي التمرين', view: 'شاهدي التمرين', all_days: 'أيام البرنامج', last: 'آخر مرة: {d}', never: 'لم تبدئيه بعد',
-    doc: 'لا تبدئي هذا البرنامج قبل موافقة طبيبكِ. تجربة التطبيق نفسه لا مشكلة فيها.', doc_ok: 'طبيبي وافق على البرنامج', soon: 'قريبًا', before: 'قبل التمارين', after: 'بعد التمارين', ex: 'التمارين',
+    doc: 'لا تبدئي هذا البرنامج قبل موافقة طبيبكِ. تجربة التطبيق نفسه لا مشكلة فيها.', doc_ok: 'طبيبي وافق على البرنامج', soon: 'قريبًا', before: 'انتبهي', warmup: 'الإحماء', walk: 'المشي الأساسي', cooldown: 'التهدئة', min: 'دقائق', step: '{a} من {b}', reps_way: 'لكل اتجاه', right_way: 'الاتجاه الأول', left_way: 'الاتجاه الثاني', swap_way: 'بدّلي الاتجاه', skipmove: 'تخطّي هذه الحركة', from_warm: 'ابدئي بالإحماء', then_ex: 'بعد المشي', nocool: 'إنهاء بدون تهدئة', tip: 'سهل جدًا؟ إذا استطعتِ أكثر من ٥ عدّات إضافية، فزيدي الوزن درجة صغيرة واحدة في المرة القادمة.', ex: 'التمارين',
     easy: 'أسهل', inside: 'ماذا يحدث في الداخل', floor: 'عضلات قاع الحوض ترتفع عند الشدّ وتنزل عند الإرخاء', baby: 'الطفل', bladder: 'المثانة', frontbone: 'عظمة أمامية', tailbone: 'العصعص',
     sets: 'مجموعات', reps: 'عدّات', reps_leg: 'لكل رجل', reps_arm: 'لكل ذراع', reps_side: 'لكل جهة', secs: 'ثانية', breaths: 'أنفاس', of: 'من {n}', works: 'العضلة التي تعمل', front: 'من الأمام', backv: 'من الخلف', turn: 'حرّكي الصورة بإصبعكِ لتريها من جهة أخرى', right_side: 'الجهة اليمنى', left_side: 'الجهة اليسرى', swap_side: 'بدّلي الجهة', voice: 'صوت يرشدكِ ويعدّ معكِ', voice_p: 'يعمل بدون إنترنت، وبنفس لغة التطبيق.', voice_try: 'جرّبي الصوت', rest: 'راحة (ثانية)', how: 'طريقة التمرين', feel: 'تشعرين به في: {x}', start: 'ابدئي', again: 'أعيدي التمرين', weight: 'الوزن', kg: 'كجم',
-    set_of: 'المجموعة {a} من {b}', ready: 'استعدّي', left: 'باقي', pause: 'إيقاف مؤقت', resume: 'متابعة', set_done: 'أنهيتُ المجموعة', right_leg: 'الرجل اليمنى', left_leg: 'الرجل اليسرى', right_arm: 'الذراع اليمنى', left_arm: 'الذراع اليسرى', swap_leg: 'بدّلي الرجل', swap_arm: 'بدّلي الذراع', each_hand: 'الوزن في كل يد', im_ready: 'أنا جاهزة',
+    set_of: 'المجموعة {a} من {b}', ready: 'استعدّي', left: 'باقي', pause: 'إيقاف مؤقت', resume: 'متابعة', set_done: 'أنهيتُ المجموعة', move_done: 'انتهيتُ', right_leg: 'الرجل اليمنى', left_leg: 'الرجل اليسرى', right_arm: 'الذراع اليمنى', left_arm: 'الذراع اليسرى', swap_leg: 'بدّلي الرجل', swap_arm: 'بدّلي الذراع', each_hand: 'الوزن في كل يد', im_ready: 'أنا جاهزة',
     resting: 'راحة', more: '+١٥ ثانية', skip: 'تخطّي الراحة', rest_hint: 'تنفّسي واشربي ماء. خذي وقتًا أطول إذا أردتِ.', finish: 'إنهاء وحفظ', finished: 'أحسنتِ', saved: 'حُفظ تمرينكِ في هذا الهاتف.', home: 'الرئيسية', nextex: 'التمرين التالي', back_day: 'رجوع إلى اليوم',
     warn: 'متى أتوقف؟', warn_h: 'توقفي واتصلي بطبيبكِ فورًا', warn_p: 'إذا شعرتِ بأيٍّ من هذه العلامات. وإذا لم تستطيعي الوصول إليه بسرعة فاذهبي إلى المستشفى.', amb: 'اتصلي بالإسعاف', settings: 'الإعدادات', language: 'اللغة', gymdays: 'أيام النادي', gymdays_p: 'اتركي يوم راحة على الأقل بين كل يومين.', adj: 'هذا اليوم ملاصق ليوم نادٍ آخر. ألغي اليوم الآخر أولًا.',
     sound: 'صوت عند انتهاء الراحة', history: 'السجل', hist0: 'ستظهر تمارينكِ المحفوظة هنا.', sets_done: 'المجموعات المنجزة: {n}', off_ok: 'جاهز للعمل بدون إنترنت', off_wait: 'يجري التجهيز للعمل بدون إنترنت. أبقي التطبيق مفتوحًا.', off_no: 'لم يجهز للعمل بدون إنترنت. اتصلي بالإنترنت وأعيدي فتح التطبيق.', preview: 'هذه نسخة للمعاينة فقط',
     inst_h: 'ثبّتي التطبيق أولًا', inst: 'في سفاري: اضغطي النقاط الثلاث إن ظهرت، ثم «مشاركة»، ثم «إضافة إلى الشاشة الرئيسية». بعدها افتحيه من الأيقونة.', updated: 'تم تحديث البرنامج', trial: 'تجربة', where: 'أين ستتمرنين؟', sub_gym: 'أجهزة وكيبلات', sub_home: 'بما لديكِ في البيت', saf: 'انتبهي', at_gym: 'في النادي', at_home: 'في البيت', other: 'طرق أخرى لهذا التمرين', other_gym: 'الجهاز غير متوفر؟ طرق أخرى', other_h: 'اختاري طريقة أخرى', other_p: 'معظمها لنفس الجزء من الجسم. سيتذكر التطبيق اختياركِ، ويمكنكِ تغييره في أي وقت.', needs: 'تحتاجين: {x}', nosave: 'تعذّر الحفظ على هذا الهاتف', plan: 'نسخة البرنامج {v}', err: 'تعذّر فتح البرنامج. اتصلي بالإنترنت وأعيدي المحاولة.', retry: 'إعادة المحاولة' },
   en: { app: 'Wajood Workout App', back: 'Back', day: 'Day {n}', today: "Today's workout", next: 'Next workout', rest_day: 'Rest day', rest_day2: 'Do not train two days in a row. An easy walk is fine if you feel well.',
     done_today: "Today's workout is done", open: 'Start workout', cont: 'Continue workout', view: 'See the workout', all_days: 'Program days', last: 'Last time: {d}', never: 'Not started yet',
-    doc: 'Do not start this program until your doctor approves it. Trying out the app itself is fine.', doc_ok: 'My doctor approved the program', soon: 'Soon', before: 'Before the exercises', after: 'After the exercises', ex: 'Exercises',
+    doc: 'Do not start this program until your doctor approves it. Trying out the app itself is fine.', doc_ok: 'My doctor approved the program', soon: 'Soon', before: 'Take care', warmup: 'Warm-up', walk: 'Main walk', cooldown: 'Cool-down', min: 'minutes', step: '{a} of {b}', reps_way: 'each way', right_way: 'First direction', left_way: 'Second direction', swap_way: 'Change direction', skipmove: 'Skip this move', from_warm: 'Start with the warm-up', then_ex: 'After the walk', nocool: 'Finish without the cool-down', tip: 'Too easy? If you could do more than 5 extra reps, go up one small weight step next time.', ex: 'Exercises',
     easy: 'Easier', inside: 'What happens inside', floor: 'The pelvic floor muscles lift when you squeeze and drop when you let go', baby: 'Baby', bladder: 'Bladder', frontbone: 'Front bone', tailbone: 'Tailbone',
     sets: 'sets', reps: 'reps', reps_leg: 'each leg', reps_arm: 'each arm', reps_side: 'each side', secs: 'seconds', breaths: 'breaths', of: 'of {n}', works: 'The muscle that works', front: 'Front', backv: 'Back', turn: 'Drag the picture to see it from another side', right_side: 'Right side', left_side: 'Left side', swap_side: 'Change sides', voice: 'A voice that guides you and counts', voice_p: 'Works without internet, in the same language as the app.', voice_try: 'Try the voice', rest: 'rest (sec)', how: 'How to do it', feel: 'You feel it in: {x}', start: 'Start', again: 'Do it again', weight: 'Weight', kg: 'kg',
-    set_of: 'Set {a} of {b}', ready: 'Get ready', left: 'left', pause: 'Pause', resume: 'Resume', set_done: 'I finished the set', right_leg: 'Right leg', left_leg: 'Left leg', right_arm: 'Right arm', left_arm: 'Left arm', swap_leg: 'Change legs', swap_arm: 'Change arms', each_hand: 'Weight in each hand', im_ready: "I'm ready",
+    set_of: 'Set {a} of {b}', ready: 'Get ready', left: 'left', pause: 'Pause', resume: 'Resume', set_done: 'I finished the set', move_done: 'Done', right_leg: 'Right leg', left_leg: 'Left leg', right_arm: 'Right arm', left_arm: 'Left arm', swap_leg: 'Change legs', swap_arm: 'Change arms', each_hand: 'Weight in each hand', im_ready: "I'm ready",
     resting: 'Rest', more: '+15 seconds', skip: 'Skip rest', rest_hint: 'Breathe and drink some water. Take longer if you want.', finish: 'Finish and save', finished: 'Well done', saved: 'Your workout is saved on this phone.', home: 'Home', nextex: 'Next exercise', back_day: 'Back to the day',
     warn: 'When to stop', warn_h: 'Stop and call your doctor right away', warn_p: 'If you notice any of these signs. If you cannot reach your doctor quickly, go to the hospital.', amb: 'Call an ambulance', settings: 'Settings', language: 'Language', gymdays: 'Gym days', gymdays_p: 'Leave at least one rest day between gym days.', adj: 'That day is next to another gym day. Turn the other one off first.',
     sound: 'Sound when rest ends', history: 'History', hist0: 'Your saved workouts will show here.', sets_done: 'Sets done: {n}', off_ok: 'Ready to use without internet', off_wait: 'Getting ready to work without internet. Keep the app open.', off_no: 'Not ready for offline use. Connect to the internet and open the app again.', preview: 'This is only a preview',
@@ -54,14 +54,20 @@ const phase = () => plan.phases.find(p => p.id === plan.activePhase) || plan.pha
 const dayOf = id => phase().days.find(d => d.id === id);
 const dayNo = id => phase().days.findIndex(d => d.id === id) + 1;
 const done = () => db.sessions.filter(s => s.phase === phase().id);
-const planned = () => itemsOf(dayOf(view.id)).find(i => i.ex === view.ex); // the list entry, which holds all the ways
+const planned = () => [...itemsOf(dayOf(view.id)), ...warm(), ...cool()].find(i => i.ex === view.ex); // the list entry, which holds all the ways
 const isSoon = i => !i.ex || !plan.exercises[i.ex]; // no figure for it yet
 // An exercise in a day can have other ways to do it (alts). Progress is counted under the
 // planned exercise (slot), so switching in the middle of a workout loses nothing.
 // A day can have its own home version; without one, the gym list is used.
 const hasHome = () => phase().days.some(d => d.home);
 const place = () => db.place === 'home' && hasHome() ? 'home' : 'gym';
-const itemsOf = d => place() === 'home' && d.home || d.items;
+const list = d => place() === 'home' && d.home || d.items;
+// 3 sets, for later (moreSets in the plan): the first three exercises for 3 workouts, then all five. A workout already open keeps its sets.
+const more = () => phase().moreSets && (!db.current || db.current.more) ? done().filter(s => s.more).length >= 3 ? 9 : 3 : 0;
+const itemsOf = d => { const m = more(); return list(d).map((i, k) => k < m && i.sets === 2 ? { ...i, sets: 3 } : i); };
+// The warm-up and cool-down moves are the same every day. They are ticked off, but a workout only counts once an exercise is done.
+const warm = () => phase().warmup || [], cool = () => phase().cooldown || [], isMove = id => [...warm(), ...cool()].some(i => i.ex === id);
+const exSets = c => Object.entries(c.sets).filter(([k]) => !isMove(k)), worked = c => exSets(c).length > 0;
 const ways = i => [i, ...(i.alts || []).map(a => ({ sets: i.sets, reps: i.reps, secs: i.secs, rest: i.rest, ...a }))].filter(w => w.ex && plan.exercises[w.ex]);
 const choiceKey = slot => place() + ':' + slot;
 const pick = i => isSoon(i) ? i : { ...(ways(i).find(x => x.ex === db.choices[choiceKey(i.ex)]) || i), slot: i.ex };
@@ -83,12 +89,12 @@ function follow() {
 }
 function closeOld() { // a workout left open since another day is kept, not lost
   const c = db.current;
-  if (c && c.date !== ymd(new Date())) { if (Object.keys(c.sets).length) db.sessions.push(c); db.current = null; save(); }
+  if (c && c.date !== ymd(new Date())) { if (worked(c)) db.sessions.push(c); db.current = null; save(); }
 }
 function current(dayId) {
   if (!db.current || db.current.day !== dayId) {
-    if (db.current && Object.keys(db.current.sets).length) db.sessions.push(db.current);
-    db.current = { date: ymd(new Date()), phase: phase().id, day: dayId, place: place(), sets: {}, trial: !db.approved[phase().id] };
+    if (db.current && worked(db.current)) db.sessions.push(db.current);
+    db.current = { date: ymd(new Date()), phase: phase().id, day: dayId, place: place(), sets: {}, trial: !db.approved[phase().id], ...(phase().moreSets && { more: 1 }) };
     save();
   }
   return db.current;
@@ -132,27 +138,29 @@ const S = {
   },
 
   day() {
-    const d = dayOf(view.id), c = db.current && db.current.day === d.id, lines = a => `<ul class="plain">${a.map(x => `<li>${esc(L(x))}</li>`).join('')}</ul>`;
-    return top_('home') + `<div><h1>${t('day', { n: dayNo(d.id) })}</h1><p class="soft">${esc(L(phase().note))}</p></div>${placePick()}${doctor()}${place() === 'home' && phase().homeNotes ? `<section class="note"><ul class="plain">${phase().homeNotes.map(x => `<li>${esc(L(x))}</li>`).join('')}</ul></section>` : ''}
-      <section class="card stack"><h2>${t('before')}</h2>${lines(place() === 'home' && phase().beforeHome || phase().before)}</section>
-      <h2>${t('ex')}</h2><ul class="list">${itemsOf(d).map(pick).map(i => isSoon(i) ? `<li class="item soon"><span class="t">${esc(L(i.soon || { ar: i.ex, en: i.ex }))}${i.what ? `<br><span class="small">${esc(L(i.what))}</span>` : ''}</span><span class="tag">${t('soon')}</span></li>`
-        : `<li><button class="item" data-go="ex" data-id="${d.id}" data-ex="${i.slot}"><span class="pic">${pic(i.ex)}</span><span class="t"><b>${esc(L(plan.exercises[i.ex].name))}</b><span class="soft small">${esc(L(plan.exercises[i.ex].what))}<br>${amount(i)}</span></span>${setsDone(d.id, i.slot) ? `<span class="tag ${setsDone(d.id, i.slot) >= i.sets ? 'ok' : ''}">${setsDone(d.id, i.slot) >= i.sets ? '✓' : num(setsDone(d.id, i.slot)) + ' / ' + num(i.sets)}</span>` : ''}</button></li>`).join('')}</ul>
-      <section class="card stack"><h2>${t('after')}</h2>${lines(after())}</section>
-      ${c && Object.keys(db.current.sets).length ? `<button class="btn" data-act="finish">${t('finish')}</button>` : ''}`;
+    const d = dayOf(view.id), c = db.current && db.current.day === d.id, begin = warm().length && !(c && Object.keys(db.current.sets).length) && `<button class="btn" data-go="ex" data-id="${d.id}" data-ex="${warm()[0].ex}">${t('from_warm')}</button>`;
+    return top_('home') + `<div><h1>${t('day', { n: dayNo(d.id) })}</h1><p class="soft">${esc(L(phase().note))}</p></div>${placePick()}${doctor()}${begin || ''}${place() === 'home' && phase().homeNotes ? `<section class="note"><ul class="plain">${phase().homeNotes.map(x => `<li>${esc(L(x))}</li>`).join('')}</ul></section>` : ''}
+      ${notes('before').length ? `<section class="note"><h2>${t('before')}</h2>${lines(notes('before'))}</section>` : ''}
+      ${warm().length ? `<h2>${t('warmup')}</h2>${rows(d, warm())}<h2>${t('walk')}</h2><section class="card">${lines(notes('walk'))}</section>` : ''}
+      <h2>${t('ex')}</h2>${rows(d, itemsOf(d))}
+      ${cool().length ? `<h2>${t('cooldown')}</h2>${rows(d, cool())}` : ''}
+      ${c && worked(db.current) ? `<button class="btn" data-act="finish">${t('finish')}</button>` : ''}`;
   },
 
   ex() {
     const i = item(), e = plan.exercises[i.ex], n = setsDone(view.id, i.slot), w = weightOf(i.ex), step = e.load === 'dumbbell' ? .5 : 2.5;
-    return top_(view.from || 'day') + `<div><h1>${esc(L(e.name))}</h1><p class="soft">${esc(L(e.what))}</p></div>${e.only ? `<p class="only">${esc(L(e.only))}</p>` : ''}
+    const list = [warm(), cool()].find(l => l.some(x => x.ex === i.slot));
+    return top_(view.from || 'day') + `<div>${list ? `<p class="soft small">${t(list === warm() ? 'warmup' : 'cooldown')} ${t('step', { a: list.findIndex(x => x.ex === i.slot) + 1, b: list.length })}</p>` : ''}<h1>${esc(L(e.name))}</h1><p class="soft">${esc(L(e.what))}</p></div>${e.only ? `<p class="only">${esc(L(e.only))}</p>` : ''}
       <div><div class="stage fig" id="fig" role="img" aria-label="${esc(L(e.name))}">${pic(i.ex)}</div><p class="soft small center" id="turn" hidden>${t('turn')}</p></div>
       ${e.diagram ? `<section class="card stack"><h2>${t('inside')}</h2><div class="dia" id="dia">${diagram()}</div><p class="cue center" id="diacue"></p></section>` : ''}
-      <p class="feel">${t('feel', { x: esc(L(e.feel)) })}</p>
-      <div class="card nums"><div><b>${num(i.sets)}</b>${t('sets')}</div><div><b>${num(size(i))}</b>${unit(i)}${e.sides ? ' ' + t('reps_' + e.sides) : ''}</div>${i.sets > 1 ? `<div><b>${num(i.rest)}</b>${t('rest')}</div>` : ''}</div>
+      ${e.feel ? `<p class="feel">${t('feel', { x: esc(L(e.feel)) })}</p>` : ''}
+      <div class="card nums">${list ? '' : `<div><b>${num(i.sets)}</b>${t('sets')}</div>`}<div><b>${num(size(i))}</b>${unit(i)}${e.sides ? ' ' + t('reps_' + e.sides) : ''}</div>${i.sets > 1 ? `<div><b>${num(i.rest)}</b>${t('rest')}</div>` : ''}</div>
       <button class="btn" data-act="play">${n >= i.sets ? t('again') : t('start')}</button>
+      ${list ? `<button class="btn alt" data-act="skipmove">${t('skipmove')}</button>` : ''}
       ${ways(planned()).length > 1 ? `<button class="btn alt" data-go="alts">${t(place() === 'gym' ? 'other_gym' : 'other')}</button>` : ''}
-      ${e.load ? `<div class="card stepper"><b>${t(e.load === 'dumbbell' ? 'each_hand' : 'weight')}</b><div class="ctl"><button data-w="${-step}" aria-label="−">−</button><output>${num(w)} ${t('kg')}</output><button data-w="${step}" aria-label="+">+</button></div></div>` : ''}
+      ${e.load ? `<div class="card stepper"><b>${t(e.load === 'dumbbell' ? 'each_hand' : 'weight')}</b><div class="ctl"><button data-w="${-step}" aria-label="−">−</button><output>${num(w)} ${t('kg')}</output><button data-w="${step}" aria-label="+">+</button></div></div>${e.load === true ? `<p class="soft">${t('tip')}</p>` : ''}` : ''}
       <section class="card stack"><h2>${t('how')}</h2><ol class="steps">${e.steps.map((s, k) => `<li data-n="${num(k + 1)}"><span>${esc(L(s))}</span></li>`).join('')}</ol></section>
-      <p class="note">${esc(L(e.care))}</p>${e.diagram ? '' : muscles(e)}`;
+      <p class="note">${esc(L(e.care))}</p>${e.diagram || e.move ? '' : muscles(e)}`;
   },
 
   alts() {
@@ -165,18 +173,19 @@ const S = {
   play() {
     const i = item(), e = plan.exercises[i.ex], p = play, side = e.sides ? `${t((p.side ? 'left_' : 'right_') + e.sides)}` : '';
     const dots = `<div class="dots" aria-hidden="true">${Array.from({ length: i.sets }, (_, k) => `<i class="${k < p.set || (k === p.set && p.mode === 'rest') ? 'f' : k === p.set ? 'c' : ''}"></i>`).join('')}</div>`;
-    const head = top_('ex', `<button class="icon" data-act="voice" aria-pressed="${db.voice}" aria-label="${t('voice')}">${db.voice ? ICON.voice : ICON.mute}</button>`) + `<h2>${esc(L(e.name))}</h2>${dots}<p class="soft">${t('set_of', { a: p.set + 1, b: i.sets })}${side && p.mode !== 'rest' ? ' · <b>' + side + '</b>' : ''}</p>`;
+    const head = top_('ex', `<button class="icon" data-act="voice" aria-pressed="${db.voice}" aria-label="${t('voice')}">${db.voice ? ICON.voice : ICON.mute}</button>`) + `<h2>${esc(L(e.name))}</h2>${e.move ? '' : dots}<p class="soft">${[e.move ? '' : t('set_of', { a: p.set + 1, b: i.sets }), side && p.mode !== 'rest' ? '<b>' + side + '</b>' : ''].filter(Boolean).join(' · ') || '\u00a0'}</p>`;
     if (p.mode === 'rest' || p.mode === 'swap') return head + `<div class="mid"><h1>${p.mode === 'rest' ? t('resting') : t('swap_' + e.sides)}</h1>${p.mode === 'rest' ? `<div class="big" id="big"></div><div class="track"><i id="track"></i></div><p class="soft">${t('rest_hint')}</p>` : `<h1>${side}</h1>`}</div>
       ${p.mode === 'rest' ? `<div class="row"><button class="btn alt" data-act="more">${t('more')}</button><button class="btn" data-act="skip">${t('skip')}</button></div>` : `<button class="btn" data-act="skip">${t('im_ready')}</button>`}`;
     return head + `<div class="stage fig" id="fig" aria-hidden="true">${e.diagram ? diagram() : pic(i.ex)}</div><div class="mid"><div class="big" id="big"></div><p class="soft of" id="of"></p><p class="cue" id="cue"></p></div>
-      <div class="row"><button class="btn alt" data-act="pause">${p.paused ? t('resume') : t('pause')}</button><button class="btn" data-act="setdone">${t('set_done')}</button></div>`;
+      <div class="row"><button class="btn alt" data-act="pause">${p.paused ? t('resume') : t('pause')}</button><button class="btn" data-act="setdone">${t(e.move ? 'move_done' : 'set_done')}</button></div>`;
   },
 
   exdone() {
-    const items = itemsOf(dayOf(view.id)).map(pick).filter(i => !isSoon(i)), n = items.find(i => setsDone(view.id, i.slot) < i.sets);
-    return top_('day') + `<div class="mid center"><h1>${t('finished')}</h1><h2>${esc(L(plan.exercises[item().ex].name))} ✓</h2></div>
-      ${n ? `<button class="btn" data-go="ex" data-id="${view.id}" data-ex="${n.slot}">${t('nextex')}: ${esc(L(plan.exercises[n.ex].name))}</button><button class="btn alt" data-go="day" data-id="${view.id}">${t('back_day')}</button>`
-        : `<section class="card stack"><h2>${t('after')}</h2><ul class="plain">${after().map(x => `<li>${esc(L(x))}</li>`).join('')}</ul></section><button class="btn" data-act="finish">${t('finish')}</button>`}`;
+    const { n: x, walk, cooling } = upcoming(), n = x && pick(x), done = plan.exercises[item().ex], go = n && `<button class="btn" data-go="ex" data-id="${view.id}" data-ex="${n.slot}">${t(cooling ? 'cooldown' : walk ? 'then_ex' : 'nextex')}: ${esc(L(plan.exercises[n.ex].name))}</button>`, home = `<button class="btn alt" data-go="day" data-id="${view.id}">${t('back_day')}</button>`;
+    const end = db.current && worked(db.current);
+    return top_('day') + `<div class="mid center">${view.skipped ? '' : `<h1>${t('finished')}</h1><h2>${esc(L(done.name))} ✓</h2>`}</div>
+      ${walk && notes('walk').length ? `<section class="card stack"><h2>${t('walk')}</h2>${lines(notes('walk'))}</section>` : ''}
+      ${n ? go + (cooling ? `<button class="btn alt" data-act="finish">${t('nocool')}</button>` : home) : end ? `<button class="btn" data-act="finish">${t('finish')}</button>` : home}`;
   },
 
   finished: () => `${top_('home')}<div class="mid center"><h1>${t('finished')}</h1><p>${canSave ? t('saved') : t('nosave')}</p></div><button class="btn" data-go="home">${t('home')}</button>`,
@@ -192,16 +201,27 @@ const S = {
     <button class="check ${db.sound ? 'on' : ''}" data-act="sound" role="checkbox" aria-checked="${db.sound}"><span class="box">${db.sound ? '✓' : ''}</span>${t('sound')}</button>
     <button class="check ${db.approved[phase().id] ? 'on' : ''}" data-act="approve" role="checkbox" aria-checked="${!!db.approved[phase().id]}"><span class="box">${db.approved[phase().id] ? '✓' : ''}</span>${t('doc_ok')}</button></section>
     <section class="card stack"><h2>${t('history')}</h2>${s.length ? `<ul class="signs">${s.map(x => { const n = (plan.phases.find(p => p.id === x.phase) || { days: [] }).days.findIndex(d => d.id === x.day) + 1;
-      return `<li><b>${nice(x.date)}</b><br><span class="soft small">${n ? t('day', { n }) + ' · ' : ''}${x.place ? t('at_' + x.place) + ' · ' : ''}${t('sets_done', { n: Object.values(x.sets).reduce((a, b) => a + b, 0) })}${x.trial ? ' · ' + t('trial') : ''}</span></li>`; }).join('')}</ul>` : `<p class="soft">${t('hist0')}</p>`}</section>
+      return `<li><b>${nice(x.date)}</b><br><span class="soft small">${n ? t('day', { n }) + ' · ' : ''}${x.place ? t('at_' + x.place) + ' · ' : ''}${t('sets_done', { n: exSets(x).reduce((a, b) => a + b[1], 0) })}${x.trial ? ' · ' + t('trial') : ''}</span></li>`; }).join('')}</ul>` : `<p class="soft">${t('hist0')}</p>`}</section>
     ${offlineLine()}<p class="soft small">${t('plan', { v: plan.version })}</p>`; }
 };
 const weightOf = ex => db.weights[ex] ?? (plan.exercises[ex].load === 'dumbbell' ? 2 : 0);
-const size = i => plan.exercises[i.ex].timed ? i.secs || 20 : i.reps, unit = i => t(plan.exercises[i.ex].timed ? 'secs' : plan.exercises[i.ex].unit === 'breath' ? 'breaths' : 'reps');
+const long = i => i.secs >= 120; // a walk: shown in minutes
+const size = i => plan.exercises[i.ex].timed ? long(i) ? i.secs / 60 : i.secs || 20 : i.reps, unit = i => t(plan.exercises[i.ex].timed ? long(i) ? 'min' : 'secs' : plan.exercises[i.ex].unit === 'breath' ? 'breaths' : 'reps');
 // The second picture: a plain figure, front and back, showing only the muscles that work.
 const muscles = e => { const p = pics.muscles[(e.muscles || []).join('+')]; return p ? `<section class="card stack muscles"><h2>${t('works')}</h2><ul class="chips">${e.muscles.filter(m => plan.muscles[m]).map(m => `<li>${esc(L(plan.muscles[m]))}</li>`).join('')}</ul><img src="${p}" alt="" draggable="false"><div class="sides" dir="ltr"><span dir="auto">${t('front')}</span><span dir="auto">${t('backv')}</span></div></section>` : ''; };
-const amount = i => `${t('sets')}: ${num(i.sets)} · ${unit(i)}: ${num(size(i))}${plan.exercises[i.ex].sides ? ' ' + t('reps_' + plan.exercises[i.ex].sides) : ''}`;
-const item = () => pick(itemsOf(dayOf(view.id)).find(i => i.ex === view.ex));
-const after = () => place() === 'home' && phase().afterHome || phase().after;
+const amount = i => isMove(i.ex) ? `${num(size(i))} ${unit(i)}${plan.exercises[i.ex].sides ? ' ' + t('reps_' + plan.exercises[i.ex].sides) : ''}` : `${t('sets')}: ${num(i.sets)} · ${unit(i)}: ${num(size(i))}${plan.exercises[i.ex].sides ? ' ' + t('reps_' + plan.exercises[i.ex].sides) : ''}`;
+const item = () => pick(planned());
+const notes = k => place() === 'home' && phase()[k + 'Home'] || phase()[k] || [];
+const lines = a => `<ul class="plain">${a.map(x => `<li>${esc(L(x))}</li>`).join('')}</ul>`;
+const rows = (d, list) => `<ul class="list">${list.map(pick).map(i => isSoon(i) ? `<li class="item soon"><span class="t">${esc(L(i.soon || { ar: i.ex, en: i.ex }))}${i.what ? `<br><span class="small">${esc(L(i.what))}</span>` : ''}</span><span class="tag">${t('soon')}</span></li>`
+  : `<li><button class="item" data-go="ex" data-id="${d.id}" data-ex="${i.slot}"><span class="pic">${pic(i.ex)}</span><span class="t"><b>${esc(L(plan.exercises[i.ex].name))}</b><span class="soft small">${esc(L(plan.exercises[i.ex].what))}<br>${amount(i)}</span></span>${setsDone(d.id, i.slot) ? `<span class="tag ${setsDone(d.id, i.slot) >= i.sets ? 'ok' : ''}">${setsDone(d.id, i.slot) >= i.sets ? '✓' : num(setsDone(d.id, i.slot)) + ' / ' + num(i.sets)}</span>` : ''}</button></li>`).join('')}</ul>`;
+// What comes next: the warm-up in order, the exercises still open, then the cool-down. A move she skipped does not come back.
+function upcoming() {
+  const open = i => setsDone(view.id, i.ex) < i.sets, rest = l => l.slice(l.findIndex(i => i.ex === view.ex) + 1).find(open), main = itemsOf(dayOf(view.id)).filter(i => !isSoon(i)), first = main.find(open);
+  if (warm().some(i => i.ex === view.ex)) { const n = rest(warm()); return n ? { n } : { n: first, walk: true }; }
+  if (cool().some(i => i.ex === view.ex)) return { n: rest(cool()) };
+  return first ? { n: first } : { n: cool().find(open), cooling: true };
+}
 const doctor = () => db.approved[phase().id] ? '' : `<section class="note"><p>${t('doc')}</p><button class="check" data-act="approve" role="checkbox" aria-checked="false"><span class="box"></span>${t('doc_ok')}</button></section>`;
 const standalone = () => navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
 const install = () => window.PREVIEW || standalone() ? '' : `<section class="card"><h2>${t('inst_h')}</h2><p>${t('inst')}</p></section>`;
@@ -254,11 +274,13 @@ async function animate(e) {
   Figure.mount(el, e); const h = $('#turn'); if (h) h.hidden = false;
   return true;
 }
+// The second side is a mirror picture. For circles, the second direction is the same circle played backward.
+const show = (e, ms, second) => e.sides === 'way' ? Figure.draw(second ? Figure.total(e) - ms : ms, false) : Figure.draw(ms, !!second);
 function demo() {
   const e = plan.exercises[item().ex], el = $('#fig'), one = Figure.total(e); let t0 = 0, last = 0, ok3d = false;
   const f = n => {
     if ($('#fig') !== el) return; t0 = t0 || n;
-    if (n - last > 28 && (e.diagram || el.getBoundingClientRect().bottom > 0)) { last = n; const x = n - t0; if (ok3d) Figure.draw(x % one, e.sides && Math.floor(x / one) % 4 > 1);
+    if (n - last > 28 && (e.diagram || el.getBoundingClientRect().bottom > 0)) { last = n; const x = n - t0; if (ok3d) show(e, x % one, e.sides && Math.floor(x / one) % 4 > 1);
       if (e.diagram) { const m = x % one, s = Figure.step(e, m); drawDiagram(e, m); const c = $('#diacue'), w = L(s.m.cue) || '\u00a0'; if (c && c.textContent !== w) c.textContent = w; } }
     loop = requestAnimationFrame(f);
   };
@@ -275,10 +297,11 @@ function startPlay() {
 }
 const resync = () => { play.last = 0; };
 function tick() {
-  const p = play, i = item(), e = plan.exercises[i.ex], one = Figure.total(e), n = size(i), all = e.timed ? n * 1000 : n * one;
+  const p = play, i = item(), e = plan.exercises[i.ex], one = Figure.total(e), n = size(i), walk = long(i), all = e.timed ? (walk ? i.secs : n) * 1000 : n * one;
   const big = $('#big'), cue = $('#cue'), of = $('#of'), track = $('#track'), here = `${p.set}/${p.side}/`; let shown = false, last = 0;
   const set = (el, s) => { if (el && el.textContent !== s) el.textContent = s; };
   const once = (key, line) => { if (p.said !== here + key) { p.said = here + key; say(line); } }; // a redraw never repeats a line
+  const held = ms => { const a = e.moves[0].ms, z = e.moves.at(-1).ms, left = all - ms; return ms < a ? ms : left < z ? one - left : a; }; // a stretch goes in once, stays still, and comes out at the end
   if (p.mode === 'reps' && !e.diagram) animate(e).then(ok => { shown = ok; });
   const f = now => {
     if (play !== p || view.name !== 'play') return;
@@ -287,18 +310,19 @@ function tick() {
       if (left < 9000 && left > 6000 && p.span > 20000) once('soon', 'soon');
       if (!left) { beep(); return nextSet(); }
     } else if (p.mode === 'reps') {
-      if (p.last && !p.paused) p.ms += Math.min(now - p.last, 250); // never jumps ahead after a stall
+      if (p.last && !p.paused) p.ms += walk ? now - p.last : Math.min(now - p.last, 250); // never jumps ahead after a stall
       p.last = now; const first = L(e.moves[0].cue);
       if (p.ms >= all) return sideOrSet();
       if (p.ms < 0) { set(big, num(Math.min(3, Math.ceil(-p.ms / 1000)))); set(of, '\u00a0'); set(cue, e.timed ? first : t('ready')); if (!p.paused) once('ready', e.timed ? 'c:' + first : 'ready'); }
       else {
         const k = Math.floor(p.ms / one), s = Figure.step(e, p.ms % one), words = L(s.m.cue), sec = Math.floor(p.ms / 1000) + 1;
-        const held = s.m.count ? Math.max(0, Math.min(s.m.count, Math.floor((s.ms - 700) / 1000) + 1)) : 0; // seconds of a hold, counted aloud
-        set(big, num(e.timed ? sec : k + 1)); set(of, t('of', { n }) + (e.timed || e.unit ? ' ' + unit(i) : '')); set(cue, words + (held ? ' ' + num(held) : ''));
-        if (!p.paused) { if (e.timed) once(sec, String(sec)); else if (held) once(`${k}/${s.i}/${held}`, String(held)); else once(`${k}/${s.i}`, words ? 'c:' + words : String(k + 1)); }
+        const count = s.m.count ? Math.max(0, Math.min(s.m.count, Math.floor((s.ms - 700) / 1000) + 1)) : 0; // seconds of a hold, counted aloud
+        if (!walk) set(big, num(e.timed ? sec : k + 1)); if (walk) { const left = Math.ceil((all - p.ms) / 1000); set(big, num(`${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`)); set(of, t('left')); set(cue, first); }
+        else { set(of, t('of', { n }) + (e.timed || e.unit ? ' ' + unit(i) : '')); set(cue, (e.timed ? first : words) + (count ? ' ' + num(count) : '')); }
+        if (!p.paused) { if (e.timed) { if (!walk) once(sec, String(sec)); } else if (count) once(`${k}/${s.i}/${count}`, String(count)); else once(`${k}/${s.i}`, words ? 'c:' + words : String(k + 1)); }
       }
       if (e.diagram) drawDiagram(e, p.ms < 0 ? 0 : p.ms % one);
-      if (shown && now - last > 28) { last = now; Figure.draw(p.ms < 0 ? 0 : p.ms % one, !!p.side); }
+      if (shown && now - last > 28) { last = now; show(e, p.ms < 0 ? 0 : e.stay ? held(p.ms) : p.ms % one, p.side); }
     }
     loop = requestAnimationFrame(f);
   };
@@ -309,7 +333,7 @@ function sideOrSet() {
   if (plan.exercises[i.ex].sides && p.side === 0) { p.side = 1; p.mode = 'swap'; beep(); say('swap_' + plan.exercises[i.ex].sides); return render(); }
   const c = current(view.id); c.sets[i.slot] = p.set + 1; if (i.ex !== i.slot) c.did = { ...c.did, [i.slot]: i.ex }; else if (c.did) delete c.did[i.slot]; save(); // saved after every set
   if (!canSave && !window.PREVIEW) toast(t('nosave'));
-  if (p.set + 1 >= i.sets) { play = null; lock(false); view = { ...view, name: 'exdone' }; beep(); say('done'); return render(); }
+  if (p.set + 1 >= i.sets) { play = null; lock(false); view = { ...view, name: 'exdone', skipped: false }; beep(); say('done'); return render(); }
   Object.assign(p, { mode: 'rest', span: i.rest * 1000, until: Date.now() + i.rest * 1000 }); beep(); say('rest'); render();
 }
 function nextSet() { Object.assign(play, { set: play.set + 1, side: 0, mode: 'reps', ms: READY, last: 0, paused: false }); render(); }
@@ -335,8 +359,8 @@ async function say(line) {
 }
 function hush() { wanted++; if (talking) { try { talking.stop(); } catch { /* already ended */ } talking = null; } }
 document.addEventListener('visibilitychange', () => {
-  if (document.hidden) { hush(); if (play && play.mode === 'reps') play.paused = true; }
-  else if (play) { lock(true); if (view.name === 'play') { resync(); render(true); } }
+  if (document.hidden) { hush(); if (play && play.mode === 'reps' && !long(item())) play.paused = true; } // a walk goes on while the phone is locked
+  else if (play) { lock(true); if (view.name === 'play') { if (!long(item())) resync(); render(true); } }
   else if (['home', 'place'].includes(view.name)) { render(true); checkPlan(); }
 });
 
@@ -345,6 +369,7 @@ const ACT = {
   play: startPlay,
   pause() { play.paused = !play.paused; if (play.paused) hush(); resync(); wakeSound(); render(true); },
   setdone: () => sideOrSet(),
+  skipmove() { const u = upcoming(); if (u.n && !u.walk) go('ex', { ex: u.n.ex }); else { view = { ...view, name: 'exdone', skipped: true }; render(); } },
   more() { play.until += 15000; play.span = Math.max(play.span, play.until - Date.now()); },
   skip() { wakeSound(); if (play.mode === 'swap') { Object.assign(play, { mode: 'reps', ms: READY, last: 0, paused: false }); render(); } else nextSet(); },
   finish() { if (db.current) { db.sessions.push(db.current); db.current = null; save(); } view = { name: 'finished' }; say('all_done'); render(); },
