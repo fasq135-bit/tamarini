@@ -1,5 +1,5 @@
-/* Keeps the whole app on the phone. 44247a9b25 is filled in by tools/build.mjs. */
-const CACHE = 'my-workouts-44247a9b25';
+/* Keeps the whole app on the phone. c78a2ed8a9 is filled in by tools/build.mjs. */
+const CACHE = 'my-workouts-c78a2ed8a9';
 const FILES = ['./', 'style.css', 'figure.js', 'app.js', 'plan.json', 'pics.json', 'body.json', 'body.bin', 'skin.jpg', 'hair.png', 'brows.png', 'lashes.png', 'shoes.jpg', 'eyes.jpg', 'locks.png', 'voice-ar.json', 'voice-en.json', 'manifest.webmanifest', 'emblem.jpg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(
   caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));

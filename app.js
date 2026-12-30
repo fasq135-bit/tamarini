@@ -10,7 +10,7 @@ const T = {
     resting: 'راحة', more: '+١٥ ثانية', skip: 'تخطّي الراحة', rest_hint: 'تنفّسي واشربي ماء. خذي وقتًا أطول إذا أردتِ.', finish: 'إنهاء وحفظ', finished: 'أحسنتِ', saved: 'حُفظ تمرينكِ في هذا الهاتف.', home: 'الرئيسية', nextex: 'التمرين التالي', back_day: 'رجوع إلى اليوم',
     warn: 'متى أتوقف؟', warn_h: 'توقفي واتصلي بطبيبكِ فورًا', warn_p: 'إذا شعرتِ بأيٍّ من هذه العلامات. وإذا لم تستطيعي الوصول إليه بسرعة فاذهبي إلى المستشفى.', amb: 'اتصلي بالإسعاف', settings: 'الإعدادات', language: 'اللغة', gymdays: 'أيام النادي', gymdays_p: 'اتركي يوم راحة على الأقل بين كل يومين.', adj: 'هذا اليوم ملاصق ليوم نادٍ آخر. ألغي اليوم الآخر أولًا.',
     sound: 'صوت عند انتهاء الراحة', history: 'السجل', hist0: 'ستظهر تمارينكِ المحفوظة هنا.', sets_done: 'المجموعات المنجزة: {n}', off_ok: 'جاهز للعمل بدون إنترنت', off_wait: 'يجري التجهيز للعمل بدون إنترنت. أبقي التطبيق مفتوحًا.', off_no: 'لم يجهز للعمل بدون إنترنت. اتصلي بالإنترنت وأعيدي فتح التطبيق.', preview: 'هذه نسخة للمعاينة فقط',
-    inst_h: 'ثبّتي التطبيق أولًا', inst: 'في سفاري: اضغطي النقاط الثلاث إن ظهرت، ثم «مشاركة»، ثم «إضافة إلى الشاشة الرئيسية». بعدها افتحيه من الأيقونة.', updated: 'تم تحديث البرنامج', trial: 'تجربة', where: 'أين ستتمرنين؟', sub_gym: 'أجهزة وكيبلات', sub_home: 'بما لديكِ في البيت', saf: 'انتبهي', at_gym: 'في النادي', at_home: 'في البيت', other: 'طرق أخرى لهذا التمرين', other_gym: 'الجهاز غير متوفر؟ طرق أخرى', other_h: 'اختاري طريقة أخرى', other_p: 'كلها لنفس الجزء من الجسم. سيتذكر التطبيق اختياركِ، ويمكنكِ تغييره في أي وقت.', needs: 'تحتاجين: {x}', nosave: 'تعذّر الحفظ على هذا الهاتف', plan: 'نسخة البرنامج {v}', err: 'تعذّر فتح البرنامج. اتصلي بالإنترنت وأعيدي المحاولة.', retry: 'إعادة المحاولة' },
+    inst_h: 'ثبّتي التطبيق أولًا', inst: 'في سفاري: اضغطي النقاط الثلاث إن ظهرت، ثم «مشاركة»، ثم «إضافة إلى الشاشة الرئيسية». بعدها افتحيه من الأيقونة.', updated: 'تم تحديث البرنامج', trial: 'تجربة', where: 'أين ستتمرنين؟', sub_gym: 'أجهزة وكيبلات', sub_home: 'بما لديكِ في البيت', saf: 'انتبهي', at_gym: 'في النادي', at_home: 'في البيت', other: 'طرق أخرى لهذا التمرين', other_gym: 'الجهاز غير متوفر؟ طرق أخرى', other_h: 'اختاري طريقة أخرى', other_p: 'معظمها لنفس الجزء من الجسم. سيتذكر التطبيق اختياركِ، ويمكنكِ تغييره في أي وقت.', needs: 'تحتاجين: {x}', nosave: 'تعذّر الحفظ على هذا الهاتف', plan: 'نسخة البرنامج {v}', err: 'تعذّر فتح البرنامج. اتصلي بالإنترنت وأعيدي المحاولة.', retry: 'إعادة المحاولة' },
   en: { app: 'Wajood Workout App', back: 'Back', day: 'Day {n}', today: "Today's workout", next: 'Next workout', rest_day: 'Rest day', rest_day2: 'Do not train two days in a row. An easy walk is fine if you feel well.',
     done_today: "Today's workout is done", open: 'Start workout', cont: 'Continue workout', view: 'See the workout', all_days: 'Program days', last: 'Last time: {d}', never: 'Not started yet',
     doc: 'Do not start this program until your doctor approves it. Trying out the app itself is fine.', doc_ok: 'My doctor approved the program', soon: 'Soon', before: 'Before the exercises', after: 'After the exercises', ex: 'Exercises',
@@ -20,7 +20,7 @@ const T = {
     resting: 'Rest', more: '+15 seconds', skip: 'Skip rest', rest_hint: 'Breathe and drink some water. Take longer if you want.', finish: 'Finish and save', finished: 'Well done', saved: 'Your workout is saved on this phone.', home: 'Home', nextex: 'Next exercise', back_day: 'Back to the day',
     warn: 'When to stop', warn_h: 'Stop and call your doctor right away', warn_p: 'If you notice any of these signs. If you cannot reach your doctor quickly, go to the hospital.', amb: 'Call an ambulance', settings: 'Settings', language: 'Language', gymdays: 'Gym days', gymdays_p: 'Leave at least one rest day between gym days.', adj: 'That day is next to another gym day. Turn the other one off first.',
     sound: 'Sound when rest ends', history: 'History', hist0: 'Your saved workouts will show here.', sets_done: 'Sets done: {n}', off_ok: 'Ready to use without internet', off_wait: 'Getting ready to work without internet. Keep the app open.', off_no: 'Not ready for offline use. Connect to the internet and open the app again.', preview: 'This is only a preview',
-    inst_h: 'Install the app first', inst: 'In Safari, tap the three dots if you see them, then Share, then "Add to Home Screen". Then open it from the icon.', updated: 'Your program was updated', trial: 'Trial', where: 'Where are you training?', sub_gym: 'Machines and cables', sub_home: 'With what you have at home', saf: 'Take care', at_gym: 'At the gym', at_home: 'At home', other: 'Other ways to do this', other_gym: 'Machine not there? Other ways', other_h: 'Choose another way', other_p: 'They all work the same part of the body. The app remembers your choice, and you can change it any time.', needs: 'You need: {x}', nosave: 'Could not save on this phone', plan: 'Program version {v}', err: 'Could not open the program. Connect to the internet and try again.', retry: 'Try again' }
+    inst_h: 'Install the app first', inst: 'In Safari, tap the three dots if you see them, then Share, then "Add to Home Screen". Then open it from the icon.', updated: 'Your program was updated', trial: 'Trial', where: 'Where are you training?', sub_gym: 'Machines and cables', sub_home: 'With what you have at home', saf: 'Take care', at_gym: 'At the gym', at_home: 'At home', other: 'Other ways to do this', other_gym: 'Machine not there? Other ways', other_h: 'Choose another way', other_p: 'Most of them work the same part of the body. The app remembers your choice, and you can change it any time.', needs: 'You need: {x}', nosave: 'Could not save on this phone', plan: 'Program version {v}', err: 'Could not open the program. Connect to the internet and try again.', retry: 'Try again' }
 };
 const ICON = {
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
@@ -71,6 +71,15 @@ const pic = id => pics.ex[id] ? `<img src="${pics.ex[id]}" alt="" draggable="fal
 function nextIndex() {
   const s = done(), last = s[s.length - 1], i = last ? phase().days.findIndex(d => d.id === last.day) : -1;
   return (i + 1) % phase().days.length;
+}
+// When a planned exercise is replaced (was = the old id), her choice and an open workout move to the new one.
+function follow() {
+  let moved = false; const move = (o, a, b) => { if (o && o[a] !== undefined) { if (o[b] === undefined) o[b] = o[a]; delete o[a]; moved = true; } };
+  for (const d of phase().days) for (const [pl, list] of [['gym', d.items], ['home', d.home || []]]) for (const i of list) if (i.was) {
+    move(db.choices, pl + ':' + i.was, pl + ':' + i.ex); const c = db.current;
+    if (c && c.day === d.id && (c.place || 'gym') === pl && c.sets[i.was]) { c.did = { ...c.did, [i.was]: (c.did || {})[i.was] || i.was }; move(c.sets, i.was, i.ex); move(c.did, i.was, i.ex); }
+  }
+  if (moved) save();
 }
 function closeOld() { // a workout left open since another day is kept, not lost
   const c = db.current;
@@ -367,7 +376,7 @@ async function checkPlan() {
     const r = await fetch('plan.json?check=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return;
     const p = await r.json(); if (!goodPlan(p) || p.version <= plan.version) return;
     write(PLANKEY, p);
-    if (['home', 'place'].includes(view.name) && !db.current) { plan = p; render(true); toast(t('updated')); } // otherwise used next time it opens
+    if (['home', 'place'].includes(view.name) && !db.current) { plan = p; follow(); render(true); toast(t('updated')); } // otherwise used next time it opens
   } catch { /* offline: keep using the saved plan */ }
 }
 async function setupOffline() {
@@ -388,6 +397,6 @@ async function setupOffline() {
   try { pics = window.PICS || await (await fetch('pics.json')).json(); } catch { /* the words still work */ }
   const kept = read(PLANKEY); if (goodPlan(kept) && (!plan || kept.version > plan.version)) plan = kept;
   if (!goodPlan(plan)) { app.innerHTML = `<div class="mid"><p>${t('err')}</p><button class="btn" data-act="retry">${t('retry')}</button></div>`; return; }
-  closeOld(); if (db.current || !hasHome()) view = { name: 'home' }; render(); setupOffline(); checkPlan();
+  follow(); closeOld(); if (db.current || !hasHome()) view = { name: 'home' }; render(); setupOffline(); checkPlan();
   if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 })();

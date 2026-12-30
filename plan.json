@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 5,
   "updated": "2026-12-23",
   "activePhase": "pregnancy-t3",
   "phases": [
@@ -16,7 +16,10 @@
           "ar": "مشي: ١٠ إلى ١٥ دقيقة بسرعة تسمح لكِ بالكلام، والميلان من ٠ إلى ٣٪. ثبّتي مفتاح الأمان",
           "en": "Walk: 10 to 15 minutes at a pace where you can still talk, incline 0 to 3%. Clip on the safety key"
         },
-        {"ar": "السير مشغول؟ دراجة ثابتة بظهر مستقيم وبسرعة مريحة", "en": "Treadmill busy? Use an upright exercise bike at an easy pace"},
+        {
+          "ar": "السير مشغول؟ الدراجة الثابتة: مقاومة خفيفة، وأنتِ جالسة طوال الوقت، واضبطي المقعد حتى لا تلمس ركبتاكِ بطنكِ",
+          "en": "Treadmill busy? Exercise bike: light resistance, sitting the whole time, with the seat set so your knees do not touch your belly"
+        },
         {
           "ar": "متعبة، أو تشعرين بألم أو ضغط في الحوض أو عدم توازن، أو يبرز بطنكِ على شكل قمة؟ اختاري طريقة «أسهل» من الطرق الأخرى، أو اكتفي بالمشي",
           "en": "Tired, unsteady, pain or pressure in the pelvis, or a ridge down your belly? Choose an \"Easier\" way under other ways, or only walk"
@@ -29,9 +32,16 @@
           "id": "p-day1",
           "items": [
             {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand", "easy": true}, {"ex": "sit-to-stand-chair", "easy": true}]},
-            {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "band-row"}, {"ex": "blade-squeeze"}]},
+            {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "db-row", "reps": 10}, {"ex": "band-row"}, {"ex": "blade-squeeze", "easy": true}]},
             {"ex": "chest-press", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-cable"}, {"ex": "band-press"}, {"ex": "counter-pushup"}, {"ex": "wall-pushup", "easy": true}]},
-            {"ex": "leg-curl", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "leg-curl-cable"}, {"ex": "leg-curl-band"}, {"ex": "leg-curl-stand"}]},
+            {
+              "ex": "leg-curl-cable",
+              "sets": 2,
+              "reps": 10,
+              "rest": 75,
+              "alts": [{"ex": "hip-abductor", "reps": 12}, {"ex": "loop-press-out", "reps": 12}, {"ex": "leg-curl-band"}, {"ex": "leg-curl-stand", "easy": true}, {"ex": "knees-hands", "easy": true}],
+              "was": "leg-curl"
+            },
             {"ex": "press-out", "sets": 2, "reps": 8, "rest": 75, "alts": [{"ex": "press-out-sit"}, {"ex": "press-out-band"}, {"ex": "belly-breathing"}]},
             {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
           ],
@@ -74,7 +84,7 @@
           "items": [
             {"ex": "sit-to-stand-db", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "squat-rail"}, {"ex": "sit-to-stand", "easy": true}, {"ex": "sit-to-stand-chair", "easy": true}]},
             {"ex": "chest-press", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "chest-cable"}, {"ex": "band-press"}, {"ex": "counter-pushup"}, {"ex": "wall-pushup", "easy": true}]},
-            {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "band-row"}, {"ex": "blade-squeeze"}]},
+            {"ex": "seated-row", "sets": 2, "reps": 12, "rest": 75, "alts": [{"ex": "row-machine"}, {"ex": "db-row", "reps": 10}, {"ex": "band-row"}, {"ex": "blade-squeeze", "easy": true}]},
             {"ex": "press-out", "sets": 2, "reps": 8, "rest": 75, "alts": [{"ex": "press-out-sit"}, {"ex": "press-out-band"}, {"ex": "belly-breathing"}]},
             {"ex": "glute-kickback", "sets": 2, "reps": 10, "rest": 75, "alts": [{"ex": "kickback-machine"}, {"ex": "kickback-weight"}, {"ex": "kickback-wall"}]},
             {"ex": "pelvic-floor", "sets": 1, "reps": 10, "rest": 75}
@@ -134,8 +144,8 @@
         },
         {"ar": "التوازن: في أي تمرين على رجل واحدة، امسكي شيئًا ثابتًا طوال الوقت.", "en": "Balance: on any one-leg move, hold something fixed the whole time."},
         {
-          "ar": "لا تستبدلي أي تمرين بهذه: جهاز الهيب ثرست، أو جهاز الدرج، أو الاستلقاء على الظهر، أو تمارين البطن، أو ضغط الأرجل المائل، أو الطعن (اللنجز)، أو القفز.",
-          "en": "Never swap to: the hip thrust machine, stair climber, lying flat, sit-ups, a reclined leg press, lunges or jumping."
+          "ar": "لا تستبدلي أي تمرين بهذه: جهاز الهيب ثرست، أو جهاز الدرج، أو ثني الرجلين على البطن، أو جهاز البطن، أو جهاز تمديد الظهر، أو جهاز ضمّ الرجلين إلى الداخل، أو جهاز العقلة، أو ضغط الأرجل، أو الاستلقاء على الظهر، أو تمارين البطن، أو الطعن (اللنجز)، أو القفز.",
+          "en": "Never swap to: the hip thrust machine, stair climber, lying leg curl, abdominal machine, back extension, the machine that squeezes the knees together, assisted pull-up, leg press, lying flat, sit-ups, lunges or jumping."
         },
         {"ar": "إذا لم يناسبكِ أي خيار، فاتركي هذا التمرين.", "en": "If nothing here feels right, skip this exercise."}
       ],
@@ -313,35 +323,38 @@
       ]
     },
     "row-machine": {
-      "name": {"ar": "جهاز السحب جالسة", "en": "Seated row machine"},
-      "what": {"ar": "اجلسي على الجهاز واسحبي المقبضين نحوكِ.", "en": "Sit at the machine and pull the two handles toward you."},
-      "needs": {"ar": "جهاز السحب (Row)", "en": "a seated row machine"},
+      "name": {"ar": "جهاز سحب الظهر جالسة", "en": "Seated row machine"},
+      "what": {"ar": "اجلسي واسحبي المقبضين نحو جانبيكِ، مثل التجديف.", "en": "Sit and pull the two handles toward your sides, like rowing a boat."},
+      "needs": {"ar": "جهاز السحب جالسة (Seated Row) بمقبضين", "en": "a seated row machine with two handles"},
       "feel": {"ar": "أعلى الظهر", "en": "Upper back"},
       "steps": [
-        {"ar": "اضبطي المقعد حتى تكون المقابض بمستوى أسفل الصدر.", "en": "Set the seat so the handles are level with your lower chest."},
-        {"ar": "اسحبي المقبضين وأنتِ تُخرجين الزفير، والمرفقان للخلف.", "en": "Pull the handles as you breathe out, elbows back."},
-        {"ar": "أعيديهما ببطء حتى تمتد الذراعان.", "en": "Let them go back slowly until your arms are long."}
+        {"ar": "اجلسي مستقيمة، والقدمان على المسندين، وامسكي المقبضين.", "en": "Sit tall with your feet on the rests and hold the handles."},
+        {"ar": "اسحبي المقبضين نحو جانبيكِ وأنتِ تُخرجين الزفير.", "en": "Pull the handles toward your sides as you breathe out."},
+        {"ar": "أرجعيهما ببطء حتى تمتد الذراعان.", "en": "Let them go back slowly until your arms are long."}
       ],
-      "care": {"ar": "اجلسي مستقيمة ولا ترجعي بجسمكِ للخلف.", "en": "Sit tall and do not lean back."},
+      "care": {"ar": "ابدئي بأخف وزن. لا يلمس المقبضان بطنكِ، ولا ترجعي بجسمكِ للخلف.", "en": "Start with one of the lightest weights. The handles must not touch your belly, and do not lean back."},
+      "load": true,
+      "only": {"ar": "فقط بعد موافقة طبيبكِ على هذا الجهاز.", "en": "Only after your doctor agrees to this machine."},
+      "muscles": ["upback", "lats"],
       "scene": [
         {"t": "seat", "z": -0.1, "back": 0},
-        {"t": "box", "at": [0, 9.2, 2.15], "size": [2.6, 1.9, 0.7], "c": "pad", "r": 0.3},
-        {"t": "rod", "from": [0, 9.0, 2.5], "to": [0, 9.0, 8.4], "r": 0.22},
-        {"t": "box", "at": [0, 8.6, 9], "size": [3.6, 17, 1.6], "c": "frame", "r": 0.3},
+        {"t": "box", "at": [0, 7.2, 9.6], "size": [3.4, 14.4, 1.8], "c": "dark", "r": 0.35},
+        {"t": "rod", "from": [0, 0.4, 0], "to": [0, 0.4, 9], "r": 0.32, "c": "dark"},
         {"t": "handle"},
-        {"t": "rod", "from": [-1.9, 14.5, 6.6], "to": "gripR", "r": 0.15, "c": "steel"},
-        {"t": "rod", "from": [1.9, 14.5, 6.6], "to": "gripL", "r": 0.15, "c": "steel"},
-        {"t": "rod", "from": [-2.1, 14.5, 6.6], "to": [2.1, 14.5, 6.6], "r": 0.2},
-        {"t": "rod", "from": [0, 14.5, 6.6], "to": [0, 14.5, 8.6], "r": 0.24}
+        {"t": "rod", "from": ["gripR", 0, 0.7, 0], "to": ["gripR", -0.5, -3.4, 0.9], "r": 0.2, "c": "dark"},
+        {"t": "rod", "from": ["gripR", -0.5, -3.4, 0.9], "to": [-2.7, 1.5, 7.6], "r": 0.24, "c": "dark"},
+        {"t": "rod", "from": [-2.7, 1.5, 7.6], "to": [0, 1.5, 8.8], "r": 0.24, "c": "dark"},
+        {"t": "box", "at": [-1.25, 1.35, 4.9], "size": [1.5, 2.0, 0.3], "c": "steel", "rot": [-35, 0, 0]},
+        {"t": "rod", "from": ["gripL", 0, 0.7, 0], "to": ["gripL", 0.5, -3.4, 0.9], "r": 0.2, "c": "dark"},
+        {"t": "rod", "from": ["gripL", 0.5, -3.4, 0.9], "to": [2.7, 1.5, 7.6], "r": 0.24, "c": "dark"},
+        {"t": "rod", "from": [2.7, 1.5, 7.6], "to": [0, 1.5, 8.8], "r": 0.24, "c": "dark"},
+        {"t": "box", "at": [1.25, 1.35, 4.9], "size": [1.5, 2.0, 0.3], "c": "steel", "rot": [-35, 0, 0]}
       ],
-      "start": {"hip": [0, 5.25, 0], "tilt": 0, "lean": 5, "foot": [1.7, 0.85, 3.3], "point": [0, 0, 1], "palm": [-1, 0, 0], "grip": 1, "hand": [1.55, 8.4, 5.0], "elbow": [0.3, -1, -0.2]},
-      "only": {"ar": "فقط إذا كانت وسادة الصدر لا تضغط على بطنكِ.", "en": "Only if the chest pad does not press on your belly."},
-      "load": true,
-      "muscles": ["upback", "lats"],
-      "cam": {"az": -108, "at": [0, 7.9, 3.2], "d": 46},
+      "start": {"hip": [0, 5.25, 0], "tilt": -2, "lean": 5, "foot": [1.25, 2.0, 4.0], "heel": -30, "point": [0, 0, 1], "palm": [-1, 0, 0], "grip": 1, "hand": [1.55, 8.3, 5.1], "elbow": [0.3, -1, -0.2]},
+      "cam": {"az": -100, "at": [0, 7.2, 3.8], "d": 46},
       "moves": [
-        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"lean": 1, "hand": [1.95, 7.9, 2.2], "elbow": [0.35, -0.6, -1]}},
-        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"lean": 1, "hand": [1.95, 7.9, 2.2], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 1700, "cue": {"ar": "اسحبي، زفير", "en": "Pull, breathe out"}, "pose": {"lean": 0, "hand": [2.0, 7.8, 2.1], "elbow": [0.35, -0.6, -1]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"lean": 0, "hand": [2.0, 7.8, 2.1], "elbow": [0.35, -0.6, -1]}},
         {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
         {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
       ]
@@ -1615,6 +1628,75 @@
         {"ms": 1700, "cue": {"ar": "شدّي وارفعي", "en": "Squeeze and lift"}, "pose": {"lean": 2}},
         {"ms": 5700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 5, "pose": {"lean": 2}},
         {"ms": 4000, "cue": {"ar": "أرخي تمامًا", "en": "Let go fully"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "hip-abductor": {
+      "name": {"ar": "جهاز فتح الرجلين جالسة", "en": "Hip abductor machine"},
+      "what": {"ar": "اجلسي وافتحي ركبتيكِ ببطء ضد الوسادتين.", "en": "Sit and slowly push your knees apart against the pads."},
+      "needs": {"ar": "جهاز فتح الرجلين (Hip Abductor)", "en": "a hip abductor machine"},
+      "feel": {"ar": "جانب الورك والمؤخرة", "en": "Side of the hips and glutes"},
+      "steps": [
+        {"ar": "اضبطي الوسادتين على خارج الركبتين، وظهركِ على المسند.", "en": "Set the pads on the outside of your knees and sit with your back supported."},
+        {"ar": "افتحي ركبتيكِ ببطء وأنتِ تُخرجين الزفير. حركة صغيرة.", "en": "Slowly push your knees apart as you breathe out. Keep the move small."},
+        {"ar": "أرجعيهما ببطء.", "en": "Let them come back slowly."}
+      ],
+      "care": {"ar": "ابدئي بأخف وزن. لا تستخدمي الجهاز لضمّ الركبتين إلى الداخل.", "en": "Start with the lightest weight. Do not use the machine to squeeze your knees together."},
+      "load": true,
+      "only": {"ar": "فقط بعد موافقة طبيبكِ على هذا الجهاز. توقفي إذا شعرتِ بألم في مقدمة الحوض.", "en": "Only after your doctor agrees to this machine. Stop if the front of the pelvis hurts."},
+      "muscles": ["sidehip", "glutes"],
+      "scene": [
+        {"t": "seat", "z": 0.15},
+        {"t": "rod", "from": [-2.05, 5.2, 0.7], "to": [-2.05, 5.2, 2.3], "r": 0.18, "c": "dark"},
+        {"t": "rod", "from": [2.05, 5.2, 0.7], "to": [2.05, 5.2, 2.3], "r": 0.18, "c": "dark"},
+        {"t": "rod", "from": [-2.05, 5.0, 1.0], "to": [2.05, 5.0, 1.0], "r": 0.16},
+        {"t": "rod", "from": ["kneeR", -0.95, 0.15, -1.5], "to": ["kneeR", -0.95, 0.15, 0.5], "r": 0.48, "c": "dark"},
+        {"t": "rod", "from": ["kneeR", -1.25, 0, -0.4], "to": [-0.8, 2.6, 1.4], "r": 0.2, "c": "steel"},
+        {"t": "rod", "from": ["ankleR", -0.2, -0.75, 0.4], "to": [-0.8, 2.6, 1.4], "r": 0.16, "c": "steel"},
+        {"t": "rod", "from": ["kneeL", 0.95, 0.15, -1.5], "to": ["kneeL", 0.95, 0.15, 0.5], "r": 0.48, "c": "dark"},
+        {"t": "rod", "from": ["kneeL", 1.25, 0, -0.4], "to": [0.8, 2.6, 1.4], "r": 0.2, "c": "steel"},
+        {"t": "rod", "from": ["ankleL", 0.2, -0.75, 0.4], "to": [0.8, 2.6, 1.4], "r": 0.16, "c": "steel"}
+      ],
+      "start": {
+        "hip": [0, 5.25, 0],
+        "tilt": -4,
+        "lean": -3,
+        "head": 1,
+        "foot": [1.0, 1.3, 3.5],
+        "hand": [2.05, 5.3, 1.3],
+        "grip": 1,
+        "palm": [-1, 0, 0],
+        "point": [0, -0.4, 1],
+        "elbow": [0.6, -0.5, -1],
+        "knee": [-0.05, 0, 1]
+      },
+      "cam": {"az": -38, "at": [0, 6.6, 1.2], "d": 43, "el": 14},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افتحي الركبتين، زفير", "en": "Open the knees, breathe out"}, "pose": {"knee": [0.6, 0, 1], "foot": [2.5, 1.3, 3.1]}},
+        {"ms": 900, "cue": {"ar": "اثبتي", "en": "Hold"}, "pose": {"knee": [0.6, 0, 1], "foot": [2.5, 1.3, 3.1]}},
+        {"ms": 2300, "cue": {"ar": "أرجعي ببطء، شهيق", "en": "Slowly back, breathe in"}, "pose": "start"},
+        {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
+      ]
+    },
+    "knees-hands": {
+      "name": {"ar": "فتح الركبتين ضد اليدين جالسة", "en": "Knees apart against your hands"},
+      "what": {"ar": "اجلسي وادفعي ركبتيكِ للخارج، ويداكِ تمنعانهما.", "en": "Sit and push your knees outward while your hands hold them still."},
+      "needs": {"ar": "كرسي فقط", "en": "only a chair"},
+      "feel": {"ar": "جانب الورك والمؤخرة", "en": "Side of the hips and glutes"},
+      "steps": [
+        {"ar": "اجلسي مستقيمة، وضعي يديكِ على خارج الركبتين.", "en": "Sit tall with your hands on the outside of your knees."},
+        {"ar": "ادفعي ركبتيكِ للخارج بلطف ضد يديكِ، واثبتي ٣ ثوانٍ وأنتِ تتنفسين.", "en": "Gently push your knees out against your hands and hold for 3 seconds while you breathe."},
+        {"ar": "أرخي ببطء.", "en": "Relax slowly."}
+      ],
+      "care": {"ar": "إذا شعرتِ بألم في مقدمة الحوض فاتركي هذا التمرين وأخبري طبيبكِ.", "en": "If the front of the pelvis hurts, skip this exercise and tell your doctor."},
+      "muscles": ["sidehip", "glutes"],
+      "scene": [{"t": "chair", "z": 0.1}],
+      "start": {"hip": [0, 5.25, 0], "tilt": -4, "lean": 9, "foot": [1.3, 0.85, 3.6], "knee": [0.1, 0, 1], "hand": [2.1, 5.7, 3.0], "palm": [-1, -0.1, 0], "point": [0, -0.3, 1], "grip": 0.12, "elbow": [1, -0.2, -0.6]},
+      "cam": {"az": -42, "at": [0, 6, 1.4], "d": 41, "el": 14},
+      "moves": [
+        {"ms": 1700, "cue": {"ar": "افتحي الركبتين، زفير", "en": "Open the knees, breathe out"}, "pose": {"knee": [0.28, 0, 1], "hand": [2.28, 5.7, 3.0]}},
+        {"ms": 3700, "cue": {"ar": "اثبتي", "en": "Hold"}, "count": 3, "pose": {"knee": [0.28, 0, 1], "hand": [2.28, 5.7, 3.0]}},
+        {"ms": 1400, "cue": {"ar": "أرخي", "en": "Relax"}, "pose": "start"},
         {"ms": 1000, "cue": {"ar": "", "en": ""}, "pose": "start"}
       ]
     }
